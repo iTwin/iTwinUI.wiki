@@ -1,2 +1,37 @@
 ### TODO
-- [] [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d)
+- [X] [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d)
+- [X] [chore(Inputs): Break](https://github.com/iTwin/iTwinUI/pull/756/commits/d5d6f1ed458f87017e3f0bcb5d180b8ebe85eb99)
+- [X] [chore: Clean up z-index values](https://github.com/iTwin/iTwinUI/pull/756/commits/08433222c38749fcb5078e744c0f22b2c512559b)
+- [X] [chore: Rename Components](https://github.com/iTwin/iTwinUI/pull/756/commits/702786b644b33ae85c4c4acba4ba6441e70c3597)
+- [X] [chore: Remove](https://github.com/iTwin/iTwinUI/pull/756/commits/4048254a1a1a8d5d98108b86d027e1ee8fffe90a)
+- [X] [chore: Remove global style reset](https://github.com/iTwin/iTwinUI/pull/756/commits/710384125cfafc20a0aa735460f8d143d10d5828)
+- [X] [chore: Remove IE support](https://github.com/iTwin/iTwinUI/pull/756/commits/bd8cf83de230656e8c2a851d063cfbbf52926aaa)
+- [X] [feat(style): Add](https://github.com/iTwin/iTwinUI/pull/756/commits/478bd9e141d0448c245a1246404dcb47e63cb035)
+- [X] [chore: Add](https://github.com/iTwin/iTwinUI/pull/756/commits/49fa0e5568370752fe52520e57d998b87bec0840)
+- [X] [chore: Review radio tile responsive design](https://github.com/iTwin/iTwinUI/pull/756/commits/a59b53c3b80b17611022e71277d37a7d77fd309d)
+- [X] [chore: Review folder structure](https://github.com/iTwin/iTwinUI/pull/756/commits/6993aa2acbfbf0c156b29f4773450c0e88c13018)
+- [X] [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae)
+- [X] [feat(WorkflowDiagram): Separate workflow diagram from stepper](https://github.com/iTwin/iTwinUI/pull/756/commits/2304649e9ed9b52ae7e17330384d9321b978f73f)
+- [X] [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3)
+- [X] [test: Fix imports in new html pages](https://github.com/iTwin/iTwinUI/pull/756/commits/bdc8ff45ab1c8ffaddc75dd51e5e5052261cec2f)
+- [X] [feat(Header): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c06a1fbc6048e4e3dd7dbd9cafc3c4e11fcb10fd)
+- [X] [chore(Tile): Update buttons to use data-iui-variant and `data-iui-s…](https://github.com/iTwin/iTwinUI/pull/756/commits/9cb71006a23cd2b173d905af2f52e1259407bf40)
+- [X] [fix(Stepper): Use correct color variable for high contrast themes](https://github.com/iTwin/iTwinUI/pull/756/commits/376c6919872ef4516947202a71482551d25eb668)
+- [X] [feat(Style): Change baseline from 11px to 12px](https://github.com/iTwin/iTwinUI/pull/756/commits/8f567f97b0def5a3ef5258d6b429db4008a41a70)
+- [X] [feat(Icon): Separate color from icon sizes & status color from defaul…](https://github.com/iTwin/iTwinUI/pull/756/commits/dc93ec1b6575eb73522fe7bc40db55e679f5daaa)
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
+- [X] 
