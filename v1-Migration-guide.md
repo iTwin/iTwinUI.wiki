@@ -11,7 +11,7 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [ ] [feat(style): Add `Noto` font family](https://github.com/iTwin/iTwinUI/pull/756/commits/478bd9e141d0448c245a1246404dcb47e63cb035) (Greta)
 - [ ] [chore: Add `box-sizing: border box` as default](https://github.com/iTwin/iTwinUI/pull/756/commits/49fa0e5568370752fe52520e57d998b87bec0840) (Leah)
 - [ ] [chore: Review radio tile responsive design](https://github.com/iTwin/iTwinUI/pull/756/commits/a59b53c3b80b17611022e71277d37a7d77fd309d) (Leah)
-- [ ] [chore: Review folder structure](https://github.com/iTwin/iTwinUI/pull/756/commits/6993aa2acbfbf0c156b29f4773450c0e88c13018) (Leah)
+- [x] [chore: Review folder structure](https://github.com/iTwin/iTwinUI/pull/756/commits/6993aa2acbfbf0c156b29f4773450c0e88c13018) (Leah)
 - [ ] [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
 - [ ] [feat(WorkflowDiagram): Separate workflow diagram from stepper](https://github.com/iTwin/iTwinUI/pull/756/commits/2304649e9ed9b52ae7e17330384d9321b978f73f) (Jon)
 - [ ] [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3) (Adam)
@@ -49,6 +49,7 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [chore: Add `box-sizing: border box` as default](https://github.com/iTwin/iTwinUI/pull/756/commits/49fa0e5568370752fe52520e57d998b87bec0840) (Leah)
 - [chore: Review radio tile responsive design](https://github.com/iTwin/iTwinUI/pull/756/commits/a59b53c3b80b17611022e71277d37a7d77fd309d) (Leah)
 - [chore: Review folder structure](https://github.com/iTwin/iTwinUI/pull/756/commits/6993aa2acbfbf0c156b29f4773450c0e88c13018) (Leah)
+  - No changes relevant to users
 - [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
 - [feat(WorkflowDiagram): Separate workflow diagram from stepper](https://github.com/iTwin/iTwinUI/pull/756/commits/2304649e9ed9b52ae7e17330384d9321b978f73f) (Jon)
 - [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3) (Adam)
@@ -88,7 +89,7 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [fix(Dialog): Add `position: fixed` as an option for dialogs](https://github.com/iTwin/iTwinUI/pull/756/commits/bf38b24cd47e7980084bc59546b73049a4a284e3) (Jon/Leah)
   - Backdrops with `iui-backdrop` should also use `iui-backdrop-fixed` (applies `position: fixed`) if the backdrop is full screen.
 - [fix(Table): Keyboard Navigation Support](https://github.com/iTwin/iTwinUI/pull/756/commits/1ea488c4d4755ebb8853db20e896af5153d3e199) (Leah)
-  - Nothing of note
+  - No changes relevant to users
 - [feat: Scope all global styles under `iui-root`](https://github.com/iTwin/iTwinUI/pull/756/commits/1a4c68c720fad85f888503735fbba2257709cbb6) (Mayank)
 - [chore: Update test images and fix bad rebase](https://github.com/iTwin/iTwinUI/pull/756/commits/5c9ba42ce979aba765d0a2d9797cf72d339786c1) (Mayank)
 - [feat: Use itwinui-variables](https://github.com/iTwin/iTwinUI/pull/756/commits/ca42d732feda861bf3d3e10c2b358fa59ad0f419) (Mayank)
