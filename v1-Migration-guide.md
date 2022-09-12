@@ -68,8 +68,9 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [feat: Update border-radius of remaining components](https://github.com/iTwin/iTwinUI/pull/756/commits/38d36fd163a8b861c2872380623efacee030b8ce) (Mayank)
 - [feat: Move visually-hidden from global to utils](https://github.com/iTwin/iTwinUI/pull/756/commits/95ce58c88da1fc50d52292f3d7dced235d299adb) (Mayank)
 - [fix(Dialog): Add `position: fixed` as an option for dialogs](https://github.com/iTwin/iTwinUI/pull/756/commits/bf38b24cd47e7980084bc59546b73049a4a284e3) (Jon/Leah)
+  - Backdrops with `iui-backdrop` should also use `iui-backdrop-fixed` (applies `position: fixed`) if the backdrop is full screen.
 - [fix(Table): Keyboard Navigation Support](https://github.com/iTwin/iTwinUI/pull/756/commits/1ea488c4d4755ebb8853db20e896af5153d3e199) (Leah)
-  - 
+  - Nothing of note
 - [feat: Scope all global styles under `iui-root`](https://github.com/iTwin/iTwinUI/pull/756/commits/1a4c68c720fad85f888503735fbba2257709cbb6) (Mayank)
 - [chore: Update test images and fix bad rebase](https://github.com/iTwin/iTwinUI/pull/756/commits/5c9ba42ce979aba765d0a2d9797cf72d339786c1) (Mayank)
 - [feat: Use itwinui-variables](https://github.com/iTwin/iTwinUI/pull/756/commits/ca42d732feda861bf3d3e10c2b358fa59ad0f419) (Mayank)
