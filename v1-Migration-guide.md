@@ -19,19 +19,18 @@
 - [X] [fix(Stepper): Use correct color variable for high contrast themes](https://github.com/iTwin/iTwinUI/pull/756/commits/376c6919872ef4516947202a71482551d25eb668)
 - [X] [feat(Style): Change baseline from 11px to 12px](https://github.com/iTwin/iTwinUI/pull/756/commits/8f567f97b0def5a3ef5258d6b429db4008a41a70)
 - [X] [feat(Icon): Separate color from icon sizes & status color from defaul…](https://github.com/iTwin/iTwinUI/pull/756/commits/dc93ec1b6575eb73522fe7bc40db55e679f5daaa)
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
-- [X] 
+- [X] [feat(Button): Refactor split button](https://github.com/iTwin/iTwinUI/pull/756/commits/831f5278f8ab260df414c96f040300efe4c3c6ed)
+- [X] [test: Update codeblock height and images](https://github.com/iTwin/iTwinUI/pull/756/commits/ee7f61e29b82909978277cfa98655d23136cf3a5)
+- [X] [feat: Remove sass from deliverable](https://github.com/iTwin/iTwinUI/pull/756/commits/5520aa7042e91203410d46f08a1a5d39f590224a)
+- [X] [chore: Update lockfile](https://github.com/iTwin/iTwinUI/pull/756/commits/0b6f4427475c06f561ee5daa7b32231aa8bbb893)
+- [X] [feat: Remove](https://github.com/iTwin/iTwinUI/pull/756/commits/f68e9dbf9c4de0d3fdc2c09bfa5bf304f404b6da) [iui-textarea](https://github.com/iTwin/iTwinUI/pull/756/commits/f68e9dbf9c4de0d3fdc2c09bfa5bf304f404b6da)
+- [X] [feat(Menu): Add CSS variable for max-height on scrollable menu](https://github.com/iTwin/iTwinUI/pull/756/commits/804c819792ec382f83a357cd855f407a6e1f5c4d)
+- [X] [fix(Menu): Define color on menu item](https://github.com/iTwin/iTwinUI/pull/756/commits/a1549f949d43515bda8bdd980243d7b22655367a)
+- [X] [feat: Update border-radius of remaining components](https://github.com/iTwin/iTwinUI/pull/756/commits/38d36fd163a8b861c2872380623efacee030b8ce)
+- [X] [feat: Move visually-hidden from global to utils](https://github.com/iTwin/iTwinUI/pull/756/commits/95ce58c88da1fc50d52292f3d7dced235d299adb)
+- [X] [fix(Dialog): Add](https://github.com/iTwin/iTwinUI/pull/756/commits/bf38b24cd47e7980084bc59546b73049a4a284e3) [position: fixed](https://github.com/iTwin/iTwinUI/pull/756/commits/bf38b24cd47e7980084bc59546b73049a4a284e3) [as an option for dialogs](https://github.com/iTwin/iTwinUI/pull/756/commits/bf38b24cd47e7980084bc59546b73049a4a284e3)
+- [X] [fix(Table): Keyboard Navigation Support](https://github.com/iTwin/iTwinUI/pull/756/commits/1ea488c4d4755ebb8853db20e896af5153d3e199)
+- [X] [feat: Scope all global styles under](https://github.com/iTwin/iTwinUI/pull/756/commits/1a4c68c720fad85f888503735fbba2257709cbb6) [iui-root](https://github.com/iTwin/iTwinUI/pull/756/commits/1a4c68c720fad85f888503735fbba2257709cbb6)
+- [X] [chore: Update test images and fix bad rebase[()
+- [X] [feat: Use itwinui-variables](https://github.com/iTwin/iTwinUI/pull/756/commits/ca42d732feda861bf3d3e10c2b358fa59ad0f419)
+- [X] [fix(style): Updating components height](https://github.com/iTwin/iTwinUI/pull/756/commits/8e61ebb012727ed9bb57f47fd95cf33248db8cde)
