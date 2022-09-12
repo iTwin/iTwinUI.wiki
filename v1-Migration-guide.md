@@ -20,7 +20,7 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [ ] [chore(Tile): Update buttons to use `data-iui-variant` and `data-iui-size`](https://github.com/iTwin/iTwinUI/pull/756/commits/9cb71006a23cd2b173d905af2f52e1259407bf40) (Jon)
 - [ ] [fix(Stepper): Use correct color variable for high contrast themes](https://github.com/iTwin/iTwinUI/pull/756/commits/376c6919872ef4516947202a71482551d25eb668) (Jon)
 - [ ] [feat(Style): Change baseline from 11px to 12px](https://github.com/iTwin/iTwinUI/pull/756/commits/8f567f97b0def5a3ef5258d6b429db4008a41a70) (Jon)
-- [ ] [feat(Icon): Separate color from icon sizes & status color from default color.](https://github.com/iTwin/iTwinUI/pull/756/commits/dc93ec1b6575eb73522fe7bc40db55e679f5daaa) (Leah)
+- [x] [feat(Icon): Separate color from icon sizes & status color from default color.](https://github.com/iTwin/iTwinUI/pull/756/commits/dc93ec1b6575eb73522fe7bc40db55e679f5daaa) (Leah)
 - [ ] [feat(Button): Refactor split button](https://github.com/iTwin/iTwinUI/pull/756/commits/831f5278f8ab260df414c96f040300efe4c3c6ed) (Jon)
 - [ ] [test: Update codeblock height and images](https://github.com/iTwin/iTwinUI/pull/756/commits/ee7f61e29b82909978277cfa98655d23136cf3a5) (Mayank)
 - [ ] [feat: Remove sass from deliverable](https://github.com/iTwin/iTwinUI/pull/756/commits/5520aa7042e91203410d46f08a1a5d39f590224a) (Mayank)
@@ -30,8 +30,8 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [ ] [fix(Menu): Define color on menu item](https://github.com/iTwin/iTwinUI/pull/756/commits/a1549f949d43515bda8bdd980243d7b22655367a) (Jon)
 - [ ] [feat: Update border-radius of remaining components](https://github.com/iTwin/iTwinUI/pull/756/commits/38d36fd163a8b861c2872380623efacee030b8ce) (Mayank)
 - [ ] [feat: Move visually-hidden from global to utils](https://github.com/iTwin/iTwinUI/pull/756/commits/95ce58c88da1fc50d52292f3d7dced235d299adb) (Mayank)
-- [ ] [fix(Dialog): Add `position: fixed` as an option for dialogs](https://github.com/iTwin/iTwinUI/pull/756/commits/bf38b24cd47e7980084bc59546b73049a4a284e3) (Jon/Leah)
-- [ ] [fix(Table): Keyboard Navigation Support](https://github.com/iTwin/iTwinUI/pull/756/commits/1ea488c4d4755ebb8853db20e896af5153d3e199) (Leah)
+- [x] [fix(Dialog): Add `position: fixed` as an option for dialogs](https://github.com/iTwin/iTwinUI/pull/756/commits/bf38b24cd47e7980084bc59546b73049a4a284e3) (Jon/Leah)
+- [x] [fix(Table): Keyboard Navigation Support](https://github.com/iTwin/iTwinUI/pull/756/commits/1ea488c4d4755ebb8853db20e896af5153d3e199) (Leah)
 - [ ] [feat: Scope all global styles under `iui-root`](https://github.com/iTwin/iTwinUI/pull/756/commits/1a4c68c720fad85f888503735fbba2257709cbb6) (Mayank)
 - [ ] [chore: Update test images and fix bad rebase](https://github.com/iTwin/iTwinUI/pull/756/commits/5c9ba42ce979aba765d0a2d9797cf72d339786c1) (Mayank)
 - [ ] [feat: Use itwinui-variables](https://github.com/iTwin/iTwinUI/pull/756/commits/ca42d732feda861bf3d3e10c2b358fa59ad0f419) (Mayank)
@@ -58,6 +58,24 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [fix(Stepper): Use correct color variable for high contrast themes](https://github.com/iTwin/iTwinUI/pull/756/commits/376c6919872ef4516947202a71482551d25eb668) (Jon)
 - [feat(Style): Change baseline from 11px to 12px](https://github.com/iTwin/iTwinUI/pull/756/commits/8f567f97b0def5a3ef5258d6b429db4008a41a70) (Jon)
 - [feat(Icon): Separate color from icon sizes & status color from default color.](https://github.com/iTwin/iTwinUI/pull/756/commits/dc93ec1b6575eb73522fe7bc40db55e679f5daaa) (Leah)
+  - Image Changes
+    - Icons in buttons, dialogs, headers, radios, tabs, tags, tiles, and trees are realigned to be more centered.
+    - Icon alignment may be changed in other places icons are used.
+  - Class Name Changes
+    - All class names with `iui-icons-` are changed to `iui-icon-` (no 's' on 'icon')
+    - Icons use data attributes instead of class names for status colors:
+      - `class="iui-positive"` should be `data-iui-icon-color="positive"`
+      - `class="iui-information"` should be `data-iui-icon-color="informational"`
+      - `class="iui-warning"` should be `data-iui-icon-color="warning"`
+      - `class="iui-negative"` should be `data-iui-icon-color="negative"`
+      - Icons needing the 'default' color need to add `data-iui-icon-color="default"`
+    - Icons use data attributes instead of class names for icon sizes:
+      - `class="iui-icons-3xl"` should be `data-iui-icon-size="3xl"`
+      - `class="iui-icons-xxl"` should be `data-iui-icon-size="2xl"`
+      - `class="iui-icons-xl"` should be `data-iui-icon-size="xl"`
+      - `class="iui-icons-large"` should be `data-iui-icon-size="l"`
+      - `class="iui-icons-default"` should be `data-iui-icon-size="m"`
+      - `class="iui-icons-small"` should be `data-iui-icon-size="s"`
 - [feat(Button): Refactor split button](https://github.com/iTwin/iTwinUI/pull/756/commits/831f5278f8ab260df414c96f040300efe4c3c6ed) (Jon)
 - [test: Update codeblock height and images](https://github.com/iTwin/iTwinUI/pull/756/commits/ee7f61e29b82909978277cfa98655d23136cf3a5) (Mayank)
 - [feat: Remove sass from deliverable](https://github.com/iTwin/iTwinUI/pull/756/commits/5520aa7042e91203410d46f08a1a5d39f590224a) (Mayank)
