@@ -34,3 +34,13 @@
 - [ ] [chore: Update test images and fix bad rebase](https://github.com/iTwin/iTwinUI/pull/756/commits/5c9ba42ce979aba765d0a2d9797cf72d339786c1)
 - [ ] [feat: Use itwinui-variables](https://github.com/iTwin/iTwinUI/pull/756/commits/ca42d732feda861bf3d3e10c2b358fa59ad0f419)
 - [ ] [fix(style): Updating components height](https://github.com/iTwin/iTwinUI/pull/756/commits/8e61ebb012727ed9bb57f47fd95cf33248db8cde)
+
+- [ ] Mercury
+- [x] Venus
+- [x] Earth (Orbit/Moon)
+- [x] Mars
+- [ ] Jupiter
+- [ ] Saturn
+- [ ] Uranus
+- [ ] Neptune
+- [ ] Comet Haley
