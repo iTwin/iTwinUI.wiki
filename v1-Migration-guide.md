@@ -1,5 +1,7 @@
 Note: Info to write should relate to items users (or ourselves in the react repo) need to know when updating their code. This includes things like class name changes, test image changes, and html structure changes.
 
+Based on https://github.com/iTwin/iTwinUI/pull/756
+
 ### To Do
 - [ ] [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d) (Adam)
 - [ ] [chore(Inputs): Break /inputs/ into multiple folders.](https://github.com/iTwin/iTwinUI/pull/756/commits/d5d6f1ed458f87017e3f0bcb5d180b8ebe85eb99) (Jon)
