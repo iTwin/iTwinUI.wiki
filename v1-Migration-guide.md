@@ -4,13 +4,13 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [ ] [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d) (Adam)
 - [ ] [chore(Inputs): Break /inputs/ into multiple folders.](https://github.com/iTwin/iTwinUI/pull/756/commits/d5d6f1ed458f87017e3f0bcb5d180b8ebe85eb99) (Jon)
 - [ ] [chore: Clean up z-index values](https://github.com/iTwin/iTwinUI/pull/756/commits/08433222c38749fcb5078e744c0f22b2c512559b) (Adam)
-- [ ] [chore: Rename Components](https://github.com/iTwin/iTwinUI/pull/756/commits/702786b644b33ae85c4c4acba4ba6441e70c3597) (Leah)
+- [x] [chore: Rename Components](https://github.com/iTwin/iTwinUI/pull/756/commits/702786b644b33ae85c4c4acba4ba6441e70c3597) (Leah)
 - [ ] [chore: Remove themed mixin](https://github.com/iTwin/iTwinUI/pull/756/commits/4048254a1a1a8d5d98108b86d027e1ee8fffe90a) (Adam)
-- [ ] [chore: Remove global style reset](https://github.com/iTwin/iTwinUI/pull/756/commits/710384125cfafc20a0aa735460f8d143d10d5828) (Leah)
+- [x] [chore: Remove global style reset](https://github.com/iTwin/iTwinUI/pull/756/commits/710384125cfafc20a0aa735460f8d143d10d5828) (Leah)
 - [ ] [chore: Remove IE support](https://github.com/iTwin/iTwinUI/pull/756/commits/bd8cf83de230656e8c2a851d063cfbbf52926aaa) (Adam)
 - [ ] [feat(style): Add `Noto` font family](https://github.com/iTwin/iTwinUI/pull/756/commits/478bd9e141d0448c245a1246404dcb47e63cb035) (Greta)
-- [ ] [chore: Add `box-sizing: border box` as default](https://github.com/iTwin/iTwinUI/pull/756/commits/49fa0e5568370752fe52520e57d998b87bec0840) (Leah)
-- [ ] [chore: Review radio tile responsive design](https://github.com/iTwin/iTwinUI/pull/756/commits/a59b53c3b80b17611022e71277d37a7d77fd309d) (Leah)
+- [x] [chore: Add `box-sizing: border box` as default](https://github.com/iTwin/iTwinUI/pull/756/commits/49fa0e5568370752fe52520e57d998b87bec0840) (Leah)
+- [x] [chore: Review radio tile responsive design](https://github.com/iTwin/iTwinUI/pull/756/commits/a59b53c3b80b17611022e71277d37a7d77fd309d) (Leah)
 - [x] [chore: Review folder structure](https://github.com/iTwin/iTwinUI/pull/756/commits/6993aa2acbfbf0c156b29f4773450c0e88c13018) (Leah)
 - [ ] [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
 - [ ] [feat(WorkflowDiagram): Separate workflow diagram from stepper](https://github.com/iTwin/iTwinUI/pull/756/commits/2304649e9ed9b52ae7e17330384d9321b978f73f) (Jon)
@@ -42,12 +42,31 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [chore(Inputs): Break /inputs/ into multiple folders.](https://github.com/iTwin/iTwinUI/pull/756/commits/d5d6f1ed458f87017e3f0bcb5d180b8ebe85eb99) (Jon)
 - [chore: Clean up z-index values](https://github.com/iTwin/iTwinUI/pull/756/commits/08433222c38749fcb5078e744c0f22b2c512559b) (Adam)
 - [chore: Rename Components](https://github.com/iTwin/iTwinUI/pull/756/commits/702786b644b33ae85c4c4acba4ba6441e70c3597) (Leah)
+  - The custom HTML element `<user-icon />` imported from `/assets/userIcon.js` is now `<x-avatar />` imported from `/assets/avatar.js`
+  - Class Name Changes
+    - `iui-user-icon` is now `iui-avatar`
+    - `iui-user-icon-count` is now `iui-avatar-count`
+    - `iui-user-icon-list` is now `iui-avatar-list`
+    - Any other class names with `iui-user-icon-` are now `iui-avatar-`
+    - `iui-wizard` is now `iui-stepper`
+    - `iui-wizard-step` is now `iui-stepper-step`
+    - `iui-wizard-step-name` is now `iui-stepper-step-name`
+    - `iui-wizard-track-content` is now `iui-stepper-track-content`
+    - Any other class names with `iui-wizard-` are now `iui-stepper-`
 - [chore: Remove themed mixin](https://github.com/iTwin/iTwinUI/pull/756/commits/4048254a1a1a8d5d98108b86d027e1ee8fffe90a) (Adam)
 - [chore: Remove global style reset](https://github.com/iTwin/iTwinUI/pull/756/commits/710384125cfafc20a0aa735460f8d143d10d5828) (Leah)
+  - No changes relevant to users
 - [chore: Remove IE support](https://github.com/iTwin/iTwinUI/pull/756/commits/bd8cf83de230656e8c2a851d063cfbbf52926aaa) (Adam)
 - [feat(style): Add `Noto` font family](https://github.com/iTwin/iTwinUI/pull/756/commits/478bd9e141d0448c245a1246404dcb47e63cb035) (Greta)
 - [chore: Add `box-sizing: border box` as default](https://github.com/iTwin/iTwinUI/pull/756/commits/49fa0e5568370752fe52520e57d998b87bec0840) (Leah)
+  - Image Changes
+    - Default `headers` are a bit taller and slim `headers` are a bit shorter.
+    - The circles around steps on the `stepper` are a bit smaller.
+    - `Avatar` statuses now correctly support avatars of size 'large', which could change test images.
 - [chore: Review radio tile responsive design](https://github.com/iTwin/iTwinUI/pull/756/commits/a59b53c3b80b17611022e71277d37a7d77fd309d) (Leah)
+  - Image Changes
+    - The borders in radio tiles might change color/size. Borders of radio tiles aligned to the side of a test image won't be visible.
+    - Borders now work correctly for vertical radio tiles, which could change test images.
 - [chore: Review folder structure](https://github.com/iTwin/iTwinUI/pull/756/commits/6993aa2acbfbf0c156b29f4773450c0e88c13018) (Leah)
   - No changes relevant to users
 - [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
@@ -60,7 +79,7 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [feat(Style): Change baseline from 11px to 12px](https://github.com/iTwin/iTwinUI/pull/756/commits/8f567f97b0def5a3ef5258d6b429db4008a41a70) (Jon)
 - [feat(Icon): Separate color from icon sizes & status color from default color.](https://github.com/iTwin/iTwinUI/pull/756/commits/dc93ec1b6575eb73522fe7bc40db55e679f5daaa) (Leah)
   - Image Changes
-    - Icons in buttons, dialogs, headers, radios, tabs, tags, tiles, and trees are realigned to be more centered.
+    - Icons in `buttons`, `dialogs`, `headers`, `radios`, `tabs`, `tags`, `tiles`, and `trees` are realigned to be more centered.
     - Icon alignment may be changed in other places icons are used.
   - Class Name Changes
     - All class names with `iui-icons-` are changed to `iui-icon-` (no 's' on 'icon')
@@ -87,7 +106,7 @@ Note: Info to write should relate to items users (or ourselves in the react repo
 - [feat: Update border-radius of remaining components](https://github.com/iTwin/iTwinUI/pull/756/commits/38d36fd163a8b861c2872380623efacee030b8ce) (Mayank)
 - [feat: Move visually-hidden from global to utils](https://github.com/iTwin/iTwinUI/pull/756/commits/95ce58c88da1fc50d52292f3d7dced235d299adb) (Mayank)
 - [fix(Dialog): Add `position: fixed` as an option for dialogs](https://github.com/iTwin/iTwinUI/pull/756/commits/bf38b24cd47e7980084bc59546b73049a4a284e3) (Jon/Leah)
-  - Backdrops with `iui-backdrop` should also use `iui-backdrop-fixed` (applies `position: fixed`) if the backdrop is full screen.
+  - `Backdrops` with `iui-backdrop` should also use `iui-backdrop-fixed` (applies `position: fixed`) if the backdrop is full screen.
 - [fix(Table): Keyboard Navigation Support](https://github.com/iTwin/iTwinUI/pull/756/commits/1ea488c4d4755ebb8853db20e896af5153d3e199) (Leah)
   - No changes relevant to users
 - [feat: Scope all global styles under `iui-root`](https://github.com/iTwin/iTwinUI/pull/756/commits/1a4c68c720fad85f888503735fbba2257709cbb6) (Mayank)
