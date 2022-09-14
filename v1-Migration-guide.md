@@ -1,4 +1,4 @@
-Note: Info to write should relate to items users (or ourselves in the react repo) need to know when updating their code. This includes things like class name changes, test image changes, and html structure changes.
+Note: Info to write should only relate to items users (or ourselves in the react repo) need to know when updating their code. This includes things like class name changes, test image changes, and html structure changes.
 
 Based on https://github.com/iTwin/iTwinUI/pull/756
 
