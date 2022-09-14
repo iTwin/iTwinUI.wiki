@@ -117,3 +117,11 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [feat: Use itwinui-variables](https://github.com/iTwin/iTwinUI/pull/756/commits/ca42d732feda861bf3d3e10c2b358fa59ad0f419) (Mayank)
 - [fix(style): Updating components height](https://github.com/iTwin/iTwinUI/pull/756/commits/8e61ebb012727ed9bb57f47fd95cf33248db8cde) (Greta)
 - [fix(Slider): Fixed vertical & horizontal slider icons misalignment](https://github.com/iTwin/iTwinUI/pull/756/commits/18e22c39b1c9bd7dfd4d9c198c6dba33475e97a9) (Rohan)
+  - Summary
+    - Now all the min/max labels have a fixed width and height (`var(--iui-size-l)` (`1.5rem`)) for the horizontal and vertical sliders respectively.
+  - Breaking changes
+    - No class names or DOM structure changes
+    - But now if your labels are larger than the width/height set in this commit (as mentioned in the summary), you have to override the `width`/`height` value set in the class to be more than `var(--iui-size-l)` (`1.5rem`)
+  - Image changes
+    - The min and max labels are in-line with the rail in the same axis
+    - The min and max labels are the same distance away from the rail even if the label is an svg icon or a text label
