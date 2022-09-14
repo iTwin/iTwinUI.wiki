@@ -38,6 +38,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [ ] [chore: Update test images and fix bad rebase](https://github.com/iTwin/iTwinUI/pull/756/commits/5c9ba42ce979aba765d0a2d9797cf72d339786c1) (Mayank)
 - [ ] [feat: Use itwinui-variables](https://github.com/iTwin/iTwinUI/pull/756/commits/ca42d732feda861bf3d3e10c2b358fa59ad0f419) (Mayank)
 - [ ] [fix(style): Updating components height](https://github.com/iTwin/iTwinUI/pull/756/commits/8e61ebb012727ed9bb57f47fd95cf33248db8cde) (Greta)
+- [ ] [fix(Slider): Fixed vertical & horizontal slider icons misalignment](https://github.com/iTwin/iTwinUI/pull/756/commits/18e22c39b1c9bd7dfd4d9c198c6dba33475e97a9) (Rohan)
 
 ### Descriptions
 - [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d) (Adam)
