@@ -4,7 +4,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 
 ### To Do
 - [ ] [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d) (Adam)
-- [ ] [chore(Inputs): Break /inputs/ into multiple folders.](https://github.com/iTwin/iTwinUI/pull/756/commits/d5d6f1ed458f87017e3f0bcb5d180b8ebe85eb99) (Jon)
+- [x] [chore(Inputs): Break /inputs/ into multiple folders.](https://github.com/iTwin/iTwinUI/pull/756/commits/d5d6f1ed458f87017e3f0bcb5d180b8ebe85eb99) (Jon)
 - [ ] [chore: Clean up z-index values](https://github.com/iTwin/iTwinUI/pull/756/commits/08433222c38749fcb5078e744c0f22b2c512559b) (Adam)
 - [x] [chore: Rename Components](https://github.com/iTwin/iTwinUI/pull/756/commits/702786b644b33ae85c4c4acba4ba6441e70c3597) (Leah)
 - [ ] [chore: Remove themed mixin](https://github.com/iTwin/iTwinUI/pull/756/commits/4048254a1a1a8d5d98108b86d027e1ee8fffe90a) (Adam)
