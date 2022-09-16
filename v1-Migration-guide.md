@@ -20,8 +20,8 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [x] ~~[test: Fix imports in new html pages](https://github.com/iTwin/iTwinUI/pull/756/commits/bdc8ff45ab1c8ffaddc75dd51e5e5052261cec2f) (Mayank)~~
 - [x] [feat(Header): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c06a1fbc6048e4e3dd7dbd9cafc3c4e11fcb10fd) (Jon)
 - [ ] [chore(Tile): Update buttons to use `data-iui-variant` and `data-iui-size`](https://github.com/iTwin/iTwinUI/pull/756/commits/9cb71006a23cd2b173d905af2f52e1259407bf40) (Jon)
-- [ ] [fix(Stepper): Use correct color variable for high contrast themes](https://github.com/iTwin/iTwinUI/pull/756/commits/376c6919872ef4516947202a71482551d25eb668) (Jon)
-- [ ] [feat(Style): Change baseline from 11px to 12px](https://github.com/iTwin/iTwinUI/pull/756/commits/8f567f97b0def5a3ef5258d6b429db4008a41a70) (Jon)
+- [x] [fix(Stepper): Use correct color variable for high contrast themes](https://github.com/iTwin/iTwinUI/pull/756/commits/376c6919872ef4516947202a71482551d25eb668) (Jon)
+- [x] [feat(Style): Change baseline from 11px to 12px](https://github.com/iTwin/iTwinUI/pull/756/commits/8f567f97b0def5a3ef5258d6b429db4008a41a70) (Jon)
 - [x] [feat(Icon): Separate color from icon sizes & status color from default color.](https://github.com/iTwin/iTwinUI/pull/756/commits/dc93ec1b6575eb73522fe7bc40db55e679f5daaa) (Leah)
 - [ ] [feat(Button): Refactor split button](https://github.com/iTwin/iTwinUI/pull/756/commits/831f5278f8ab260df414c96f040300efe4c3c6ed) (Jon)
 - [x] ~~[test: Update codeblock height and images](https://github.com/iTwin/iTwinUI/pull/756/commits/ee7f61e29b82909978277cfa98655d23136cf3a5) (Mayank)~~
@@ -160,8 +160,10 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 ### [chore(Tile): Update buttons to use `data-iui-variant` and `data-iui-size`](https://github.com/iTwin/iTwinUI/pull/756/commits/9cb71006a23cd2b173d905af2f52e1259407bf40) (Jon)
 
 ### [fix(Stepper): Use correct color variable for high contrast themes](https://github.com/iTwin/iTwinUI/pull/756/commits/376c6919872ef4516947202a71482551d25eb668) (Jon)
+- Visual styling change only visible in high contrast mode.
 
 ### [feat(Style): Change baseline from 11px to 12px](https://github.com/iTwin/iTwinUI/pull/756/commits/8f567f97b0def5a3ef5258d6b429db4008a41a70) (Jon)
+- All components will likely see slight pixel change in height.
 
 ### [feat(Icon): Separate color from icon sizes & status color from default color.](https://github.com/iTwin/iTwinUI/pull/756/commits/dc93ec1b6575eb73522fe7bc40db55e679f5daaa) (Leah)
   - Image Changes
