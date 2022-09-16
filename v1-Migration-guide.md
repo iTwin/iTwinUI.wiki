@@ -19,17 +19,17 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [ ] [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3) (Adam)
 - [x] ~~[test: Fix imports in new html pages](https://github.com/iTwin/iTwinUI/pull/756/commits/bdc8ff45ab1c8ffaddc75dd51e5e5052261cec2f) (Mayank)~~
 - [x] [feat(Header): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c06a1fbc6048e4e3dd7dbd9cafc3c4e11fcb10fd) (Jon)
-- [ ] [chore(Tile): Update buttons to use `data-iui-variant` and `data-iui-size`](https://github.com/iTwin/iTwinUI/pull/756/commits/9cb71006a23cd2b173d905af2f52e1259407bf40) (Jon)
+- [x] ~~[chore(Tile): Update buttons to use `data-iui-variant` and `data-iui-size`](https://github.com/iTwin/iTwinUI/pull/756/commits/9cb71006a23cd2b173d905af2f52e1259407bf40) (Jon)~~
 - [x] [fix(Stepper): Use correct color variable for high contrast themes](https://github.com/iTwin/iTwinUI/pull/756/commits/376c6919872ef4516947202a71482551d25eb668) (Jon)
 - [x] [feat(Style): Change baseline from 11px to 12px](https://github.com/iTwin/iTwinUI/pull/756/commits/8f567f97b0def5a3ef5258d6b429db4008a41a70) (Jon)
 - [x] [feat(Icon): Separate color from icon sizes & status color from default color.](https://github.com/iTwin/iTwinUI/pull/756/commits/dc93ec1b6575eb73522fe7bc40db55e679f5daaa) (Leah)
-- [ ] [feat(Button): Refactor split button](https://github.com/iTwin/iTwinUI/pull/756/commits/831f5278f8ab260df414c96f040300efe4c3c6ed) (Jon)
+- [x] [feat(Button): Refactor split button](https://github.com/iTwin/iTwinUI/pull/756/commits/831f5278f8ab260df414c96f040300efe4c3c6ed) (Jon)
 - [x] ~~[test: Update codeblock height and images](https://github.com/iTwin/iTwinUI/pull/756/commits/ee7f61e29b82909978277cfa98655d23136cf3a5) (Mayank)~~
 - [x] [feat: Remove sass from deliverable](https://github.com/iTwin/iTwinUI/pull/756/commits/5520aa7042e91203410d46f08a1a5d39f590224a) (Mayank)
 - [x] ~~[chore: Update lockfile](https://github.com/iTwin/iTwinUI/pull/756/commits/0b6f4427475c06f561ee5daa7b32231aa8bbb893) (Mayank)~~
 - [x] [feat: Remove `iui-textarea`](https://github.com/iTwin/iTwinUI/pull/756/commits/f68e9dbf9c4de0d3fdc2c09bfa5bf304f404b6da) (Mayank)
-- [ ] [feat(Menu): Add CSS variable for max-height on scrollable menu](https://github.com/iTwin/iTwinUI/pull/756/commits/804c819792ec382f83a357cd855f407a6e1f5c4d) (Jon)
-- [ ] [fix(Menu): Define color on menu item](https://github.com/iTwin/iTwinUI/pull/756/commits/a1549f949d43515bda8bdd980243d7b22655367a) (Jon)
+- [x] [feat(Menu): Add CSS variable for max-height on scrollable menu](https://github.com/iTwin/iTwinUI/pull/756/commits/804c819792ec382f83a357cd855f407a6e1f5c4d) (Jon)
+- [x] [fix(Menu): Define color on menu item](https://github.com/iTwin/iTwinUI/pull/756/commits/a1549f949d43515bda8bdd980243d7b22655367a) (Jon)
 - [ ] [feat: Update border-radius of remaining components](https://github.com/iTwin/iTwinUI/pull/756/commits/38d36fd163a8b861c2872380623efacee030b8ce) (Mayank)
 - [x] [feat: Move visually-hidden from global to utils](https://github.com/iTwin/iTwinUI/pull/756/commits/95ce58c88da1fc50d52292f3d7dced235d299adb) (Mayank)
 - [x] [fix(Dialog): Add `position: fixed` as an option for dialogs](https://github.com/iTwin/iTwinUI/pull/756/commits/bf38b24cd47e7980084bc59546b73049a4a284e3) (Jon/Leah)
@@ -157,8 +157,6 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 + </span>
 ```
 
-### [chore(Tile): Update buttons to use `data-iui-variant` and `data-iui-size`](https://github.com/iTwin/iTwinUI/pull/756/commits/9cb71006a23cd2b173d905af2f52e1259407bf40) (Jon)
-
 ### [fix(Stepper): Use correct color variable for high contrast themes](https://github.com/iTwin/iTwinUI/pull/756/commits/376c6919872ef4516947202a71482551d25eb668) (Jon)
 - Visual styling change only visible in high contrast mode.
 
@@ -186,6 +184,17 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
       - `class="iui-icons-small"` should be `data-iui-icon-size="s"`
 
 ### [feat(Button): Refactor split button](https://github.com/iTwin/iTwinUI/pull/756/commits/831f5278f8ab260df414c96f040300efe4c3c6ed) (Jon)
+- HTML removal:
+```diff
+<span class="iui-button-split">
+-  <div>
+    <button />
+-  </div>
+-  <div>
+    <button />
+-  </div>
+</span>
+```
 
 ### [feat: Remove sass from deliverable](https://github.com/iTwin/iTwinUI/pull/756/commits/5520aa7042e91203410d46f08a1a5d39f590224a) (Mayank)
   - `.scss` files are no longer included the published package ([#745](https://github.com/iTwin/iTwinUI/pull/745))
@@ -194,8 +203,10 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
   - `iui-textarea` has been removed and replaced by `iui-input` ([#743](https://github.com/iTwin/iTwinUI/pull/743))
 
 ### [feat(Menu): Add CSS variable for max-height on scrollable menu](https://github.com/iTwin/iTwinUI/pull/756/commits/804c819792ec382f83a357cd855f407a6e1f5c4d) (Jon)
+- Introduce `var(--iui-menu-max-height)` to set max height of `.iui-scroll`, defaults to `315px`.
 
 ### [fix(Menu): Define color on menu item](https://github.com/iTwin/iTwinUI/pull/756/commits/a1549f949d43515bda8bdd980243d7b22655367a) (Jon)
+- Menu item color is defined, only apparent if user has CSS overrides.
 
 ### [feat: Update border-radius of remaining components to 4px](https://github.com/iTwin/iTwinUI/pull/756/commits/38d36fd163a8b861c2872380623efacee030b8ce) ([#746](https://github.com/iTwin/iTwinUI/pull/746)) (Mayank)
    -  Components affected: date-picker, expandable-block, file-upload, information-panel, menu, table, tile, time-picker, tree, workflow-diagram
