@@ -14,7 +14,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [x] [chore: Add `box-sizing: border box` as default](https://github.com/iTwin/iTwinUI/pull/756/commits/49fa0e5568370752fe52520e57d998b87bec0840) (Leah)
 - [x] [chore: Review radio tile responsive design](https://github.com/iTwin/iTwinUI/pull/756/commits/a59b53c3b80b17611022e71277d37a7d77fd309d) (Leah)
 - [x] [chore: Review folder structure](https://github.com/iTwin/iTwinUI/pull/756/commits/6993aa2acbfbf0c156b29f4773450c0e88c13018) (Leah)
-- [ ] [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
+- [x] [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
 - [ ] [feat(WorkflowDiagram): Separate workflow diagram from stepper](https://github.com/iTwin/iTwinUI/pull/756/commits/2304649e9ed9b52ae7e17330384d9321b978f73f) (Jon)
 - [ ] [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3) (Adam)
 - [x] ~~[test: Fix imports in new html pages](https://github.com/iTwin/iTwinUI/pull/756/commits/bdc8ff45ab1c8ffaddc75dd51e5e5052261cec2f) (Mayank)~~
@@ -79,6 +79,19 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [chore: Review folder structure](https://github.com/iTwin/iTwinUI/pull/756/commits/6993aa2acbfbf0c156b29f4773450c0e88c13018) (Leah)
   - No changes relevant to users
 - [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
+  - Class name changes
+    - `class="iui-button iui-default"` should be `class="iui-button"`
+    - `class="iui-button iui-high-visibility"` should be `class="iui-button" data-iui-variant="high-visibility"`
+    - `class="iui-button iui-cta"` should be `class="iui-button" data-iui-variant="cta"`
+    - `class="iui-button iui-borderless"` should be `class="iui-button" data-iui-variant="borderless"`
+    - `class="iui-button iui-idea"` should be `class="iui-button" data-iui-variant="idea"`
+    - `class="iui-button iui-dropdown"` should be `class="iui-button iui-button-dropdown"`
+    - `class="iui-button iui-small"` should be `class="iui-button" data-iui-size="small"`
+    - `class="iui-button iui-large"` should be `class="iui-button" data-iui-size="large"`
+    - `class="iui-button iui-active"` should be `class="iui-button" data-iui-active="true"`
+    - `class="iui-button-split-menu"` should be `class="iui-button-split"`
+    - `<span class="iui-button-label">` should be `<span>`
+  - Additional disabled state via `aria-disabled="true"`
 - [feat(WorkflowDiagram): Separate workflow diagram from stepper](https://github.com/iTwin/iTwinUI/pull/756/commits/2304649e9ed9b52ae7e17330384d9321b978f73f) (Jon)
 - [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3) (Adam)
 - [feat(Header): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c06a1fbc6048e4e3dd7dbd9cafc3c4e11fcb10fd) (Jon)
