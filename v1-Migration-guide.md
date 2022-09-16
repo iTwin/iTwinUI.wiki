@@ -43,6 +43,12 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 ### Descriptions
 - [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d) (Adam)
 - [chore(Inputs): Break /inputs/ into multiple folders.](https://github.com/iTwin/iTwinUI/pull/756/commits/d5d6f1ed458f87017e3f0bcb5d180b8ebe85eb99) (Jon)
+  - `inputs.css` is now split into separate CSS files:
+    - `checkbox.css`
+    - `label.css`
+    - `radio.css`
+    - `select.css`
+    - `input.css`
 - [chore: Clean up z-index values](https://github.com/iTwin/iTwinUI/pull/756/commits/08433222c38749fcb5078e744c0f22b2c512559b) (Adam)
 - [chore: Rename Components](https://github.com/iTwin/iTwinUI/pull/756/commits/702786b644b33ae85c4c4acba4ba6441e70c3597) (Leah)
   - The custom HTML element `<user-icon />` imported from `/assets/userIcon.js` is now `<x-avatar />` imported from `/assets/avatar.js`
