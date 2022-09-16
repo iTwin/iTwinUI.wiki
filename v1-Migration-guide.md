@@ -18,7 +18,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [x] [feat(WorkflowDiagram): Separate workflow diagram from stepper](https://github.com/iTwin/iTwinUI/pull/756/commits/2304649e9ed9b52ae7e17330384d9321b978f73f) (Jon)
 - [ ] [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3) (Adam)
 - [x] ~~[test: Fix imports in new html pages](https://github.com/iTwin/iTwinUI/pull/756/commits/bdc8ff45ab1c8ffaddc75dd51e5e5052261cec2f) (Mayank)~~
-- [ ] [feat(Header): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c06a1fbc6048e4e3dd7dbd9cafc3c4e11fcb10fd) (Jon)
+- [x] [feat(Header): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c06a1fbc6048e4e3dd7dbd9cafc3c4e11fcb10fd) (Jon)
 - [ ] [chore(Tile): Update buttons to use `data-iui-variant` and `data-iui-size`](https://github.com/iTwin/iTwinUI/pull/756/commits/9cb71006a23cd2b173d905af2f52e1259407bf40) (Jon)
 - [ ] [fix(Stepper): Use correct color variable for high contrast themes](https://github.com/iTwin/iTwinUI/pull/756/commits/376c6919872ef4516947202a71482551d25eb668) (Jon)
 - [ ] [feat(Style): Change baseline from 11px to 12px](https://github.com/iTwin/iTwinUI/pull/756/commits/8f567f97b0def5a3ef5258d6b429db4008a41a70) (Jon)
@@ -121,6 +121,41 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 ### [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3) (Adam)
 
 ### [feat(Header): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c06a1fbc6048e4e3dd7dbd9cafc3c4e11fcb10fd) (Jon)
+
+- Class name changes:
+  - `class="iui-left"` should be `class="iui-page-header-left"`
+  - `class="iui-center"` should be `class="iui-page-header-center"`
+  - `class="iui-right"` should be `class="iui-page-header-right"`
+  - `class="iui-header-logo"` should be `class="iui-header-brand"`
+  - `class="iui-header-button-icon"` should be `class="iui-header-brand-icon"`
+  - `class="iui-label"` should be `class="iui-header-brand-label"`
+  - `class="iui-divider"` should be `class="iui-page-header-divider"`
+  - `class="iui-button iui-header-button iui-header-dropdown-button" data-iui-variant="borderless"` should be `class="iui-header-breadcrumb-button"`
+  - `class="iui-button-icon iui-header-button-icon"` should be `class="iui-header-breadcrumb-button-icon"`
+  - `class="iui-button-icon"` should be `class="iui-header-breadcrumb-button-dropdown-icon"`
+
+- Class name additions:
+  - `<nav>` should be `<nav class="iui-header-breadcrumbs">`
+  - `<ol class="iui-header-breadcrumbs-list">`
+  - `<li class="iui-header-breadcrumb-item">`
+
+- HTML added:
+```diff
+- <svg-chevron-right class="iui-chevron"></svg-chevron-right>
++ <li class="iui-breadcrumbs-separator">
++ 	<svg-chevron-right></svg-chevron-right>
++ </li>
+```
+```diff
+- <span>
+- 	<div>Label</div>
+- 	<div class="iui-description">Sublabel</div>
+- </span>
++ <span class="iui-header-breadcrumb-button-text">
++ 	<span class="iui-header-breadcrumb-button-text-label">Label</span>
++ 	<span class="iui-header-breadcrumb-button-text-sublabel">Sublabel</span>
++ </span>
+```
 
 ### [chore(Tile): Update buttons to use `data-iui-variant` and `data-iui-size`](https://github.com/iTwin/iTwinUI/pull/756/commits/9cb71006a23cd2b173d905af2f52e1259407bf40) (Jon)
 
