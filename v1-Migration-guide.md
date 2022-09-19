@@ -99,6 +99,12 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
   - File Changes
     - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
     - `/icon/mixins.scss` is now `/icon/icon.scss`
+    - `/style/variables.scss` is now `/style/global-variables.scss`
+    - `/icon/variables.scss` is now `/style/icon-sizes.scss`
+    - `/table/variables.scss` is now `/table/table-densities.scss`
+    - `/style/sizes.scss` is now `/avatar/avatar-sizes.scss`
+    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
+    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
     - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
     - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
     - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
@@ -106,6 +112,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
     - `/input-container/input-container.scss` is now `/utils/input-container/input-container.scss`
     - `/notification-marker/notification-marker.scss` is now `/utils/notification-marker/notification-marker.scss`
     - `/popover/popover.scss` is now `/utils/popover/popover.scss`
+
 
 ### [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
   - Class name changes
