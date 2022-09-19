@@ -142,7 +142,56 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 ```
 
 ### [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3) (Adam)
-
+- Image Changes
+	- The `min-height` for `condensed` and `extra-condensed` tables is now `2px` less than the `min-height` for the body cells to be consistent with the default table, resulting in a visual change.
+- File Changes
+	- `/table/condensed.scss` and `/table/extra-condensed.scss` have been replaced with `/table/sizes.scss`
+- Class Name Changes
+	- Row
+		- `iui-row` -> `iui-table-row`
+	- Expandable Row
+		- `iui-row-expander` -> `iui-table-row-expander`
+		- `iui-row-expanded` -> `iui-table-row-expanded`
+		- `iui-expanded-content` -> `iui-table-expanded-content`
+	- Cell
+		- `iui-cell` -> `iui-table-cell`
+		- `iui-cell-end-icon` -> `iui-table-cell-end-icon`
+	- Sticky Columns
+		- `iui-cell-sticky` -> `iui-table-cell-sticky`
+		- `iui-cell-shadow-left` -> `iui-table-cell-shadow-left`
+		- `iui-cell-shadow-right` -> `iui-table-cell-shadow-right`
+	- Resizer
+		- `iui-resizer` -> `iui-table-resizer`
+		- `iui-resizer-bar` -> `iui-table-resizer-bar`
+	- Paginator
+		- `iui-paginator` -> `iui-table-paginator`
+		- `iui-paginator-pages-group` -> `iui-table-paginator-pages-group`
+		- `iui-paginator-page-button` -> `iui-table-paginator-page-button`
+		- `iui-paginator-page-button-small` -> `iui-table-paginator-page-button-small`
+		- `iui-paginator-ellipsis` -> `iui-table-paginator-ellipsis`
+		- `iui-paginator-ellipsis-small` -> `iui-table-paginator-ellipsis-small`
+		- `iui-paginator-page-size-label` -> `iui-table-paginator-page-size-label`
+	- Column Reorder
+		- `iui-reorder-column-left` -> `iui-table-reorder-column-left`
+		- `iui-reorder-column-right` -> `iui-table-reorder-column-right`
+		- `iui-reorder-bar` -> `iui-table-reorder-bar`
+	- Sort
+		- `iui-sort` -> `iui-table-sort`
+	- Filter
+		- `iui-filter-button` -> `iui-table-filter-button`
+		- `iui-column-filter` -> `iui-table-column-filter`
+	- More Options
+		- `iui-more-options` -> `iui-table-more-options`
+	- Aria Attributes
+		- `iui-selected` -> `aria-selected="true"`
+		- `iui-disabled` -> `aria-disabled="true"`
+		- `aria-multiselectable="true"` has been added to `iui-table-body` elements for tables that allow multiple row selection
+	- Date Attributes
+		- `iui-condensed` -> `data-iui-size="condensed"`
+		- `iui-extra-condensed` -> `data-iui-size="extra-condensed"`
+		- `iui-positive` -> `data-iui-status="positive"`
+		- `iui-negative` -> `data-iui-status="negative"`
+		- `iui-warning` -> `data-iui-status="warning"`
 ### [feat(Header): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c06a1fbc6048e4e3dd7dbd9cafc3c4e11fcb10fd) (Jon)
 
 - Class name changes:
