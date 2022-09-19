@@ -96,7 +96,16 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
     - Borders now work correctly for vertical radio tiles, which could change test images.
 
 ### [chore: Review folder structure](https://github.com/iTwin/iTwinUI/pull/756/commits/6993aa2acbfbf0c156b29f4773450c0e88c13018) (Leah)
-  - No changes relevant to users
+  - File Changes
+    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
+    - `/icon/mixins.scss` is now `/icon/icon.scss`
+    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
+    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
+    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
+  - `utils` folder created and now contains `input-container`, `notifictation-marker`, and `popover`
+    - `/input-container/input-container.scss` is now `/utils/input-container/input-container.scss`
+    - `/notification-marker/notification-marker.scss` is now `/utils/notification-marker/notification-marker.scss`
+    - `/popover/popover.scss` is now `/utils/popover/popover.scss`
 
 ### [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
   - Class name changes
