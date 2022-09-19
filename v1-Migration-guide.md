@@ -3,7 +3,7 @@ Note: Info to write should only relate to items users (or ourselves in the react
 Based on https://github.com/iTwin/iTwinUI/pull/756
 
 ## To Do
-- [ ] [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d) (Adam)
+- [x] [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d) (Adam)
 - [x] [chore(Inputs): Break /inputs/ into multiple folders.](https://github.com/iTwin/iTwinUI/pull/756/commits/d5d6f1ed458f87017e3f0bcb5d180b8ebe85eb99) (Jon)
 - [ ] [chore: Clean up z-index values](https://github.com/iTwin/iTwinUI/pull/756/commits/08433222c38749fcb5078e744c0f22b2c512559b) (Adam)
 - [x] [chore: Rename Components](https://github.com/iTwin/iTwinUI/pull/756/commits/702786b644b33ae85c4c4acba4ba6441e70c3597) (Leah)
@@ -44,6 +44,15 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 ## Descriptions
 
 ### [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d) (Adam)
+- Image Changes
+	- The demo for `iui-sticky` has been updated to better reflect the change from `position: absolute` to `position: sticky`
+- Class Changes
+	- `iui-button iui-borderless iui-small` -> `iui-alert-button`
+	- `iui-button-icon` -> `iui-alert-button-icon`
+	- `iui-alert iui-positive` -> `iui-alert-positive`
+	- `iui-alert iui-negative` -> `iui-alert-negative`
+	- `iui-alert iui-warning` -> `iui-alert-warning`
+	- `iui-alert iui-informational` -> `iui-alert-informational`
 
 ### [chore(Inputs): Break /inputs/ into multiple folders](https://github.com/iTwin/iTwinUI/pull/756/commits/d5d6f1ed458f87017e3f0bcb5d180b8ebe85eb99) (Jon)
   - `inputs.css` is now split into separate CSS files:
