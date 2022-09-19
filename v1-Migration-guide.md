@@ -38,7 +38,8 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [x] ~~[chore: Update test images and fix bad rebase](https://github.com/iTwin/iTwinUI/pull/756/commits/5c9ba42ce979aba765d0a2d9797cf72d339786c1) (Mayank)~~
 - [x] [feat: Use itwinui-variables](https://github.com/iTwin/iTwinUI/pull/756/commits/ca42d732feda861bf3d3e10c2b358fa59ad0f419) (Mayank)
 - [ ] [fix(style): Updating components height](https://github.com/iTwin/iTwinUI/pull/756/commits/8e61ebb012727ed9bb57f47fd95cf33248db8cde) (Greta)
-- [ ] [fix(Slider): Fixed vertical & horizontal slider icons misalignment](https://github.com/iTwin/iTwinUI/pull/756/commits/18e22c39b1c9bd7dfd4d9c198c6dba33475e97a9) (Rohan)
+- [x] [fix(Slider): Fixed vertical & horizontal slider icons misalignment](https://github.com/iTwin/iTwinUI/pull/756/commits/18e22c39b1c9bd7dfd4d9c198c6dba33475e97a9) (Rohan)
+- [x] [fix(Slider): Dynamic resize of rail based on label size](https://github.com/iTwin/iTwinUI/pull/756/commits/d93f55aede62594334c4210a0a5834a44bfe8c15) (Rohan)
 
 ## Descriptions
 
@@ -231,5 +232,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 ### [fix(style): Updating components height](https://github.com/iTwin/iTwinUI/pull/756/commits/8e61ebb012727ed9bb57f47fd95cf33248db8cde) (Greta)
 
 ### [fix(Slider): Fixed vertical & horizontal slider icons misalignment](https://github.com/iTwin/iTwinUI/pull/756/commits/18e22c39b1c9bd7dfd4d9c198c6dba33475e97a9) (Rohan)
-  - The min and max labels are in-line with the rail on the same axis
-  - If your labels are larger than the width/height set in this commit `var(--iui-size-l)` (`1.5rem`), you have to override the `width`/`height` value set in the class to be more than that
+  - The min and max Slider labels are in-line with the rail on the same axis
+
+### [fix(Slider): Dynamic resize of rail based on label size](https://github.com/iTwin/iTwinUI/pull/756/commits/d93f55aede62594334c4210a0a5834a44bfe8c15) (Rohan)
+  - The min and max Slider labels now have a min-width/height for horizontal/vertical sliders respectively.
