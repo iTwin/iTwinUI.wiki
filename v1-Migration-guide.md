@@ -30,7 +30,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [x] [feat: Remove `iui-textarea`](https://github.com/iTwin/iTwinUI/pull/756/commits/f68e9dbf9c4de0d3fdc2c09bfa5bf304f404b6da) (Mayank)
 - [x] [feat(Menu): Add CSS variable for max-height on scrollable menu](https://github.com/iTwin/iTwinUI/pull/756/commits/804c819792ec382f83a357cd855f407a6e1f5c4d) (Jon)
 - [x] [fix(Menu): Define color on menu item](https://github.com/iTwin/iTwinUI/pull/756/commits/a1549f949d43515bda8bdd980243d7b22655367a) (Jon)
-- [ ] [feat: Update border-radius of remaining components](https://github.com/iTwin/iTwinUI/pull/756/commits/38d36fd163a8b861c2872380623efacee030b8ce) (Mayank)
+- [x] ~~[feat: Update border-radius of remaining components](https://github.com/iTwin/iTwinUI/pull/756/commits/38d36fd163a8b861c2872380623efacee030b8ce) (Mayank)~~
 - [x] [feat: Move visually-hidden from global to utils](https://github.com/iTwin/iTwinUI/pull/756/commits/95ce58c88da1fc50d52292f3d7dced235d299adb) (Mayank)
 - [x] [fix(Dialog): Add `position: fixed` as an option for dialogs](https://github.com/iTwin/iTwinUI/pull/756/commits/bf38b24cd47e7980084bc59546b73049a4a284e3) (Jon/Leah)
 - [x] [fix(Table): Keyboard Navigation Support](https://github.com/iTwin/iTwinUI/pull/756/commits/1ea488c4d4755ebb8853db20e896af5153d3e199) (Leah)
