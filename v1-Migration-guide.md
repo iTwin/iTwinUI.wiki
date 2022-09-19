@@ -5,9 +5,9 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 ## To Do
 - [x] [feat(Alert): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/97744c308387c86a827dca40187b6ea9e1b1a53d) (Adam)
 - [x] [chore(Inputs): Break /inputs/ into multiple folders.](https://github.com/iTwin/iTwinUI/pull/756/commits/d5d6f1ed458f87017e3f0bcb5d180b8ebe85eb99) (Jon)
-- [ ] [chore: Clean up z-index values](https://github.com/iTwin/iTwinUI/pull/756/commits/08433222c38749fcb5078e744c0f22b2c512559b) (Adam)
+- [x] [chore: Clean up z-index values](https://github.com/iTwin/iTwinUI/pull/756/commits/08433222c38749fcb5078e744c0f22b2c512559b) (Adam)
 - [x] [chore: Rename Components](https://github.com/iTwin/iTwinUI/pull/756/commits/702786b644b33ae85c4c4acba4ba6441e70c3597) (Leah)
-- [ ] [chore: Remove themed mixin](https://github.com/iTwin/iTwinUI/pull/756/commits/4048254a1a1a8d5d98108b86d027e1ee8fffe90a) (Adam)
+- [x] [chore: Remove themed mixin](https://github.com/iTwin/iTwinUI/pull/756/commits/4048254a1a1a8d5d98108b86d027e1ee8fffe90a) (Adam)
 - [x] [chore: Remove global style reset](https://github.com/iTwin/iTwinUI/pull/756/commits/710384125cfafc20a0aa735460f8d143d10d5828) (Leah)
 - [x] [chore: Remove IE support](https://github.com/iTwin/iTwinUI/pull/756/commits/bd8cf83de230656e8c2a851d063cfbbf52926aaa) (Adam)
 - [ ] [feat(style): Add `Noto` font family](https://github.com/iTwin/iTwinUI/pull/756/commits/478bd9e141d0448c245a1246404dcb47e63cb035) (Greta)
@@ -64,6 +64,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 
 
 ### [chore: Clean up z-index values](https://github.com/iTwin/iTwinUI/pull/756/commits/08433222c38749fcb5078e744c0f22b2c512559b) (Adam)
+  - No changes relevant to users
 
 ### [chore: Rename Components](https://github.com/iTwin/iTwinUI/pull/756/commits/702786b644b33ae85c4c4acba4ba6441e70c3597) (Leah)
   - The custom HTML element `<user-icon />` imported from `/assets/userIcon.js` is now `<x-avatar />` imported from `/assets/avatar.js`
@@ -85,6 +86,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
     - `/toast-notification/toast.scss` is now `/toast/toast.scss`
 
 ### [chore: Remove themed mixin](https://github.com/iTwin/iTwinUI/pull/756/commits/4048254a1a1a8d5d98108b86d027e1ee8fffe90a) (Adam)
+  - No changes relevant to users
 
 ### [chore: Remove global style reset](https://github.com/iTwin/iTwinUI/pull/756/commits/710384125cfafc20a0aa735460f8d143d10d5828) (Leah)
   - No changes relevant to users
