@@ -9,7 +9,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [x] [chore: Rename Components](https://github.com/iTwin/iTwinUI/pull/756/commits/702786b644b33ae85c4c4acba4ba6441e70c3597) (Leah)
 - [ ] [chore: Remove themed mixin](https://github.com/iTwin/iTwinUI/pull/756/commits/4048254a1a1a8d5d98108b86d027e1ee8fffe90a) (Adam)
 - [x] [chore: Remove global style reset](https://github.com/iTwin/iTwinUI/pull/756/commits/710384125cfafc20a0aa735460f8d143d10d5828) (Leah)
-- [ ] [chore: Remove IE support](https://github.com/iTwin/iTwinUI/pull/756/commits/bd8cf83de230656e8c2a851d063cfbbf52926aaa) (Adam)
+- [x] [chore: Remove IE support](https://github.com/iTwin/iTwinUI/pull/756/commits/bd8cf83de230656e8c2a851d063cfbbf52926aaa) (Adam)
 - [ ] [feat(style): Add `Noto` font family](https://github.com/iTwin/iTwinUI/pull/756/commits/478bd9e141d0448c245a1246404dcb47e63cb035) (Greta)
 - [x] [chore: Add `box-sizing: border box` as default](https://github.com/iTwin/iTwinUI/pull/756/commits/49fa0e5568370752fe52520e57d998b87bec0840) (Leah)
 - [x] [chore: Review radio tile responsive design](https://github.com/iTwin/iTwinUI/pull/756/commits/a59b53c3b80b17611022e71277d37a7d77fd309d) (Leah)
@@ -90,6 +90,8 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
   - No changes relevant to users
 
 ### [chore: Remove IE support](https://github.com/iTwin/iTwinUI/pull/756/commits/bd8cf83de230656e8c2a851d063cfbbf52926aaa) (Adam)
+  - IE-specific support for `progress-indicator` has been removed in the progress indicator demo page
+  - Any IE workarounds for iTwinUI-react can now be removed
 
 ### [feat(style): Add `Noto` font family](https://github.com/iTwin/iTwinUI/pull/756/commits/478bd9e141d0448c245a1246404dcb47e63cb035) (Greta)
 
