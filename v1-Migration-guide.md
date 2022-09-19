@@ -16,7 +16,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [x] [chore: Review folder structure](https://github.com/iTwin/iTwinUI/pull/756/commits/6993aa2acbfbf0c156b29f4773450c0e88c13018) (Leah)
 - [x] [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
 - [x] [feat(WorkflowDiagram): Separate workflow diagram from stepper](https://github.com/iTwin/iTwinUI/pull/756/commits/2304649e9ed9b52ae7e17330384d9321b978f73f) (Jon)
-- [ ] [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3) (Adam)
+- [x] [feat(Table): Class refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/76704f0e3ad517ddd6aab22bb396d7e79b016ec3) (Adam)
 - [x] ~~[test: Fix imports in new html pages](https://github.com/iTwin/iTwinUI/pull/756/commits/bdc8ff45ab1c8ffaddc75dd51e5e5052261cec2f) (Mayank)~~
 - [x] [feat(Header): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c06a1fbc6048e4e3dd7dbd9cafc3c4e11fcb10fd) (Jon)
 - [x] ~~[chore(Tile): Update buttons to use `data-iui-variant` and `data-iui-size`](https://github.com/iTwin/iTwinUI/pull/756/commits/9cb71006a23cd2b173d905af2f52e1259407bf40) (Jon)~~
