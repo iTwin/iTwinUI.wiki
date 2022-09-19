@@ -68,6 +68,12 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
     - `iui-wizard-step-name` is now `iui-stepper-step-name`
     - `iui-wizard-track-content` is now `iui-stepper-track-content`
     - Any other class names with `iui-wizard-` are now `iui-stepper-`
+  - File Changes
+    - `/wizard/wizard.scss` is now `/stepper/stepper.scss`
+    - `/wizard/workflow.scss` is now `/stepper/workflow.scss`
+    - `/wizard/long.scss` is now `/stepper/long.scss`
+    - `/user-icon/user-icon.scss` is now `/avatar/avatar.scss`
+    - `/toast-notification/toast.scss` is now `/toast/toast.scss`
 
 ### [chore: Remove themed mixin](https://github.com/iTwin/iTwinUI/pull/756/commits/4048254a1a1a8d5d98108b86d027e1ee8fffe90a) (Adam)
 
