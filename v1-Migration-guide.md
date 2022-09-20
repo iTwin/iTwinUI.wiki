@@ -125,17 +125,13 @@ These fonts can be found:
     - `/style/variables.scss` is now `/style/global-variables.scss`
     - `/icon/variables.scss` is now `/style/icon-sizes.scss`
     - `/table/variables.scss` is now `/table/table-densities.scss`
-    - `/style/sizes.scss` is now `/avatar/avatar-sizes.scss`
-    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
-    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
-    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
-    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
-    - `/avatar/sizes.scss` is now `/avatar/avatar-sizes.scss`
+    - `iui-anchor` was moved from `/style/anchor` to `/anchor/anchor.scss`
   - `utils` folder created and now contains `input-container`, `notifictation-marker`, and `popover`
     - `/input-container/input-container.scss` is now `/utils/input-container/input-container.scss`
     - `/notification-marker/notification-marker.scss` is now `/utils/notification-marker/notification-marker.scss`
     - `/popover/popover.scss` is now `/utils/popover/popover.scss`
-
+    - `/style/mixins.scss` is now `/utils/mixins.scss`
+      - `iui-ripple` was moved from `/style/ripple.scss` into `/utils/mixins.scss`
 
 ### [feat(Button): Class name & specificity refactor](https://github.com/iTwin/iTwinUI/pull/756/commits/c1501a6f01ee3017247ebd08f64cd955fb2cd1ae) (Jon)
   - Class name changes
