@@ -97,6 +97,10 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 
 ### [feat(style): Add `Noto` font family](https://github.com/iTwin/iTwinUI/pull/756/commits/478bd9e141d0448c245a1246404dcb47e63cb035) (Greta)
 
+- Typography changes
+  - Text font changed to Noto Sans
+  - Monospace font changed to Noto Sans Mono
+
 ### [chore: Add `box-sizing: border box` as default](https://github.com/iTwin/iTwinUI/pull/756/commits/49fa0e5568370752fe52520e57d998b87bec0840) (Leah)
   - Image Changes
     - Default `headers` are a bit taller and slim `headers` are a bit shorter.
