@@ -101,6 +101,12 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
   - Text font changed to Noto Sans
   - Monospace font changed to Noto Sans Mono
 
+Users need to manually add to their projects Noto Sans font weights 300, 400 (regular and italic), 600, 700, and Noto Sans Mono.
+
+These fonts can be found:
+  - Google fonts ([Noto Sans](https://fonts.google.com/noto/specimen/Noto+Sans?query=noto+sans) and [Noto Sans Mono](https://fonts.google.com/noto/specimen/Noto+Sans+Mono?query=noto+sans+mono))
+  - Fontsource ([Noto Sans](https://fontsource.org/fonts/noto-sans) and [Noto Sans Mono](https://fontsource.org/fonts/noto-sans-mono))
+
 ### [chore: Add `box-sizing: border box` as default](https://github.com/iTwin/iTwinUI/pull/756/commits/49fa0e5568370752fe52520e57d998b87bec0840) (Leah)
   - Image Changes
     - Default `headers` are a bit taller and slim `headers` are a bit shorter.
