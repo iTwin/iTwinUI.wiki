@@ -40,6 +40,7 @@ Based on https://github.com/iTwin/iTwinUI/pull/756
 - [x] [fix(style): Updating components height](https://github.com/iTwin/iTwinUI/pull/756/commits/8e61ebb012727ed9bb57f47fd95cf33248db8cde) (Greta)
 - [x] [fix(Slider): Fixed vertical & horizontal slider icons misalignment](https://github.com/iTwin/iTwinUI/pull/756/commits/18e22c39b1c9bd7dfd4d9c198c6dba33475e97a9) (Rohan)
 - [x] [fix(Slider): Dynamic resize of rail based on label size](https://github.com/iTwin/iTwinUI/pull/756/commits/d93f55aede62594334c4210a0a5834a44bfe8c15) (Rohan)
+- [x] [chore(Table): Row selection count for paginator](https://github.com/iTwin/iTwinUI/pull/756/commits/b67cfac985e5e7668eaee58ec7a4eb0cb937f13e) (Adam)
 
 ## Descriptions
 
@@ -331,3 +332,8 @@ These fonts can be found:
 
 ### [fix(Slider): Dynamic resize of rail based on label size](https://github.com/iTwin/iTwinUI/pull/756/commits/d93f55aede62594334c4210a0a5834a44bfe8c15) (Rohan)
   - The min and max Slider labels now have a min-width/height for horizontal/vertical sliders respectively.
+
+### [chore(Table): Row selection count for paginator](https://github.com/iTwin/iTwinUI/pull/756/commits/b67cfac985e5e7668eaee58ec7a4eb0cb937f13e) (Adam)
+
+- Image changes
+  - Row selection count has been added to the table demo page resulting in an image change.
