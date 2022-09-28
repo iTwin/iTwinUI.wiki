@@ -297,3 +297,14 @@ These fonts can be found:
 
 - Image changes
   - Row selection count has been added to the table demo page resulting in an image change.
+
+### feat: Unified disabled & loading states (Jon)
+
+- Class name changes:
+  - Tile `class="iui-progress"` should be `class="iui-loading"`
+  - Table `class="iui-loading" introduced.
+- Image changes across checkbox, table, & tile:
+  - Disabled state: muted text, grayscale icon, disabled cursor.
+  - Loading state: muted text, grayscale icon, loading cursor, italic text.
+- Interaction changes across table & tile:
+  - More options button is available & no longer hidden / disabled.
