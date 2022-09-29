@@ -298,7 +298,7 @@ These fonts can be found:
 - Image changes
   - Row selection count has been added to the table demo page resulting in an image change.
 
-### feat: Unified disabled & loading states (Jon)
+### [feat: Unified disabled & loading states](https://github.com/iTwin/iTwinUI/pull/756/commits/e012ec3353a875ce73ab7a5a54b90b752cdde5ea) (Jon)
 
 - Class name changes:
   - Tile `class="iui-progress"` should be `class="iui-loading"`
