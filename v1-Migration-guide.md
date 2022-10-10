@@ -308,3 +308,7 @@ These fonts can be found:
   - Loading state: muted text, grayscale icon, loading cursor, italic text.
 - Interaction changes across table & tile:
   - More options button is available & no longer hidden / disabled.
+
+### fix: Make dialog positioned and remove unneeded styles ([#773](https://github.com/iTwin/iTwinUI/pull/773))
+
+- Default position is `fixed`, and `data-iui-relative=true` can be specified to make it `absolute`
