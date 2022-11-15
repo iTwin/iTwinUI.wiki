@@ -129,8 +129,8 @@ Notes for migrating:
   - `$iui-font-family` has been removed. No direct counterpart.
   - `$iui-font-loaded-class` has been removed. No direct counterpart.
   - Font Size Variables
-    - `$iui-font-size`             > `--iui-font-size-0`
-    - `$iui-font-size-small`       > `--iui-font-size-1`
+    - `$iui-font-size-small`       > `--iui-font-size-0`
+    - `$iui-font-size`             > `--iui-font-size-1`
     - `$iui-font-size-leading`     > `--iui-font-size-2`
     - `$iui-font-size-subheading`  > `--iui-font-size-3`
     - `$iui-font-size-title`       > `--iui-font-size-4`
