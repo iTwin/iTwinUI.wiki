@@ -1,101 +1,131 @@
-# Variables
 SASS variables (in the format `$iui-variable-name`) have been replaced with CSS variables (in the format `--iui-variable-name`). Many of the variable names have been changed to better communicate their use. Additionally, some variables have been removed entirely, some new variables have been added, and some variables have significantly changed their usage and don't have one-to-one counterparts. Variables not mentioned have not changed names and only need to be converted from SASS to CSS.
 
 You can see the changes made to iTwinUI (CSS) recently for CSS v1 at the [iTwinUI v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-v1-migration-guide). You can see the changes made to iTwinUI React recently for v2 at the [iTwinUI react v2 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v2-migration-guide).
 
 Notes for migrating:
-- If SASS variables were being mathematically manipulated, their CSS counterparts will need to be surrounded by `calc(...)` to operate correctly.
-- CSS variables need to be surrounded by `var(...)` to work.
+- The `primary` color has been split into `accent` & `informational`. You must decide which makes the most sense:
+  - Use `accent` when you want to use the brand color.
+  - Use `informational` when you need to designate the status of informational.
+- If SASS variables were being mathematically manipulated, their CSS counterparts will need to be surrounded by `calc(...)` to operate correctly. [See more here.](https://developer.mozilla.org/en-US/docs/Web/CSS/calc)
+- CSS variables need to be surrounded by `var(...)` to work. [See more here.](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+- To combine a color with opacity, use the [HSL variables](#) like below. [See more here.](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl)
+  ```css
+  background-color: hsl( var(--iui-color-accent-hsl) / var(--iui-opacity-6) );
+  ```
 
-## Theming
+# Theming
 
-### Background colors
-  - `$iui-color-background-1`   > `--iui-color-background`
-  - `$iui-color-background-2`   > `--iui-color-background-backdrop`
-  - `$iui-color-background-3`   > No direct counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
-  - `$iui-color-background-4`   > No direct counterpart - if you're using this as a background, you should consider changing to use `--iui-color-background`.
-  - `$iui-color-background-5`   > No direct counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
-  - If using `$iui-color-background-4` or `$iui-color-background-5` as a border:
-    - `$iui-color-background-4` > `--iui-color-border-subtle`
-    - `$iui-color-background-5` > `--iui-color-border`
-    - NEW Border Color Variable:  `--iui-color-border-disabled`
-  - Use `--iui-color-background-zebra` for zebra striping.
-  - Use `--iui-color-background-hover` for the hover state for `$iui-color-background`.
-  - Use `--iui-color-background-backdrop-hover` for the hover state for `$iui-color-background-backdrop`.
-  - `$iui-color-background-1-overlay`  > `--iui-color-background-hover`
-  - `$iui-color-background-disabled`   > `--iui-color-background-disabled`
-  - `$iui-color-background-primary`    > `--iui-color-background-informational` or `--iui-color-background-accent`
-    - * Currently the default for 'accent' is the same as 'informational', but branding colors can be introduced by replacing `--iui-color-background-accent`
-  - `$iui-color-background-primary-overlay`   > `--iui-color-background-accent-hover` or `--iui-color-background-informational-hover`
-    - * Currently the default for 'accent' is the same as 'informational', but branding colors can be introduced by replacing `--iui-color-background-accent`
-  - `$iui-color-background-positive-overlay`  > `--iui-color-background-positive-hover`
-  - `$iui-color-background-warning-overlay`   > `--iui-color-background-warning-hover`
-  - `$iui-color-background-negative-overlay`  > `--iui-color-background-negative-hover`
-  - NEW Background Color Variables
-    - `--iui-color-background-accent-muted`
-    - `--iui-color-background-informational-muted`
-    - `--iui-color-background-positive-muted`
-    - `--iui-color-background-warning-muted`
-    - `--iui-color-background-negative-muted`
-  - `--iui-color-background-transparent-hover` (used by borderless buttons for hover)
+## Background colors
+- `$iui-color-background-1`                 > `--iui-color-background`
+- `$iui-color-background-1-overlay`         > `--iui-color-background-hover`
+- `$iui-color-background-2`                 > `--iui-color-background-backdrop`
+- `$iui-color-background-disabled`          > `--iui-color-background-disabled`
+- `$iui-color-background-primary`           > `--iui-color-background-accent` or `--iui-color-background-informational`
+- `$iui-color-background-primary-overlay`   > `--iui-color-background-accent-hover` or `--iui-color-background-informational-hover`
+- `$iui-color-background-positive`          > `--iui-color-background-positive`
+- `$iui-color-background-positive-overlay`  > `--iui-color-background-positive-hover`
+- `$iui-color-background-warning`           > `--iui-color-background-warning`
+- `$iui-color-background-warning-overlay`   > `--iui-color-background-warning-hover`
+- `$iui-color-background-negative`          > `--iui-color-background-negative`
+- `$iui-color-background-negative-overlay`  > `--iui-color-background-negative-hover`
 
-### Text colors
-  - `$iui-text-color`              > `--iui-color-text`
-  - `$iui-text-color-muted`        > `--iui-color-text-muted`
-  - `$iui-text-color-placeholder`  > --iui-color-text-disabled` (confusing, clarify???)
-  - NEW Text Color Variables
-    - `--iui-color-text-hover`
-    - `--iui-color-text-accent`
-    - `--iui-color-text-accent-hover`
-    - `--iui-color-text-informational`
-    - `--iui-color-text-informational-hover`
-    - `--iui-color-text-positive`
-    - `--iui-color-text-positive-hover`
-    - `--iui-color-text-warning`
-    - `--iui-color-text-warning-hover`
-    - `--iui-color-text-negative`
-    - `--iui-color-text-negative-hover`
+### New background colors
+- `--iui-color-background-backdrop-hover`: hover state for `$iui-color-background-backdrop`.
+- `--iui-color-background-zebra`: zebra striping for table rows, color is halfway between `--iui-color-background` & `--iui-color-background-backdrop`.
+- `--iui-color-background-accent-muted`: a muted color of `--iui-color-background-accent` that `--iui-color-text` can safely be placed on.
+- `--iui-color-background-informational-muted`: a muted color of `--iui-color-background-informational` that `--iui-color-text` can safely be placed on.
+- `--iui-color-background-positive-muted`: a muted color of `--iui-color-background-positive` that `--iui-color-text` can safely be placed on.
+- `--iui-color-background-warning-muted`: a muted color of `--iui-color-background-warning` that `--iui-color-text` can safely be placed on.
+- `--iui-color-background-negative-muted`: a muted color of `--iui-color-background-negative` that `--iui-color-text` can safely be placed on.
+- `--iui-color-background-transparent-hover`: used by borderless buttons for hover.
 
-### Icons colors
-  - `$iui-icons-color`                       > `--iui-color-icon-muted`
-  - `$iui-icons-color-actionable`            > `--iui-color-icon`
-  - `$iui-icons-color-actionable-hover`      > `--iui-color-icon-hover`
-  - `$iui-icons-color-actionable-disabled`   > `--iui-color-icon-disabled`
-  - `$iui-icons-color-primary`               > `--iui-color-icon-accent` or `--iui-color-icon-informational`
-  - `$iui-icons-color-positive`              > `--iui-color-icon-positive`
-  - `$iui-icons-color-warning`               > `--iui-color-icon-warning`
-  - `$iui-icons-color-negative`              > `--iui-color-icon-negative`
-  - NEW Icons Color Variables
-    - `--iui-color-icon-muted-hover`
-- Foreground Color Variables
-  - `$iui-color-foreground-accessory`  > `--iui-color-white`
-  - `$iui-color-foreground-primary`    > `--iui-color-icon` or `--iui-color-border` or `--iui-color-text-accent` or `--iui-color-text-informational`
-    - * Use relevant variable.
-  - `$iui-color-foreground-positive`   > `--iui-color-icon` or `--iui-color-border` or `--iui-color-text-positive`
-    - * Use relevant variable.
-  - `$iui-color-foreground-warning`    > `--iui-color-icon` or `--iui-color-border` or `--iui-color-text-warning`
-    - * Use relevant variable.
-  - `$iui-color-foreground-negative`   > `--iui-color-icon` or `--iui-color-border` or `--iui-color-text-negative`
-    - * Use relevant variable.
-  - `--iui-color-foreground-body-rgb`      > `--iui-color-foreground-hsl`
-  - NEW Foreground Color Variable:           `--iui-color-background-hsl`
-  - `--iui-color-foreground-primary-rgb`   > `--iui-color-accent-hsl` or `--iui-color-informational-hsl`
-  - `--iui-color-foreground-positive-rgb`  > `--iui-color-positive-hsl`
-  - `--iui-color-foreground-warning-rgb`   > `--iui-color-warning-hsl`
-  - `--iui-color-foreground-negative-rgb`  > `--iui-color-negative-hsl`
-  - RGBA usage should be converted to HSL.
-    - rgba( var(--iui-color-foreground-body-rgb), var(--iui-opacity-6) ) > hsl( var(--iui-color-foreground-hsl) / var(--iui-opacity-6) )
-  - For inputs:
-    - `$iui-color-foreground-body-x` > `--iui-color-border-foreground` and `--iui-color-border-foreground-hover`
-    - `$iui-color-foreground-body-invert` has been removed. No direct counterpart.
+### Removed background colors
+- `$iui-color-background-3`: if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
+- `$iui-color-background-4`: if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
+- `$iui-color-background-5`: if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
 
-## Other
+## Border colors
+- `$iui-color-background-4`         > `--iui-color-border-subtle`
+- `$iui-color-background-5`         > `--iui-color-border`
+- `$iui-color-background-border`    > `--iui-color-border`
+- `$iui-color-foreground-primary`   > `--iui-color-border-accent` or `--iui-color-border-informational`
+- `$iui-color-foreground-positive`  > `--iui-color-border-positive`
+- `$iui-color-foreground-warning`   > `--iui-color-border-warning`
+- `$iui-color-foreground-negative`  > `--iui-color-border-negative`
 
-- `$iui-color-dataviz-*` have been removed as iTwinUI is not using these variables. To continue using the colors
-- `$iui-color-system-*` have been removed as iTwinUI is not using these variables. To continue using the colors, 
-- `$iui-baseline` has been removed. The closest variable is `--iui-size-s` (12px). Line height was also changed from 22px to 24px, so 12px would be half of line height.
+### New border colors
+- `--iui-color-border-foreground`: for input elements.
+- `--iui-color-border-foreground-hover`: for input elements when hovered.
+- `--iui-color-border-disabled`: for input elements when disabled.
 
-### Elevation / Shadow
+## Text colors
+- `$iui-text-color`                 > `--iui-color-text`
+- `$iui-text-color-muted`           > `--iui-color-text-muted`
+- `$iui-text-color-placeholder`     > `--iui-color-text-disabled`
+- `$iui-color-foreground-primary`   > `--iui-color-text-accent` or `--iui-color-text-informational`
+- `$iui-color-foreground-positive`  > `--iui-color-text-positive`
+- `$iui-color-foreground-warning`   > `--iui-color-text-warning`
+- `$iui-color-foreground-negative`  > `--iui-color-text-negative`
+
+### New text colors
+- `--iui-color-text-hover`: for `--iui-color-text` when hovered.
+- `--iui-color-text-accent-hover`: for `--iui-color-text-accent` when hovered.
+- `--iui-color-text-informational-hover`: for `--iui-color-text-informational` when hovered.
+- `--iui-color-text-positive-hover`: for `--iui-color-text-positive` when hovered.
+- `--iui-color-text-warning-hover`: for `--iui-color-text-warning` when hovered.
+- `--iui-color-text-negative-hover`: for `--iui-color-text-negative` when hovered.
+
+## Icon colors
+- `$iui-icons-color`                       > `--iui-color-icon-muted`
+- `$iui-icons-color-actionable`            > `--iui-color-icon`
+- `$iui-icons-color-actionable-hover`      > `--iui-color-icon-hover`
+- `$iui-icons-color-actionable-disabled`   > `--iui-color-icon-disabled`
+- `$iui-icons-color-primary`               > `--iui-color-icon-accent` or `--iui-color-icon-informational`
+- `$iui-icons-color-positive`              > `--iui-color-icon-positive`
+- `$iui-icons-color-warning`               > `--iui-color-icon-warning`
+- `$iui-icons-color-negative`              > `--iui-color-icon-negative`
+
+### New icon colors
+- `--iui-color-icon-muted-hover`: for `--iui-color-icon-muted` when hovered.
+
+## Foreground colors
+- `$iui-color-foreground-accessory`     > `--iui-color-white`
+
+### Removed foreground colors
+- `$iui-color-foreground-body-invert`: no direct counterpart.
+
+## RGBA / HSL colors
+- `$iui-color-foreground-body-rgb`      > `--iui-color-foreground-hsl`
+- `$iui-color-foreground-primary-rgb`   > `--iui-color-accent-hsl` or `--iui-color-informational-hsl`
+- `$iui-color-foreground-positive-rgb`  > `--iui-color-positive-hsl`
+- `$iui-color-foreground-warning-rgb`   > `--iui-color-warning-hsl`
+- `$iui-color-foreground-negative-rgb`  > `--iui-color-negative-hsl`
+
+### New RGBA / HSL colors
+- `--iui-color-background-hsl`: for when you need to use `--iui-color-background` with opacity.
+
+# Non-theming
+
+## Colors
+
+### New colors
+- `--iui-color-background-skyblue`
+- `--iui-color-background-celery`
+- `--iui-color-background-froly`
+- `--iui-color-background-steelblue`
+- `--iui-color-background-sunglow`
+- `--iui-color-background-seabuckthorn`
+- `--iui-color-background-montecarlo`
+- `--iui-color-background-poloblue`
+- `--iui-color-background-bouquet`
+- `--iui-color-background-ash`
+- `--iui-color-background-oak`
+
+### Removed colors
+- `$iui-color-dataviz-*`: please hardcode the previous values.
+- `$iui-color-system-*`: please hardcode `<named-color>` values. [See more here.](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color)
+
+## Elevation / Shadow
   - `$iui-elevation-0`   > `--iui-shadow-0`
   - `$iui-elevation-2`   > `--iui-shadow-1`
   - `$iui-elevation-4`   > `--iui-shadow-2`
@@ -103,13 +133,13 @@ Notes for migrating:
   - `$iui-elevation-16`  > `--iui-shadow-4`
   - `$iui-elevation-24`  > `--iui-shadow-5`
 
-### Speed / Duration
+## Speed / Duration
   - `$iui-speed-instant`   > `--iui-duration-0`
   - `$iui-speed-fast`      > `--iui-duration-1`
   - `$iui-speed`           > `--iui-duration-2`
   - `$iui-speed-slow`      > `--iui-duration-3`
 
-### Sizes
+## Sizes
   - `$iui-xxs`   > `--iui-size-3xs`
   - `$iui-xs`    > `--iui-size-2xs`
   - `$iui-s`     > `--iui-size-xs`
@@ -120,26 +150,35 @@ Notes for migrating:
   - `$iui-xxl`   > `--iui-size-2xl`
   - `$iui-3xl`   > `--iui-size-3xl`
 
-### Border radius
+## Border radius
 - `$iui-border-radius` > `--iui-border-radius-1`
 - `$iui-border-radius-round` > `--iui-border-radius-round`
 
-### Components
-- `$iui-component-offset` has been removed. No direct counterpart.
-- `$iui-component-padding-vertical-small` has been removed. No direct counterpart.
-- `$iui-component-padding-vertical-large` has been removed. No direct counterpart.
+## Component specific
+- `$iui-component-height`       > `--iui-component-height`
+- `$iui-component-height-small` > `--iui-component-height-small`
+- `$iui-component-height-large` > `--iui-component-height-large`
 
-### Blur
-- `$iui-blur-filter` has been removed. No direct counterpart.
+### Removed component specific
+- `$iui-component-offset`: no direct counterpart.
+- `$iui-component-padding-vertical-small`: no direct counterpart.
+- `$iui-component-padding-vertical-large`: no direct counterpart.
 
-### Font families
-- `$iui-sans`        > `--iui-font-sans`
+## Blur
+
+### Removed blur
+- `$iui-blur-filter`: no direct counterpart, please hardcode the previous value of `blur(5px)`.
+
+## Font families
+- `$iui-font-family` > `--iui-font-sans`
 - `$iui-monospace`   > `--iui-font-mono`
-- `$iui-sans-fallback` has been removed. No direct counterpart.
-- `$iui-font-family` has been removed. No direct counterpart.
-- `$iui-font-loaded-class` has been removed. No direct counterpart.
 
-### Font sizes
+### Removed font families
+- `$iui-sans`: was used as part of `$iui-font-family`, please use `--iui-font-sans`.
+- `$iui-sans-fallback`: no direct counterpart.
+- `$iui-font-loaded-class`: no direct counterpart.
+
+## Font sizes
 - `$iui-font-size-small`       > `--iui-font-size-0`
 - `$iui-font-size`             > `--iui-font-size-1`
 - `$iui-font-size-leading`     > `--iui-font-size-2`
@@ -147,10 +186,24 @@ Notes for migrating:
 - `$iui-font-size-title`       > `--iui-font-size-4`
 - `$iui-font-size-headline`    > `--iui-font-size-5`
 
-### Font cap sizes
-- `$iui-cap-size` has been removed. No direct counterpart.
-- `$iui-cap-size-small` has been removed. No direct counterpart.
-- `$iui-cap-size-leading` has been removed. No direct counterpart.
-- `$iui-cap-size-subheading` has been removed. No direct counterpart.
-- `$iui-cap-size-title` has been removed. No direct counterpart.
-- `$iui-cap-size-headline` has been removed. No direct counterpart.
+## Font weights
+- `$iui-font-weight-light`    > `--iui-font-weight-light`
+- `$iui-font-weight-normal`   > `--iui-font-weight-normal`
+- `$iui-font-weight-semibold` > `--iui-font-weight-semibold`
+- `$iui-font-weight-bold`     > `--iui-font-weight-bold`
+
+## Font cap sizes
+
+## Removed font cap sizes
+- `$iui-cap-size`: no direct counterpart.
+- `$iui-cap-size-small`: no direct counterpart.
+- `$iui-cap-size-leading`: no direct counterpart.
+- `$iui-cap-size-subheading`: no direct counterpart.
+- `$iui-cap-size-title`: no direct counterpart.
+- `$iui-cap-size-headline`: no direct counterpart.
+
+## Line height
+
+### Removed line height
+- `$iui-baseline`: the closest variable is `--iui-size-s`.
+- `$iui-line-height`: the closest variable is `--iui-size-l`.
