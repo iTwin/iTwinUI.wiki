@@ -8,7 +8,8 @@ Notes for migrating:
 - CSS variables need to be surrounded by `var(...)` to work.
 
 ## Theming
-- Background Color Variables
+
+### Background colors
   - `$iui-color-background-1`   > `--iui-color-background`
   - `$iui-color-background-2`   > `--iui-color-background-backdrop`
   - `$iui-color-background-3`   > No direct counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
@@ -37,7 +38,8 @@ Notes for migrating:
     - `--iui-color-background-warning-muted`
     - `--iui-color-background-negative-muted`
   - `--iui-color-background-transparent-hover` (used by borderless buttons for hover)
-- Text Color Variables
+
+### Text colors
   - `$iui-text-color`              > `--iui-color-text`
   - `$iui-text-color-muted`        > `--iui-color-text-muted`
   - `$iui-text-color-placeholder`  > --iui-color-text-disabled` (confusing, clarify???)
@@ -53,7 +55,8 @@ Notes for migrating:
     - `--iui-color-text-warning-hover`
     - `--iui-color-text-negative`
     - `--iui-color-text-negative-hover`
-- Icons Color Variables
+
+### Icons colors
   - `$iui-icons-color`                       > `--iui-color-icon-muted`
   - `$iui-icons-color-actionable`            > `--iui-color-icon`
   - `$iui-icons-color-actionable-hover`      > `--iui-color-icon-hover`
