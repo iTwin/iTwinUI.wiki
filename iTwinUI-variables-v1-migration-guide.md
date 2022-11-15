@@ -120,8 +120,27 @@ Notes for migrating:
 - `$iui-color-background-oak`          > `--iui-color-background-oak`
 
 ### Removed colors
-- `$iui-color-dataviz-*`: please hardcode the previous values.
-- `$iui-color-system-*`: please hardcode `<named-color>` values. [See more here.](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color)
+- `$iui-color-dataviz-skyblue`: please hardcode `hsl(204 77% 67%)`.
+- `$iui-color-dataviz-celery`: please hardcode `hsl(72 51% 56%)`.
+- `$iui-color-dataviz-froly`: please hardcode `hsl(2 90% 70%)`.
+- `$iui-color-dataviz-steelblue`: please hardcode `hsl(200 41% 46%)`.
+- `$iui-color-dataviz-sunglow`: please hardcode `hsl(42 100% 60%)`.
+- `$iui-color-dataviz-seabuckthorn`: please hardcode `hsl(29 92% 61%)`.
+- `$iui-color-dataviz-montecarlo`: please hardcode `hsl(176 43% 62%)`.
+- `$iui-color-dataviz-poloblue`: please hardcode `hsl(211 44% 67%)`.
+- `$iui-color-dataviz-bouquet`: please hardcode `hsl(305 19% 55%)`.
+- `$iui-color-dataviz-ash`: please hardcode `hsl(42 15% 75%)`.
+- `$iui-color-dataviz-oak`: please hardcode `hsl(27 32% 49%)`.
+- `$iui-color-system-red`: please hardcode `red`.
+- `$iui-color-system-burgundi`: please hardcode `maroon`.
+- `$iui-color-system-orange`: please hardcode `orange`.
+- `$iui-color-system-yellow`: please hardcode `yellow`.
+- `$iui-color-system-green`: please hardcode `limegreen`.
+- `$iui-color-system-cyan`: please hardcode `deepskyblue`.
+- `$iui-color-system-blue`: please hardcode `blue`.
+- `$iui-color-system-magenta`: please hardcode `mediumorchid`.
+- `$iui-color-system-turquoise`: please hardcode `aquamarine`.
+- `$iui-color-system-gray`: please hardcode `darkgray`.
 
 ## Elevation / Shadow
   - `$iui-elevation-0`   > `--iui-shadow-0`
