@@ -107,19 +107,17 @@ Notes for migrating:
 # Non-theming
 
 ## Colors
-
-### New colors
-- `--iui-color-background-skyblue`
-- `--iui-color-background-celery`
-- `--iui-color-background-froly`
-- `--iui-color-background-steelblue`
-- `--iui-color-background-sunglow`
-- `--iui-color-background-seabuckthorn`
-- `--iui-color-background-montecarlo`
-- `--iui-color-background-poloblue`
-- `--iui-color-background-bouquet`
-- `--iui-color-background-ash`
-- `--iui-color-background-oak`
+- `$iui-color-background-skyblue`      > `--iui-color-background-skyblue`
+- `$iui-color-background-celery`       > `--iui-color-background-celery`
+- `$iui-color-background-froly`        > `--iui-color-background-froly`
+- `$iui-color-background-steelblue`    > `--iui-color-background-steelblue`
+- `$iui-color-background-sunglow`      > `--iui-color-background-sunglow`
+- `$iui-color-background-seabuckthorn` > `--iui-color-background-seabuckthorn`
+- `$iui-color-background-montecarlo`   > `--iui-color-background-montecarlo`
+- `$iui-color-background-poloblue`     > `--iui-color-background-poloblue`
+- `$iui-color-background-bouquet`      > `--iui-color-background-bouquet`
+- `$iui-color-background-ash`          > `--iui-color-background-ash`
+- `$iui-color-background-oak`          > `--iui-color-background-oak`
 
 ### Removed colors
 - `$iui-color-dataviz-*`: please hardcode the previous values.
