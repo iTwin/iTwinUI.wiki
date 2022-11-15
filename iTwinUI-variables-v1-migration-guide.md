@@ -1,4 +1,4 @@
-## Variables
+# Variables
 SASS variables (in the format `$iui-variable-name`) have been replaced with CSS variables (in the format `--iui-variable-name`). Many of the variable names have been changed to better communicate their use. Additionally, some variables have been removed entirely, some new variables have been added, and some variables have significantly changed their usage and don't have one-to-one counterparts. Variables not mentioned have not changed names and only need to be converted from SASS to CSS.
 
 You can see the changes made to iTwinUI (CSS) recently for CSS v1 at the [iTwinUI v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-v1-migration-guide). You can see the changes made to iTwinUI React recently for v2 at the [iTwinUI react v2 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v2-migration-guide).
@@ -7,7 +7,7 @@ Notes for migrating:
 - If SASS variables were being mathematically manipulated, their CSS counterparts will need to be surrounded by `calc(...)` to operate correctly.
 - CSS variables need to be surrounded by `var(...)` to work.
 
-### Theming
+## Theming
 - Background Color Variables
   - `$iui-color-background-1`   > `--iui-color-background`
   - `$iui-color-background-2`   > `--iui-color-background-backdrop`
@@ -86,25 +86,27 @@ Notes for migrating:
     - `$iui-color-foreground-body-x` > `--iui-color-border-foreground` and `--iui-color-border-foreground-hover`
     - `$iui-color-foreground-body-invert` has been removed. No direct counterpart.
 
-### Other
+## Other
 
 - `$iui-color-dataviz-*` have been removed as iTwinUI is not using these variables. To continue using the colors
 - `$iui-color-system-*` have been removed as iTwinUI is not using these variables. To continue using the colors, 
 - `$iui-baseline` has been removed. The closest variable is `--iui-size-s` (12px). Line height was also changed from 22px to 24px, so 12px would be half of line height.
 
-- Elevation/Shadow Variables
+### Elevation / Shadow
   - `$iui-elevation-0`   > `--iui-shadow-0`
   - `$iui-elevation-2`   > `--iui-shadow-1`
   - `$iui-elevation-4`   > `--iui-shadow-2`
   - `$iui-elevation-8`   > `--iui-shadow-3`
   - `$iui-elevation-16`  > `--iui-shadow-4`
   - `$iui-elevation-24`  > `--iui-shadow-5`
-- Speed/Duration Variables
+
+### Speed / Duration
   - `$iui-speed-instant`   > `--iui-duration-0`
   - `$iui-speed-fast`      > `--iui-duration-1`
   - `$iui-speed`           > `--iui-duration-2`
   - `$iui-speed-slow`      > `--iui-duration-3`
-- Size Variables
+
+### Sizes
   - `$iui-xxs`   > `--iui-size-3xs`
   - `$iui-xs`    > `--iui-size-2xs`
   - `$iui-s`     > `--iui-size-xs`
@@ -114,24 +116,38 @@ Notes for migrating:
   - `$iui-xl`    > `--iui-size-xl`
   - `$iui-xxl`   > `--iui-size-2xl`
   - `$iui-3xl`   > `--iui-size-3xl`
-- Border Radius Variables
-  - `$iui-border-radius` > `--iui-border-radius-1`
-- Component Variables
-  - `$iui-component-offset` has been removed. No direct counterpart.
-  - `$iui-component-padding-vertical-small` has been removed. No direct counterpart.
-  - `$iui-component-padding-vertical-large` has been removed. No direct counterpart.
-- Blur Variables
-  - `$iui-blur-filter` has been removed. No direct counterpart.
-- Typography
-  - `$iui-sans`        > `--iui-font-sans`
-  - `$iui-monospace`   > `--iui-font-mono`
-  - `$iui-sans-fallback` has been removed. No direct counterpart.
-  - `$iui-font-family` has been removed. No direct counterpart.
-  - `$iui-font-loaded-class` has been removed. No direct counterpart.
-  - Font Size Variables
-    - `$iui-font-size-small`       > `--iui-font-size-0`
-    - `$iui-font-size`             > `--iui-font-size-1`
-    - `$iui-font-size-leading`     > `--iui-font-size-2`
-    - `$iui-font-size-subheading`  > `--iui-font-size-3`
-    - `$iui-font-size-title`       > `--iui-font-size-4`
-    - `$iui-font-size-headline`    > `--iui-font-size-5`
+
+### Border radius
+- `$iui-border-radius` > `--iui-border-radius-1`
+- `$iui-border-radius-round` > `--iui-border-radius-round`
+
+### Components
+- `$iui-component-offset` has been removed. No direct counterpart.
+- `$iui-component-padding-vertical-small` has been removed. No direct counterpart.
+- `$iui-component-padding-vertical-large` has been removed. No direct counterpart.
+
+### Blur
+- `$iui-blur-filter` has been removed. No direct counterpart.
+
+### Font families
+- `$iui-sans`        > `--iui-font-sans`
+- `$iui-monospace`   > `--iui-font-mono`
+- `$iui-sans-fallback` has been removed. No direct counterpart.
+- `$iui-font-family` has been removed. No direct counterpart.
+- `$iui-font-loaded-class` has been removed. No direct counterpart.
+
+### Font sizes
+- `$iui-font-size-small`       > `--iui-font-size-0`
+- `$iui-font-size`             > `--iui-font-size-1`
+- `$iui-font-size-leading`     > `--iui-font-size-2`
+- `$iui-font-size-subheading`  > `--iui-font-size-3`
+- `$iui-font-size-title`       > `--iui-font-size-4`
+- `$iui-font-size-headline`    > `--iui-font-size-5`
+
+### Font cap sizes
+- `$iui-cap-size` has been removed. No direct counterpart.
+- `$iui-cap-size-small` has been removed. No direct counterpart.
+- `$iui-cap-size-leading` has been removed. No direct counterpart.
+- `$iui-cap-size-subheading` has been removed. No direct counterpart.
+- `$iui-cap-size-title` has been removed. No direct counterpart.
+- `$iui-cap-size-headline` has been removed. No direct counterpart.
