@@ -8,7 +8,7 @@ Notes for migrating:
   - Use `informational` when you need to designate the status of informational.
 - If SASS variables were being mathematically manipulated, their CSS counterparts will need to be surrounded by `calc(...)` to operate correctly. [See more here.](https://developer.mozilla.org/en-US/docs/Web/CSS/calc)
 - CSS variables need to be surrounded by `var(...)` to work. [See more here.](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
-- To combine a color with opacity, use the [HSL variables](#) like below. [See more here.](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl)
+- To combine a color with opacity, use the [HSL variables](#rgba--hsl-colors) like below. [See more here.](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl)
   ```css
   background-color: hsl( var(--iui-color-accent-hsl) / var(--iui-opacity-6) );
   ```
@@ -194,7 +194,7 @@ Notes for migrating:
 
 ## Font cap sizes
 
-## Removed font cap sizes
+### Removed font cap sizes
 - `$iui-cap-size`: no direct counterpart.
 - `$iui-cap-size-small`: no direct counterpart.
 - `$iui-cap-size-leading`: no direct counterpart.
