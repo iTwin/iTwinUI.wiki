@@ -1,13 +1,17 @@
 ## Variables
 SASS variables (in the format `$iui-variable-name`) have been replaced with CSS variables (in the format `--iui-variable-name`). Many of the variable names have been changed to better communicate their use. Additionally, some variables have been removed entirely, some new variables have been added, and some variables have significantly changed their usage and don't have one-to-one counterparts. Variables not mentioned have not changed names and only need to be converted from SASS to CSS.
 
+Note that if SASS variables were being mathematically manipulated, their CSS counterparts will need to be surrounded by `calc(...)` to operate correctly.
+
+You can see the changes made to iTwinUI (CSS) recently for CSS v1 at the [iTwinUI v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-v1-migration-guide). You can see the changes made to iTwinUI React recently for v2 at the [iTwinUI react v2 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v2-migration-guide).
+
 ### Theming
 - Background Color Variables
   - `$iui-color-background-1`   > `--iui-color-background`
   - `$iui-color-background-2`   > `--iui-color-background-backdrop`
-  - `$iui-color-background-3`   > No counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
-  - `$iui-color-background-4`   > No counterpart - if you're using this as a background, you should consider changing to use `--iui-color-background`.
-  - `$iui-color-background-5`   > No counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
+  - `$iui-color-background-3`   > No direct counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
+  - `$iui-color-background-4`   > No direct counterpart - if you're using this as a background, you should consider changing to use `--iui-color-background`.
+  - `$iui-color-background-5`   > No direct counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
   - If using `$iui-color-background-4` or `$iui-color-background-5` as a border:
     - `$iui-color-background-4` > `--iui-color-border-subtle`
     - `$iui-color-background-5` > `--iui-color-border`
@@ -17,7 +21,7 @@ SASS variables (in the format `$iui-variable-name`) have been replaced with CSS 
   - Use `--iui-color-background-backdrop-hover` for the hover state for `$iui-color-background-backdrop`.
   - `$iui-color-background-1-overlay`  > `--iui-color-background-hover`
   - `$iui-color-background-disabled`   > `--iui-color-background-disabled`
-  - `$iui-color-background-primary`           > `--iui-color-background-informational` or `--iui-color-background-accent`
+  - `$iui-color-background-primary`    > `--iui-color-background-informational` or `--iui-color-background-accent`
     - * Currently the default for 'accent' is the same as 'informational', but branding colors can be introduced by replacing `--iui-color-background-accent`
   - `$iui-color-background-primary-overlay`   > `--iui-color-background-accent-hover` or `--iui-color-background-informational-hover`
     - * Currently the default for 'accent' is the same as 'informational', but branding colors can be introduced by replacing `--iui-color-background-accent`
@@ -78,7 +82,7 @@ SASS variables (in the format `$iui-variable-name`) have been replaced with CSS 
     - rgba( var(--iui-color-foreground-body-rgb), var(--iui-opacity-6) ) > hsl( var(--iui-color-foreground-hsl) / var(--iui-opacity-6) )
   - For inputs:
     - `$iui-color-foreground-body-x` > `--iui-color-border-foreground` and `--iui-color-border-foreground-hover`
-    - `$iui-color-foreground-body-invert` has been removed. ??????replacement
+    - `$iui-color-foreground-body-invert` has been removed. No direct counterpart.
 
 ### Other
 
@@ -111,17 +115,17 @@ SASS variables (in the format `$iui-variable-name`) have been replaced with CSS 
 - Border Radius Variables
   - `$iui-border-radius` > `--iui-border-radius-1`
 - Component Variables
-  - `$iui-component-offset` has been removed. ??????replacement
-  - `$iui-component-padding-vertical-small` has been removed. ??????replacement
-  - `$iui-component-padding-vertical-large` has been removed. ????????replacement
+  - `$iui-component-offset` has been removed. No direct counterpart.
+  - `$iui-component-padding-vertical-small` has been removed. No direct counterpart.
+  - `$iui-component-padding-vertical-large` has been removed. No direct counterpart.
 - Blur Variables
-  - `$iui-blur-filter` has been removed. ????????replacement
+  - `$iui-blur-filter` has been removed. No direct counterpart.
 - Typography
   - `$iui-sans`        > `--iui-font-sans`
   - `$iui-monospace`   > `--iui-font-mono`
-  - `$iui-sans-fallback` has been removed. ????????replacement
-  - `$iui-font-family` has been removed. ?????????replacement
-  - `$iui-font-loaded-class` has been removed. ?????????replacement
+  - `$iui-sans-fallback` has been removed. No direct counterpart.
+  - `$iui-font-family` has been removed. No direct counterpart.
+  - `$iui-font-loaded-class` has been removed. No direct counterpart.
   - Font Size Variables
     - `$iui-font-size`             > `--iui-font-size-0`
     - `$iui-font-size-small`       > `--iui-font-size-1`
