@@ -68,21 +68,20 @@ Notes for migrating:
 
 | Before | After |
 | --- | --- |
-| `$iui-text-color`                 | `--iui-color-text` |
-| `$iui-text-color-muted`           | `--iui-color-text-muted` |
-| `$iui-text-color-placeholder`     | `--iui-color-text-disabled` |
-| `$iui-color-foreground-primary`   | `--iui-color-text-accent` or `--iui-color-text-informational` |
-| `$iui-color-foreground-positive`  | `--iui-color-text-positive` |
-| `$iui-color-foreground-warning`   | `--iui-color-text-warning` |
-| `$iui-color-foreground-negative`  | `--iui-color-text-negative` |
+| `$iui-text-color`                         | `--iui-color-text` |
+| `$iui-text-color-muted`                   | `--iui-color-text-muted` |
+| `$iui-text-color-placeholder`             | `--iui-color-text-disabled` |
+| `$iui-color-foreground-primary`           | `--iui-color-text-accent` or `--iui-color-text-informational` |
+| `$iui-color-foreground-primary-overlay`   | `--iui-color-text-accent-hover` or `--iui-color-text-informational-hover` |
+| `$iui-color-foreground-positive`          | `--iui-color-text-positive` |
+| `$iui-color-foreground-positive-overlay`  | `--iui-color-text-positive-hover` |
+| `$iui-color-foreground-warning`           | `--iui-color-text-warning` |
+| `$iui-color-foreground-warning-overlay`   | `--iui-color-text-warning-hover` |
+| `$iui-color-foreground-negative`          | `--iui-color-text-negative` |
+| `$iui-color-foreground-negative-overlay`  | `--iui-color-text-negative-hover` |
 
 ### New text colors
 - `--iui-color-text-hover`: for `--iui-color-text` when hovered.
-- `--iui-color-text-accent-hover`: for `--iui-color-text-accent` when hovered.
-- `--iui-color-text-informational-hover`: for `--iui-color-text-informational` when hovered.
-- `--iui-color-text-positive-hover`: for `--iui-color-text-positive` when hovered.
-- `--iui-color-text-warning-hover`: for `--iui-color-text-warning` when hovered.
-- `--iui-color-text-negative-hover`: for `--iui-color-text-negative` when hovered.
 
 ## Icon colors
 
