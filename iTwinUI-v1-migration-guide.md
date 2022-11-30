@@ -119,7 +119,7 @@ NOTE: The [File Reference Changes](#file-reference-changes) and [HTML Changes](#
 - `<svg class="iui-notification-positive">` -> `<span class="iui-notification-marker" data-iui-variant="positive">`
 - `<svg class="iui-notification-warning">` -> `<span class="iui-notification-marker" data-iui-variant="warning">`
 - `<svg class="iui-notification-negative">` -> `<span class="iui-notification-marker" data-iui-variant="negative">`
-- `<svg class="iui-notification-primary iui-urgent">` -> `<span class="iui-notification-marker" data-iui-urgent="true">`
+- `<svg class="iui-urgent">` -> `<span data-iui-urgent="true">`
 - HTML structure change:
 	```diff
 	+	<span class="iui-button-icon iui-notification-marker" aria-hidden="true">
