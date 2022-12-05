@@ -210,6 +210,7 @@ Notes for migrating:
 | `$iui-component-height`       | `--iui-component-height` |
 | `$iui-component-height-small` | `--iui-component-height-small` |
 | `$iui-component-height-large` | `--iui-component-height-large` |
+| `$iui-component-padding-horizontal` | `--iui-size-s` |
 
 ### Removed component specific
 - `$iui-component-offset`: no direct counterpart.
