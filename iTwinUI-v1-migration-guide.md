@@ -1,7 +1,16 @@
-This wiki page is to document all of the changes to iTwinUI with version 1.0. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation. 
+> ### Semi-Automated Migration Tool 🤖
+>
+> To help with the migration, we also provide a semi-automated migration tool that scans your project repo for old code and recommends replacements.
+>
+> Download options:
+>
+> * Clone [iTwinUI-migration-tool](https://github.com/iTwin/iTwinUI-migration-tool) GitHub repo **(recommended)**
+> * [Download zip file](https://github.com/iTwin/iTwinUI-migration-tool/files/10186677/iTwinUI-migration-tool.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
+---
+
+This wiki page is to document all of the changes to iTwinUI with version 1.0. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation.
 
 NOTE: The [File Reference Changes](#file-reference-changes) and [HTML Changes](#html-changes) are breaking changes that must be updated by users.
-
 
 # General Changes
 - The `@itwin/itwinui-css` package is now CSS-only. Sass files are no longer part of the deliverable.
