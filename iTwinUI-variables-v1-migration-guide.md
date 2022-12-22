@@ -5,7 +5,7 @@
 > Download options:
 >
 > * Clone [iTwinUI-migration-tool](https://github.com/iTwin/iTwinUI-migration-tool) GitHub repo **(recommended)**
-> * [Download zip file](https://github.com/iTwin/iTwinUI-migration-tool/files/10186677/iTwinUI-migration-tool.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
+> * [Download zip file](https://github.com/iTwin/iTwinUI-migration-tool/files/10288312/iTwinUI-migration-tool.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
 ---
 
 SASS variables (in the format `$iui-variable-name`) have been replaced with CSS variables (in the format `--iui-variable-name`). Many of the variable names have been changed to better communicate their use. Additionally, some variables have been removed entirely, some new variables have been added, and some variables have significantly changed their usage and don't have one-to-one counterparts. Variables not mentioned have not changed names and only need to be converted from SASS to CSS.
