@@ -1,4 +1,4 @@
-_<sub>Don't see your problem listed here? You can create a [discussion](https://github.com/iTwin/iTwinUI-react/discussions) or [issue](https://github.com/iTwin/iTwinUI-react/issues).</sub>_
+_<sub>Don't see your problem listed here? You can create a [discussion](https://github.com/iTwin/iTwinUI/discussions) or [issue](https://github.com/iTwin/iTwinUI/issues).</sub>_
 
 ## General
 
