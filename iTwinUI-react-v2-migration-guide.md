@@ -1,6 +1,6 @@
 > ### Semi-Automated Migration Tool 🤖
 >
-> To help with the migration _(for [breaking changes](https://github.com/iTwin/iTwinUI-react/wiki/iTwinUI-react-v2-migration-guide/_edit#breaking-changes))_, we also provide a semi-automated migration tool that scans your project repo for old code and recommends replacements.
+> To help with the migration _(for [breaking changes](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v2-migration-guide#breaking-changes))_, we also provide a semi-automated migration tool that scans your project repo for old code and recommends replacements.
 >
 > Download options:
 >
