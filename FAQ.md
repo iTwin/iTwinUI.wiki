@@ -106,15 +106,15 @@ Prior to 1.32.0, our popover is appended to the parent container. This can cause
 </details>
 
 <details>
-<summary>Closing a nested dropdown closes the parent popover</summary>
+<summary><strong>Closing a nested dropdown closes the parent popover</strong></summary>
 
-Add `appendTo='parent'` to the nested dropdown.
+This could be because the popovers are nested in the react tree but siblings in the DOM. Try adding `appendTo='parent'` to the nested dropdown.
 </details>
 
 <details>
-<summary>Popover is hidden when used in a right panel or custom modal</summary>
+<summary><strong>My popover is hidden when used in a right panel or custom modal</strong></summary>
 
-Try placing your panel or modal in a [react portal](https://beta.reactjs.org/reference/react-dom/createPortal). See more details in [iTwin/iTwinUI-react#947](https://github.com/iTwin/iTwinUI-react/issues/947).
+This is a tricky one depending on how your panel/modal is positioned. Try placing your panel or modal in a [react portal](https://beta.reactjs.org/reference/react-dom/createPortal). See more details in [iTwin/iTwinUI-react#947](https://github.com/iTwin/iTwinUI-react/issues/947). If that doesn't fix it, please open a new [issue](https://github.com/iTwin/iTwinUI/issues?q=is%3Aissue+is%3Aopen).
 </details>
 
 <details>
