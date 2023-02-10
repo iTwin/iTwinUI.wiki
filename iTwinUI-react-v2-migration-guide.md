@@ -32,6 +32,10 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 To see examples of the components, visit the [storybook page](https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
 
 ## Breaking Changes
+- `Table`
+  - ❗ The formatting for the table header has changed. The first level header should be removed from a table's column definition.
+    - Previous format: `[{ Header: '', columns: [ ...columns info... ] }]`
+    - New format: `[ ...columns info... ]`
 - `Alert`
   - ❗ The previously deprecated property `onClick` has been removed and can no longer be used. Instead, use `clickableTextProps`.
 - `Tab` (singular)
@@ -40,10 +44,6 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 - `Checkbox` and `Radio`
   - ❗ The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual checkbox/radio `<input>` element. The checkmark has been moved into a pseudo-element.
   - ❗ The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual checkbox/radio `<input>` element. The checkmark has been moved into a pseudo-element.
-- `Table`
-  - ❗ The formatting for the table header has changed. The first level header should be removed from a table's column definition.
-    - Previous format: `[{ Header: '', columns: [ ...columns info... ] }]`
-    - New format: `[ ...columns info... ]`
 
 ## Deprecations
 - `Header`
