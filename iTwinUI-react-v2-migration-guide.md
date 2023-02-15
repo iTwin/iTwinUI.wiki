@@ -23,13 +23,13 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 
 ## Dependencies
 - iTwinUI-react v2 depends on iTwinUI-CSS v1 (“@itwin/itwinui-css”: “1.x.x”) and on the illustrations package ("@itwin/itwinui-illustrations-react": "1.x.x") and the variables package ("@itwin/itwinui-variables": "1.x.x").
-- The dependency for the icons package ("@itwin/itwinui-icons-react") has been removed. SVGs are now accessed through the "icons" folder in the "utils" folder.
+- The dependency for the icons package (`@itwin/itwinui-icons-react`) has been removed. iTwinUI components that internally need SVGs will inline them. If you need to use one of our icons in your app, please manually install the latest `@itwin/itwinui-icons-react` package.
 
 ## Theming
-- The theming method using `useTheme` has been deprecated. Please use `ThemeProvider` instead. Instructions can be found in the [README on the home page of this repository](https://github.com/iTwin/iTwinUI-react#theming).
+- The theming method using `useTheme` has been deprecated. Please use `ThemeProvider` instead. Instructions can be found in the [README on the home page of this repository](https://github.com/iTwin/iTwinUI/blob/main/packages/itwinui-react/README.md#theming).
 
 # Components
-To see examples of the components, visit the [storybook page](https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
+To see examples of the components, visit the [storybook page](https://itwin.github.io/iTwinUI/react/?path=/story/overview--page).
 
 ## Breaking Changes
 - `Table`
