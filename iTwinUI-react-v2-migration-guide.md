@@ -31,6 +31,24 @@ There is also a migration guide available for the other two iTwinUI packages:
 ## Theming
 - The theming method using `useTheme` has been deprecated. Please use `ThemeProvider` instead. Instructions can be found in the [README](https://github.com/iTwin/iTwinUI/blob/main/packages/itwinui-react/README.md#theming).
 
+## Incremental migration
+
+It may not be feasible for your app to upgrade entirely to iTwinUI v2 all at once. To alleviate this, we have added the ability to incrementally migrate to v2 for parts of your app, while still using v1 for the rest of the page.
+
+To use this feature, make sure all parts that use v1 are updated to at least `@itwin/itwinui-react@1.48.2` - you might need (p)npm overrides to do this. Then install [`@itwin/itwinui-react@2.5.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.5.0) (or later, and wrap your v2 parts in `ThemeProvider`.
+
+```html
+<body>
+  <!-- rest of your app (v1) -->
+
+  <ThemeProvider>
+    <!-- new UI built using v2 -->
+  </ThemeProvider>
+</body>
+```
+
+For more details, see [isolating styles](https://github.com/iTwin/iTwinUI/issues/1033#issuecomment-1446729617).
+
 # Components
 To see examples of the components, visit the [storybook page](https://itwin.github.io/iTwinUI/react/?path=/story/overview--page).
 
