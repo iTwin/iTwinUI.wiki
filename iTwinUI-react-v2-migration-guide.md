@@ -8,10 +8,13 @@
 > * [Download zip file](https://github.com/iTwin/iTwinUI/files/10470162/iTwinUI-migration-tool.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
 ---
 
-This wiki page is to document all of the changes occurring to iTwinUI-react with the upcoming version 2. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation. You can see the changes made to iTwinUI (CSS) recently for CSS v1 at the [iTwinUI v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-v1-migration-guide). You can see the changes made to iTwinUI variables recently at the [iTwinUI variables v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-variables-v1-migration-guide).
-
+This wiki page is to document all of the changes occurring to iTwinUI-react v2. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation.
 - 👁‍🗨 signifies a significant visual change
 - ❗ signifies a breaking change that must be updated by users
+
+There is also a migration guide available for the other two iTwinUI packages:
+- [iTwinUI-css v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-v1-migration-guide) (v0 -> v1)
+- [iTwinUI-variables v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-variables-v1-migration-guide) (Sass variables -> CSS variables)
 
 # General
 - We have officially ended support of Internet Explorer. If you still need IE support, please contact the team or make an issue.
@@ -22,11 +25,11 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
   - The high contrast themes (high contrast light and high contrast dark) meet [WCAG AAA contrast score](https://www.w3.org/WAI/WCAG2AAA-Conformance).
 
 ## Dependencies
-- iTwinUI-react v2 depends on iTwinUI-CSS v1 (“@itwin/itwinui-css”: “1.x.x”) and on the illustrations package ("@itwin/itwinui-illustrations-react": "1.x.x") and the variables package ("@itwin/itwinui-variables": "1.x.x").
+- iTwinUI-react v2 depends on `@itwin/itwinui-css`@`1.x`, `@itwin/itwinui-variables`@`2.x`, and `@itwin/itwinui-illustrations-react`@`2.x`.
 - The dependency for the icons package (`@itwin/itwinui-icons-react`) has been removed. iTwinUI components that internally need SVGs will inline them. If you need to use one of our icons in your app, please manually install the latest `@itwin/itwinui-icons-react` package.
 
 ## Theming
-- The theming method using `useTheme` has been deprecated. Please use `ThemeProvider` instead. Instructions can be found in the [README on the home page of this repository](https://github.com/iTwin/iTwinUI/blob/main/packages/itwinui-react/README.md#theming).
+- The theming method using `useTheme` has been deprecated. Please use `ThemeProvider` instead. Instructions can be found in the [README](https://github.com/iTwin/iTwinUI/blob/main/packages/itwinui-react/README.md#theming).
 
 # Components
 To see examples of the components, visit the [storybook page](https://itwin.github.io/iTwinUI/react/?path=/story/overview--page).
@@ -36,6 +39,7 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - ❗ The formatting for the table header has changed. The first level header should be removed from a table's column definition.
     - Previous format: `[{ Header: '', columns: [ ...columns info... ] }]`
     - New format: `[ ...columns info... ]`
+  - The old format will also continue to work if you update to version `2.5.0` or later.
 - `Alert`
   - ❗ The previously deprecated property `onClick` has been removed and can no longer be used. Instead, use `clickableTextProps`.
 - `Tab` (singular)
