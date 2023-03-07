@@ -35,7 +35,7 @@ There is also a migration guide available for the other two iTwinUI packages:
 
 It may not be feasible for your app to upgrade entirely to iTwinUI v2 all at once. To alleviate this, we have added the ability to incrementally migrate to v2 for parts of your app, while still using v1 for the rest of the page.
 
-To use this feature, make sure all parts that use v1 are updated to at least `@itwin/itwinui-react@1.48.2` - you might need (p)npm overrides to do this. Then install [`@itwin/itwinui-react@2.5.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.5.0) (or later, and wrap your v2 parts in `ThemeProvider`.
+To use this feature, make sure all parts that use v1 are updated to at least `@itwin/itwinui-react@1.48.2` - you might need (p)npm overrides to do this. Then install [`@itwin/itwinui-react@2.5.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.5.0) (or later), and wrap your v2 parts in `ThemeProvider`.
 
 ```html
 <body>
