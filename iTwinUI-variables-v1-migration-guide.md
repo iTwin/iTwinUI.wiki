@@ -15,12 +15,12 @@ Sass variables (in the format `$iui-variable-name`) have been replaced with CSS 
 You can see the changes made to iTwinUI-CSS recently at the [iTwinUI-CSS v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-v1-migration-guide). You can see the changes made to iTwinUI-react recently for v2 at the [iTwinUI-react v2 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v2-migration-guide).
 
 Notes for migrating:
-- There is no need to explicitly import `@itwin/itwinui-variables` in every file uses the variables. CSS variables only need to be included once per page, and this is done automatically by `@itwin/itwinui-react`, so in most cases you will be able to reference the variables directly. If you were previously importing Sass variables, you can _**remove**_ that import now.
+- There is no need to explicitly import `@itwin/itwinui-variables` in every file that uses the variables. CSS variables only need to be included once per page, and this is done automatically by `@itwin/itwinui-react`, so in most cases you will be able to reference the variables directly. If you were previously importing Sass variables, you can _**remove**_ that import now.
   ```diff
   - @import '@itwin/itwinui-css/scss/variables';
   ```
   ```scss
-  // Bad! Don't do this in every file or it will cause unnecessary duplication
+  // ⚠️ Caution! Don't do this in every file or it will cause unnecessary duplication.
   @import '@itwin/itwinui-variables';
   ```
 - The `primary` color has been split into `accent` & `informational`. You must decide which makes the most sense:
