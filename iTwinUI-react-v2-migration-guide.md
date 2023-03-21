@@ -12,7 +12,7 @@ This wiki page is to document all of the changes occurring to iTwinUI-react v2. 
 - 👁‍🗨 signifies a significant visual change
 - ❗ signifies a breaking change that must be updated by users
 
-There is also a migration guide available for the other two iTwinUI packages:
+There are also migration guides available for the other two iTwinUI packages:
 - [iTwinUI-css v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-v1-migration-guide) (v0 -> v1)
 - [iTwinUI-variables v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-variables-v1-migration-guide) (Sass variables -> CSS variables)
 
@@ -48,6 +48,27 @@ To use this feature, make sure all parts that use v1 are updated to at least `@i
 ```
 
 For more details, see [isolating styles](https://github.com/iTwin/iTwinUI/issues/1033#issuecomment-1446729617).
+
+## Relative font size
+
+iTwinUI now uses `rem` units instead of `px` for spacing. Doing this allows the components to automatically scale with the base font size specified by the end user's operating system and/or browser settings. However, for this to work, your page must not use a constant pixel value for the font-size of the root element.
+```scss
+html {
+  font-size: 14px; // ❌ don't do this
+}
+```
+If there is a font-size already set on the root element (perhaps through some third-party styles), then you can `unset` it or use `100%`.
+```css
+html {
+  font-size: 100% !important;
+}
+```
+And if you would like to control the size of most text on the page, you can still do so by setting it on the `body`, as it will get inherited by every element on the page.
+```css
+body {
+  font-size: 0.875rem;
+}
+```
 
 # Components
 To see examples of the components, visit the [storybook page](https://itwin.github.io/iTwinUI/react/?path=/story/overview--page).
