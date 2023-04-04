@@ -1,6 +1,45 @@
-⚠️ _Note: This guide was written for iTwinUI-css 0.X and iTwinUI-react 1.X. We have since released iTwinUI-css 1.X and iTwinUI-react 2.X, which we recommend using instead. If that is not feasible, we recommend updating to the very last minor versions of each (i.e. `@itwin/itwinui-css@0.63.1` and `@itwin/itwinui-react@1.48.1`), as there will be no more changes made to them._
+## General guidelines
 
-## Semver and iTwinUI
+As more and more packages are built on top of iTwinUI, it is natural that applications may have multiple such dependencies as well as a direct dependency on iTwinUI. This can cause many headaches if proper care is not taken when designing and consuming such packages. Here are some guidelines and best practices to help you with this:
+
+- Applications should dedupe their packages so that in the end there is only one version of iTwinUI in the lockfile. To achieve this, you might need to use [npm overrides](https://docs.npmjs.com/cli/v9/configuring-npm/package-json#overrides)/[pnpm overrides](https://pnpm.io/package_json#pnpmoverrides)/[yarn resolutions](https://classic.yarnpkg.com/lang/en/docs/selective-version-resolutions/).
+- Avoid using internal APIs and CSS class names, as these can often break between versions. `iui-` classes are considered an implementation detail and you should not target them; instead, use your own custom class names or data attributes.
+- Packages should specify `@itwin/itwinui-react` as a _peer_ dependency, to make it easier for applications to control the exact version. In most cases, you do not even need to explicitly install `@itwin/itwinui-css` or `@itwin/itwinui-react`. Just `@itwin/itwinui-react` should be enough.
+
+## iTwinUI 1.x and 2.x coexisting (incremental migration)
+
+It may not be feasible for your app to upgrade entirely to iTwinUI v2 all at once, because some of your dependencies might still be on v1. To alleviate this, we have added the ability to incrementally migrate to v2 for parts of your app, while still using v1 for the rest of the page.
+
+To use this feature, make sure all parts that use v1 are updated to at least `@itwin/itwinui-react@1.48.2` - you might need [(p)npm overrides](https://pnpm.io/package_json#pnpmoverrides) to do this. Then install [`@itwin/itwinui-react@2.5.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.5.0) (or later), and wrap your v2 parts in `ThemeProvider`.
+
+```html
+<body>
+  <!-- rest of your app (v1) -->
+
+  <ThemeProvider>
+    <!-- new UI built using v2 -->
+  </ThemeProvider>
+</body>
+```
+
+Wrapping a region in `ThemeProvider` creates a "v2 boundary" which means everything under it needs to be on v2.
+
+Practically speaking, leaf nodes (and packages near leaf nodes) will be the first ones to migrate to v2, so they should use `ThemeProvider`. However, because `ThemeProvider` defaults to light theme, it could conflict with the application's theme. To work around this, we have added a new `theme='inherit'` option, which will use parent theme (if found) and fallback to light theme.
+```html
+<ThemeProvider theme='inherit'>
+  <!-- entry point of package -->
+</ThemeProvider>
+```
+
+For more details, see [isolating styles](https://github.com/iTwin/iTwinUI/issues/1033#issuecomment-1446729617). 
+
+<details>
+
+<summary><h2>Guidelines for pre-2.0</h2></summary>
+
+⚠️ _Note: This guide was written for iTwinUI-css 0.X and iTwinUI-react 1.X. We have since released iTwinUI-css 1.X and iTwinUI-react 2.X, which we recommend using instead. If that is not feasible, we recommend updating to the very last minor versions of each (i.e. `@itwin/itwinui-css@0.63.2` and `@itwin/itwinui-react@1.48.2`), as there will be no more changes made to them._
+
+### Semver and iTwinUI
 
 At the time of writing, `@itwin/itwinui-css` is still pre-1.0 but `@itwin/itwinui-react` is at 1.X. Here's what this means in practice:
 - For `@itwin/itwinui-css`:
@@ -12,13 +51,13 @@ At the time of writing, `@itwin/itwinui-css` is still pre-1.0 but `@itwin/itwinu
   - Minor version bumps from `@itwin/itwinui-css` (which include breaking CSS changes) are handled in a way that preserve the React component API.
   - A particular minor version of `@itwin/itwinui-react` may only be compatible with the exact version of `@itwin/itwinui-css` that it lists as a dependency.
 
-## Managing multiple versions
+### Managing multiple versions
 
 If your application has multiple dependencies which use iTwinUI, then it can be confusing to keep track of them and you might even see CSS conflicts.
 
 To alleviate this situation, we have a few recommendations for you:
 
-### For library/package authors
+#### For library/package authors
 
 If your package has a direct dependency on iTwinUI, then your `package.json` should:
 - List `@itwin/itwinui-react` as a direct dependency with a caret (`^`) to allow future minor versions.
@@ -43,12 +82,12 @@ export const CustomAlert = () => {
 
 You can still make limited use of Sass or CSS variables from `@itwin/itwinui-css` when necessary, through the transitive dependency. In the future, we might move these variables into a separate package to offer more stability.
 
-### For applications
-
-As more and more libraries are built on top of iTwinUI, it is natural that your application will have multiple such dependencies as well as a direct dependency on iTwinUI.
+#### For applications
 
 The most important thing to remember here is that you need to make sure your lockfile only has ONE version of `@itwin/itwinui-css` and ONE of `@itwin/itwinui-react`. If the packages built on top of iTwinUI follow the recommendations above, then this should be pretty straightforward as your application is in control of the exact version that's intalled.
 
 If the packages do not make it easy to synchronize to a single version, then you can force it to the version you want using [yarn resolutions](https://classic.yarnpkg.com/en/docs/selective-version-resolutions/) for yarn v1, [npm overrides](https://docs.npmjs.com/cli/v8/configuring-npm/package-json#overrides) for npm v8 and later, or [npm-force-resolutions](https://www.npmjs.com/package/npm-force-resolutions) for npm v7 and below.
 
 *Note:* You might need to remove `node-modules` and reinstall it for resolutions to work.
+
+</details>
