@@ -10,7 +10,7 @@ As more and more packages are built on top of iTwinUI, it is natural that applic
 
 It may not be feasible for your app to upgrade entirely to iTwinUI v2 all at once, because some of your dependencies might still be on v1. To alleviate this, we have added the ability to incrementally migrate to v2 for parts of your app, while still using v1 for the rest of the page.
 
-To use this feature, make sure all parts that use v1 are updated to at least `@itwin/itwinui-react@1.48.2` - you might need [(p)npm overrides](https://pnpm.io/package_json#pnpmoverrides) to do this. Then install [`@itwin/itwinui-react@2.5.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.5.0) (or later), and wrap your v2 parts in `ThemeProvider`.
+To use this feature, make sure all parts that use v1 are updated to `@itwin/itwinui-react@1.48.2`. Then install [`@itwin/itwinui-react@2.5.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.5.0) (or later), and wrap your v2 parts in `ThemeProvider`.
 
 ```html
 <body>
@@ -22,7 +22,7 @@ To use this feature, make sure all parts that use v1 are updated to at least `@i
 </body>
 ```
 
-Wrapping a region in `ThemeProvider` creates a "v2 boundary" which means everything under it needs to be on v2.
+Wrapping a region in `ThemeProvider` creates a "v2 boundary" which means everything under it needs to be on v2. Make sure that there are no nodes that use v1 inside this boundary. Sometimes a package may be using v1 internally, which means you cannot create a v2 boundary around it until they update to v2.
 
 Practically speaking, leaf nodes (and packages near leaf nodes) will be the first ones to migrate to v2, so they should use `ThemeProvider`. However, because `ThemeProvider` defaults to light theme, it could conflict with the application's theme. To work around this, we have added a new `theme='inherit'` option, which will use parent theme (if found) and fallback to light theme.
 ```html
