@@ -4,7 +4,8 @@ As more and more packages are built on top of iTwinUI, it is natural that applic
 
 - Applications should dedupe their packages so that in the end there is only one version of iTwinUI in the lockfile. To achieve this, you might need to use [npm overrides](https://docs.npmjs.com/cli/v9/configuring-npm/package-json#overrides)/[pnpm overrides](https://pnpm.io/package_json#pnpmoverrides)/[yarn resolutions](https://classic.yarnpkg.com/lang/en/docs/selective-version-resolutions/).
 - Avoid using internal APIs and CSS class names, as these can often break between versions. `iui-` classes are considered an implementation detail and you should not target them; instead, use your own custom class names or data attributes.
-- Packages should specify `@itwin/itwinui-react` as a _peer_ dependency, to make it easier for applications to control the exact version. In most cases, you do not even need to explicitly install `@itwin/itwinui-css` or `@itwin/itwinui-variables`. Just `@itwin/itwinui-react` should be enough.
+- Packages should specify `@itwin/itwinui-react` as a _peer_ dependency, to make it easier for applications to control the exact version. However, this should be done thoughtfully. Using peer deps means the application needs to manually install iTwinUI, which might cause problems if the application is not already on v2 (see the next section).
+- In most cases, there is no need to explicitly install `@itwin/itwinui-css` or `@itwin/itwinui-variables`. Just `@itwin/itwinui-react` should be enough.
 
 ## iTwinUI 1.x and 2.x coexisting (incremental migration)
 
