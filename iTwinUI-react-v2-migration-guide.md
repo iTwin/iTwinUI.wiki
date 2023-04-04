@@ -47,7 +47,7 @@ To use this feature, make sure all parts that use v1 are updated to at least `@i
 </body>
 ```
 
-For more details, see [isolating styles](https://github.com/iTwin/iTwinUI/issues/1033#issuecomment-1446729617).
+For more details, see ["iTwinUI 1.x and 2.x coexisting"](https://github.com/iTwin/iTwinUI/wiki/Version-conflicts#itwinui-1x-and-2x-coexisting-incremental-migration).
 
 ## Relative font size
 
