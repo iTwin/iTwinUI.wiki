@@ -8,13 +8,13 @@
 > * [Download zip file](https://github.com/iTwin/iTwinUI/files/10470162/iTwinUI-migration-tool.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
 ---
 
-This wiki page is to document all of the changes to iTwinUI with version 1.0. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation.
+This wiki page documents all of the changes to `@itwin/itwinui-css` with version 1.0. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation.
 
 NOTE: The [File Reference Changes](#file-reference-changes) and [HTML Changes](#html-changes) are breaking changes that must be updated by users.
 
 # General Changes
 - The `@itwin/itwinui-css` package is now CSS-only. Sass files are no longer part of the deliverable.
-- A new `@itwin/itwinui-variables` package has been introduced to replace Sass variables. You can see the changes made to iTwinUI variables recently at the [iTwinUI variables v1 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-variables-v1-migration-guide).
+- A new `@itwin/itwinui-variables` package has been introduced to replace Sass variables. You can see the changes made to iTwinUI variables recently at the [iTwinUI variables migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-variables-v1-migration-guide).
 - Scoped themes support, allowing styling only part of the page or mixing themes in different parts of the page.
 - We have officially ended support of Internet Explorer.
 - The prioritized font has changed. The sans font now prioritizes 'Noto Sans' and the mono font now prioritizes 'Noto Sans Mono'. The previous fonts have not been deprecated. [See the updated list here.](https://github.com/iTwin/iTwinUI/blob/839bd5929362cba96fb8d82bf2ce369e0bc6a441/packages/itwinui-variables/src/typography.scss#L6)
@@ -95,34 +95,34 @@ NOTE: The [File Reference Changes](#file-reference-changes) and [HTML Changes](#
 - `<nav>` -> `<nav class="iui-header-breadcrumbs">`
 - `<ol class="iui-header-breadcrumbs-list">` and `<li class="iui-header-breadcrumb-item">` have been added
 - HTML structure change:
-	```diff
-	- <svg-chevron-right class="iui-chevron"></svg-chevron-right>
-	+ <li class="iui-breadcrumbs-separator">
-	+ 	<svg-chevron-right></svg-chevron-right>
-	+ </li>
-	```
-	```diff
-	- <span>
-	- 	<div>Label</div>
-	- 	<div class="iui-description">Sublabel</div>
-	- </span>
-	+ <span class="iui-header-breadcrumb-button-text">
-	+ 	<span class="iui-header-breadcrumb-button-text-label">Label</span>
-	+ 	<span class="iui-header-breadcrumb-button-text-sublabel">Sublabel</span>
-	+ </span>
-	```
+  ```diff
+  - <svg-chevron-right class="iui-chevron"></svg-chevron-right>
+  + <li class="iui-breadcrumbs-separator">
+  +	 <svg-chevron-right></svg-chevron-right>
+  + </li>
+  ```
+  ```diff
+  - <span>
+  - 	<div>Label</div>
+  - 	<div class="iui-description">Sublabel</div>
+  - </span>
+  + <span class="iui-header-breadcrumb-button-text">
+  + 	<span class="iui-header-breadcrumb-button-text-label">Label</span>
+  + 	<span class="iui-header-breadcrumb-button-text-sublabel">Sublabel</span>
+  + </span>
+  ```
 ## Input
 - `iui-textarea` -> `iui-input`
 ## Non-ideal state
 - HTML structure change:
-	```diff
-	<div class="iui-non-ideal-state">
-	+	<div class="iui-non-ideal-state-illustration">
-	-		<svg class="iui-non-ideal-state-illustration"></svg>
-	+		<svg></svg>
-	+	</div>
-	</div>
-	```
+  ```diff
+  <div class="iui-non-ideal-state">
+  +	<div class="iui-non-ideal-state-illustration">
+  -		<svg class="iui-non-ideal-state-illustration"></svg>
+  +		<svg></svg>
+  +	</div>
+  </div>
+  ```
 ## Notification marker
 - `<svg class="iui-notification-primary">` -> `<span class="iui-notification-marker">`
 - `<svg class="iui-notification-positive">` -> `<span class="iui-notification-marker" data-iui-variant="positive">`
@@ -130,12 +130,12 @@ NOTE: The [File Reference Changes](#file-reference-changes) and [HTML Changes](#
 - `<svg class="iui-notification-negative">` -> `<span class="iui-notification-marker" data-iui-variant="negative">`
 - `<svg class="iui-urgent">` -> `<span data-iui-urgent="true">`
 - HTML structure change:
-	```diff
-	+	<span class="iui-button-icon iui-notification-marker" aria-hidden="true">
-	-		<svg class="iui-button-icon iui-notification-primary"></svg>
-	+		<svg></svg>
-	+	</span>
-	```
+  ```diff
+  +	<span class="iui-button-icon iui-notification-marker" aria-hidden="true">
+  -		<svg class="iui-button-icon iui-notification-primary"></svg>
+  +		<svg></svg>
+  +	</span>
+  ```
 ## Stepper
 - `<div class="iui-wizard">` -> `<div class="iui-stepper">`
 - `<li class="iui-wizard-step">` -> `<li class="iui-stepper-step">`
@@ -198,13 +198,13 @@ NOTE: The [File Reference Changes](#file-reference-changes) and [HTML Changes](#
 ## Workflow diagram
 - `<div class="iui-wizard iui-workflow">` -> `<div class="iui-workflow">`
   - Workflow diagram HTML structure
-	```html
-	<ol class="iui-workflow-diagram">
-	  <li class="iui-workflow-diagram-step">
-		<span class="iui-workflow-diagram-content">Start</span>
-	  </li>
-	</ol>
-	```
+  ```html
+  <ol class="iui-workflow-diagram">
+    <li class="iui-workflow-diagram-step">
+  	<span class="iui-workflow-diagram-content">Start</span>
+    </li>
+  </ol>
+  ```
 # Visual Changes
 ## Alert
 - Major visual changes have been made to meet accessibility requirements
