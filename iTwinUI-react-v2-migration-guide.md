@@ -47,9 +47,7 @@ To use this feature, make sure all parts that use v1 are updated to at least `@i
 </body>
 ```
 
-For more details, see ["iTwinUI 1.x and 2.x coexisting"](https://github.com/iTwin/iTwinUI/wiki/Version-conflicts#itwinui-1x-and-2x-coexisting-incremental-migration).
-
-You can also check out our simple [demo](https://stackblitz.com/edit/vitejs-vite-jxx5iu?file=src%2FApp.jsx).
+For more details and a demo, see ["iTwinUI 1.x and 2.x coexisting"](https://github.com/iTwin/iTwinUI/wiki/Version-conflicts#itwinui-1x-and-2x-coexisting-incremental-migration).
 
 ## Relative font size
 
