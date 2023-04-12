@@ -49,6 +49,8 @@ To use this feature, make sure all parts that use v1 are updated to at least `@i
 
 For more details, see ["iTwinUI 1.x and 2.x coexisting"](https://github.com/iTwin/iTwinUI/wiki/Version-conflicts#itwinui-1x-and-2x-coexisting-incremental-migration).
 
+You can also check out our simple [demo](https://stackblitz.com/edit/vitejs-vite-jxx5iu?file=src%2FApp.jsx).
+
 ## Relative font size
 
 iTwinUI now uses `rem` units instead of `px` for spacing. Doing this allows the components to automatically scale with the base font size specified by the end user's operating system and/or browser settings. However, for this to work, your page must not use a constant pixel value for the font-size of the root element.
