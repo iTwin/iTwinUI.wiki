@@ -23,6 +23,15 @@ To use this feature, make sure all parts that use v1 are updated to `@itwin/itwi
 </body>
 ```
 
+You can see a [basic demo](https://stackblitz.com/edit/vitejs-vite-jxx5iu?file=src%2FApp.jsx) of this which uses npm aliases. In a real app, you might need to use [(p)npm overrides](https://pnpm.io/package_json#pnpmoverrides) instead. A compatible setup for overrides may include these versions:
+```
+"@itwin/itwinui-css@0": "0.63.2",
+"@itwin/itwinui-react@1": "1.48.2",
+"@itwin/itwinui-css@1": "^1.9.0",
+"@itwin/itwinui-react@2": "^2.8.0",
+"@itwin/itwinui-variables": "^2.0.0"
+```
+
 Wrapping a region in `ThemeProvider` creates a "v2 boundary" which means everything under it needs to be on v2. Make sure that there are no nodes that use v1 inside this boundary. Sometimes a package may be using v1 internally, which means you cannot create a v2 boundary around it until they update to v2.
 
 Practically speaking, leaf nodes (and packages near leaf nodes) will be the first ones to migrate to v2, so they should use `ThemeProvider`. However, because `ThemeProvider` defaults to light theme, it could conflict with the application's theme. To work around this, we have added a new `theme='inherit'` option, which will use parent theme (if found) and fallback to light theme.
