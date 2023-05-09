@@ -6,4 +6,8 @@ TODO
 
 ## Components
 
-### Alert
+### Breaking changes
+
+- Alert
+
+### Deprecations
