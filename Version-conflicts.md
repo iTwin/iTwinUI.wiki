@@ -27,8 +27,8 @@ You can see a [basic demo](https://stackblitz.com/edit/vitejs-vite-jxx5iu?file=s
 ```
 "@itwin/itwinui-css@0": "0.63.2",
 "@itwin/itwinui-react@1": "1.48.2",
-"@itwin/itwinui-css@1": "^1.9.0",
-"@itwin/itwinui-react@2": "^2.8.0",
+"@itwin/itwinui-css@1": "^1.11.0",
+"@itwin/itwinui-react@2": "^2.11.0",
 "@itwin/itwinui-variables": "^2.0.0"
 ```
 
