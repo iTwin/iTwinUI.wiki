@@ -23,7 +23,9 @@ To use this feature, make sure all parts that use v1 are updated to `@itwin/itwi
 </body>
 ```
 
-You can see a [basic demo](https://stackblitz.com/edit/vitejs-vite-jxx5iu?file=src%2FApp.jsx) of this which uses npm aliases. In a real app, you might need to use [(p)npm overrides](https://pnpm.io/package_json#pnpmoverrides) instead. A compatible setup for overrides may include these versions:
+You can see a [basic demo](https://stackblitz.com/edit/vitejs-vite-jxx5iu?file=src%2FApp.jsx) of this which uses npm aliases. 
+
+In a real app, you might need to use [(p)npm overrides](https://pnpm.io/package_json#pnpmoverrides) to make sure that there is no internal dependency that accidentally uses a very old version of iTwinUI v1. You can verify the versions in your lockfile. A compatible setup for overrides may include these versions:
 ```
 "@itwin/itwinui-css@0": "0.63.2",
 "@itwin/itwinui-react@1": "1.48.2",
