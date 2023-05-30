@@ -47,6 +47,15 @@ To use this feature, make sure all parts that use v1 are updated to at least `@i
 </body>
 ```
 
+### Packages
+
+When designing a package that uses iTwinUI v2 but is intended to be used by apps that might still be using iTwinUI v1 elsewhere, make sure to wrap all entrypoints of your package with `<ThemeProvider theme='inherit'>`.
+```html
+<ThemeProvider theme='inherit'>
+  <!-- package entrypoint -->
+</ThemeProvider>
+```
+
 For more details and a demo, see ["iTwinUI 1.x and 2.x coexisting"](https://github.com/iTwin/iTwinUI/wiki/Version-conflicts#itwinui-1x-and-2x-coexisting-incremental-migration).
 
 ## Relative font size
