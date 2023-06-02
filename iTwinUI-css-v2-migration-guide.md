@@ -8,4 +8,4 @@ TODO
 
 ### Breaking changes
 
-TODO
+- `iui-menu-item` and `iui-menu-description` classes were removed;
