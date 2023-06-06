@@ -8,7 +8,12 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### Breaking changes
 
-- [#1265](https://github.com/iTwin/iTwinUI/pull/1265): Removed the deprecated `useTheme` hook. `<ThemeProvider>` is now always required to be wrapped around all iTwinUI components.
+- [#1265](https://github.com/iTwin/iTwinUI/pull/1265): Removed the deprecated `useTheme` hook. `<ThemeProvider>` is now always required to be wrapped around every tree within which iTwinUI components are used.
+  ```diff
+  + <ThemeProvider>
+     <App />
+  + </ThemeProvider>
+  ```
 - [#1298](https://github.com/iTwin/iTwinUI/pull/1298): `Props` types will no longer be exported for any component. Use `React.ComponentProps` or `React.ComponentPropsWithoutRef` instead.
   ```diff
   - import { Avatar, type AvatarProps } from '@itwin/itwinui-react';
