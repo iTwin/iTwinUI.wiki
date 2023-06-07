@@ -20,7 +20,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   + import '@itwin/itwinui-react/styles.css';
   ```
   This should only be done for applications. When building a package, the consumer of your package should be responsible for importing iTwinUI styles.
-- [#1302](https://github.com/iTwin/iTwinUI/pull/1302): All elements have had their class names changed to prevent conflict with older versions. It is strongly recommended to switch these internal classes with your own classes or data attributes. Most iTwinUI components support passing a custom `className` prop.
+- [#1302](https://github.com/iTwin/iTwinUI/pull/1302): All elements have had their class names changed to prevent conflict with older versions. These classes are considered a private implementation detail, so if you were relying on them in your code, it is strongly recommended to instead use your own classes or data attributes. Most iTwinUI components support passing a custom `className` prop.
   ```diff
   - .iui-button {
   + .my-button {
