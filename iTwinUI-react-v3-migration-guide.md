@@ -5,6 +5,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 ## General
 
 - [#1298](https://github.com/iTwin/iTwinUI/pull/1298): Most components are now polymorphic (support `as` prop) and forward their rest props and ref.
+- [#1302](https://github.com/iTwin/iTwinUI/pull/1302): The dependencies on `@itwin/itwinui-css` and `@itwin/itwinui-variable` have been removed. This means `@itwin/itwinui-react` will bring its own stylesheet.
 
 ### Breaking changes
 
@@ -14,6 +15,25 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
      <App />
   + </ThemeProvider>
   ```
+- [#1322](https://github.com/iTwin/iTwinUI/pull/1322): All css imports within components have been removed. `@itwin/itwinui-react/styles.css` must now be manually imported at the entrypoint.
+  ```diff
+  + import '@itwin/itwinui-react/styles.css';
+  ```
+  This should only be done for applications. When building a package, the consumer of your package should be responsible for importing iTwinUI styles.
+- [#1302](https://github.com/iTwin/iTwinUI/pull/1302): All elements have had their class names changed to prevent conflict with older versions. It is strongly recommended to switch these internal classes with your own classes or data attributes. Most iTwinUI components support passing a custom `className` prop.
+  ```diff
+  - .iui-button {
+  + .my-button {
+    /* ... */
+  } 
+  ```
+  ```diff
+   <Button
+    onClick={() => {}}
+  + className='my-button'
+   >
+  ```
+  If you find a component where it is not possible to add a custom class, then please [open an issue](https://github.com/iTwin/iTwinUI/issues/new/choose).
 - [#1298](https://github.com/iTwin/iTwinUI/pull/1298): `Props` types will no longer be exported for any component. Use `React.ComponentProps` or `React.ComponentPropsWithoutRef` instead.
   ```diff
   - import { Avatar, type AvatarProps } from '@itwin/itwinui-react';
