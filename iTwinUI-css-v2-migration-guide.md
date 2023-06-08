@@ -12,3 +12,19 @@ TODO
 - [#1295](https://github.com/iTwin/iTwinUI/pull/1295): `iui-menu-item` and `iui-menu-description` classes were removed.
 - [#1269](https://github.com/iTwin/iTwinUI/pull/1269): All dialog variants have `flex` applied by default. This means the content should be wrapped with `Dialog.Content` or `ModalContent` for optimal layout.
 - [#1322](https://github.com/iTwin/iTwinUI/pull/1322): Removed input-container code from `utils.css` in favor of `input-container.css`.
+- [#1247](https://github.com/iTwin/iTwinUI/pull/1247): Removed the use of `iui-alert-icon`, `iui-alert-button`, and `iui-alert-button-icon`
+  ```diff
+  - class="iui-alert-icon"
+  + class="iui-svg-icon"
+  + data-iui-icon-color="status" // where "status" is informational, positive, negative, or warning
+  ```
+  ```diff
+  - class="iui-alert-button"
+  + class="iui-button"
+  + data-iui-variant="borderless"
+  + data-iui-size="small"
+  ```
+  ```diff
+  - class="iui-alert-button-icon"
+  + class="iui-button-icon"
+  ```
