@@ -45,6 +45,31 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### Breaking changes
 
+#### Alert
+
+- [#1247](https://github.com/iTwin/iTwinUI/pull/1247): Alert composition has been updated such that it is now made up of customizable subcomponents, thus removing the `onClose`, `clickableText`, and `clickableTextProps` props from `Alert`.
+  ```diff
+  - <Alert
+  -   type='informational'
+  -   clickableText='More Info.'
+  -   onClose={() => {}}
+  -   clickableTextProps={{ onClick: () => {} }}
+  - >
+  -   This is an alert
+  - </Alert>
+  + <Alert type='informational'>
+  +   <Alert.Icon />
+  +   <Alert.Message>
+  +     This is an alert.
+  +     <Alert.Action onClick={() => {}}>
+  +       More Info.
+  +     </Alert.Action>
+  +   </Alert.Message>
+  +   <Alert.CloseButton onClick={() => {}} />
+  + </Alert>
+  ```
+
+
 #### Dialog / Modal
 
 - [#1269](https://github.com/iTwin/iTwinUI/pull/1269): All dialog variants have `flex` applied by default. This means the content should be wrapped with `Dialog.Content` or `ModalContent` for optimal layout.
