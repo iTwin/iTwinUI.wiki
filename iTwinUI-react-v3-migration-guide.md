@@ -40,6 +40,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   + import { Avatar } from '@itwin/itwinui-react';
   + type AvatarProps = React.ComponentProps<typeof Avatar>;
   ```
+- [#1346](https://github.com/iTwin/iTwinUI/pull/1346): The build now targets `es2020` instead of `es2018`. As a result, you might need to update some of your build tools (e.g. babel).
 
 ## Components
 
@@ -78,6 +79,11 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   -  my content
   +  <ModalContent>my content</ModalContent>
    </Modal>
+  ```
+- [#1300](https://github.com/iTwin/iTwinUI/pull/1300): `modalRootId` and `ownerDocument` props have been removed from `Modal`, in favor of the new `portal` prop (also available in `Dialog`). This new prop can accept any HTMLElement, with no opinion on how it gets created.
+  ```diff
+  - <Modal modalRootId='my-custom-root'>
+  + <Modal portal={{ to: myCustomRootElement }}>
   ```
 
 #### Typography
