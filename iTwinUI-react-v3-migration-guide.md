@@ -86,6 +86,20 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   + <Modal portal={{ to: myCustomRootElement }}>
   ```
 
+#### Toaster
+
+- [#1351](https://github.com/iTwin/iTwinUI/pull/1351): `toaster` import has been removed and replaced with `useToaster` which returns a toaster object with the same public methods as before.
+  ```diff
+  - import { toaster } from '@itwin/itwinui-react';
+  + import { useToaster } from '@itwin/itwinui-react';
+  
+    export default () => {
+  +   const toaster = useToaster();
+  
+      return <button onClick={() => toaster.positive('hello')}>show</button>
+    };
+  ```
+
 #### Typography
 
 - [#1296](https://github.com/iTwin/iTwinUI/pull/1296): Removed previously-deprecated typography components (`Body`, `Headline`, `Leading`, `Small`, `Subheading`, `Title`) which have been replaced by `Text`.
@@ -97,6 +111,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 ### Deprecations
 
 #### MenuItem
-- [#1295](https://github.com/iTwin/iTwinUI/pull/1295): Deprecated icon and badge props in favor of new `startIcon` and `endIcon` props. Also affects Select and ComboBox options.
+- [#1295](https://github.com/iTwin/iTwinUI/pull/1295): Deprecated `icon` and `badge` props in favor of new `startIcon` and `endIcon` props. Also affects Select and ComboBox options.
+
 #### FileUploadTemplate
 - [#1330](https://github.com/iTwin/iTwinUI/pull/1330): Deprecated `FileUploadTemplate`. Should be replaced with `FileUploadCard`. 
