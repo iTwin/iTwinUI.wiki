@@ -90,38 +90,38 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1255](https://github.com/iTwin/iTwinUI/pull/1255): Tile component has been refactored to be composition of customizable subcomponents. The following props have been removed from `Tile` component: `name`, `description`, `metadata`, `thumbnail`, `badge`, `leftIcon`, `rightIcon`, `button`, and `moreOptions`.
   ```diff
- - <Tile
- -  name='Tile name'
- -  description='Tile description that takes upto 3 lines'
- -  metadata={<TagContainer><Tag variant='basic'>Tag 1</Tag></TagContainer>}
- -  thumbnail='/url/to/image.jpg'
- -  badge={<Badge backgroundColor='blue'>Badge label</Badge>}
- -  buttons={[<Button>Button 1</Button>, <Button>Button 2</Button>]}
- -  moreOptions={[<MenuItem>Item 1</MenuItem>, <MenuItem>Item 2</MenuItem>]}
- -  leftIcon={<IconButton><SvgInfo /></IconButton>}
- -  rightIcon={<IconButton><SvgStar /></IconButton>}
- -  isSelected={true}
- -  isNew={false}
- - />
- + <Tile>
- +    <Tile.ThumbnailArea>
- +      <Tile.ThumbnailPicture/>
- +      <Tile.Badge/>
- +      <Tile.TypeIndicator/>
- +      <Tile.QuickAction/>
- +    </Tile.ThumbnailArea>
- +    <Tile.Name>
- +      <Tile.NameIcon/>
- +      <Tile.NameLabel/>
- +    <Tile.Name/>
- +    <Tile.ContentArea>
- +      <Tile.Description />
- +      <Tile.Metadata/>
- +      <Tile.MoreOptions/>
- +    </Tile.ContentArea>
- +    <Tile.Buttons/>
- + </Tile>
-  ```
+  - <Tile
+  -  name='Tile name'
+  -  description='Tile description that takes upto 3 lines'
+  -  metadata={<TagContainer><Tag variant='basic'>Tag 1</Tag></TagContainer>}
+  -  thumbnail='/url/to/image.jpg'
+  -  badge={<Badge backgroundColor='blue'>Badge label</Badge>}
+  -  buttons={[<Button>Button 1</Button>, <Button>Button 2</Button>]}
+  -  moreOptions={[<MenuItem>Item 1</MenuItem>, <MenuItem>Item 2</MenuItem>]}
+  -  leftIcon={<IconButton><SvgInfo /></IconButton>}
+  -  rightIcon={<IconButton><SvgStar /></IconButton>}
+  -  isSelected={true}
+  -  isNew={false}
+  - />
+  + <Tile>
+  +    <Tile.ThumbnailArea>
+  +      <Tile.ThumbnailPicture/>
+  +      <Tile.Badge/>
+  +      <Tile.TypeIndicator/>
+  +      <Tile.QuickAction/>
+  +    </Tile.ThumbnailArea>
+  +    <Tile.Name>
+  +      <Tile.NameIcon/>
+  +      <Tile.NameLabel/>
+  +    <Tile.Name/>
+  +    <Tile.ContentArea>
+  +      <Tile.Description />
+  +      <Tile.Metadata/>
+  +      <Tile.MoreOptions/>
+  +    </Tile.ContentArea>
+  +    <Tile.Buttons/>
+  + </Tile>
+   ```
 
 #### Toaster
 
