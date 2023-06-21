@@ -105,19 +105,44 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   - />
   + <Tile>
   +    <Tile.ThumbnailArea>
-  +      <Tile.ThumbnailPicture/>
-  +      <Tile.Badge/>
-  +      <Tile.TypeIndicator/>
-  +      <Tile.QuickAction/>
+  +      <Tile.BadgeContainer>
+  +        <Badge backgroundColor='skyblue'>Badge</Badge>
+  +      </Tile.BadgeContainer>
+  +      <Tile.ThumbnailPicture url='https://itwinplatformcdn.azureedge.net/iTwinUI/stadium.png' />
+  +      <Tile.TypeIndicator>
+  +        <Tile.IconButton>
+  +          <SvgStar />
+  +        </Tile.IconButton>
+  +      </Tile.TypeIndicator>
+  +      <Tile.QuickAction>
+  +        <Tile.IconButton>
+  +          <SvgInfo />
+  +        </Tile.IconButton>
+  +      </Tile.QuickAction>
   +    </Tile.ThumbnailArea>
   +    <Tile.Name>
-  +      <Tile.NameIcon/>
-  +      <Tile.NameLabel/>
+  +     <Tile.NameIcon />
+  +     <Tile.NameLabel>Tile Name</Tile.NameLabel>
   +    <Tile.Name/>
   +    <Tile.ContentArea>
-  +      <Tile.Description />
-  +      <Tile.Metadata/>
-  +      <Tile.MoreOptions/>
+  +      <Tile.Description>
+  +        Tile description
+  +      </Tile.Description>
+  +      <Tile.MoreOptions>
+  +        <MenuItem key={1} onClick={()=>{}}>
+  +          Item 1
+  +        </MenuItem>
+  +        <MenuItem key={2} onClick={()=>{}}>
+  +          Item 2
+  +        </MenuItem>
+  +      </Tile.MoreOptions>
+  +      <Tile.Metadata>
+  +        <SvgTag />
+  +        <TagContainer>
+  +          <Tag variant='basic'>tag 1</Tag>
+  +          <Tag variant='basic'>tag 2</Tag>
+  +        </TagContainer>
+  +      </Tile.Metadata>
   +    </Tile.ContentArea>
   +    <Tile.Buttons/>
   + </Tile>
