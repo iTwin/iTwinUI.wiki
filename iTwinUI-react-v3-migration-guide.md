@@ -103,7 +103,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   -  isSelected={true}
   -  isNew={false}
   - />
-  + <Tile>
+  + <Tile variant='default' isSelected={true} isNew={false} isLoading={false} isDisabled={false}>
   +    <Tile.ThumbnailArea>
   +      <Tile.BadgeContainer>
   +        <Badge backgroundColor='skyblue'>Badge</Badge>
@@ -144,7 +144,14 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   +        </TagContainer>
   +      </Tile.Metadata>
   +    </Tile.ContentArea>
-  +    <Tile.Buttons/>
+  +    <Tile.Buttons>
+  +      <Button key={1} onClick={()=>{}}>
+  +        Button 1
+  +      </Button>
+  +      <Button key={2} onClick={()=>{}}>
+  +        Button 2
+  +      </Button>
+  +    </Tile.Buttons>
   + </Tile>
    ```
 
