@@ -86,6 +86,13 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   + <Modal portal={{ to: myCustomRootElement }}>
   ```
 
+#### Tile
+
+-[#1255](https://github.com/iTwin/iTwinUI/pull/1255): Tile component has been refactored to be composition of customizable subcomponents. The following props have been removed from `Tile` component: `name`, `description`, `metadata`, `thumbnail`, `badge`, `leftIcon`, `rightIcon`, `button`, and `moreOptions`.
+  ```diff
+
+  ```
+
 #### Toaster
 
 - [#1351](https://github.com/iTwin/iTwinUI/pull/1351): `toaster` import has been removed and replaced with `useToaster` which returns a toaster object with the same public methods as before.
