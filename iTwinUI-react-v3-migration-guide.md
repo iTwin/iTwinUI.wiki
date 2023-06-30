@@ -181,6 +181,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 #### Tabs
 
+- [#1388](https://github.com/iTwin/iTwinUI/pull/1388): Removed previously-deprecated `HorizontalTabs` and `VerticalTabs`. Instead use `Tabs` with `orientation` prop.
 
 #### UserIcon / UserIconGroup
 - [#1383](https://github.com/iTwin/iTwinUI/pull/1383): Removed previously-deprecated `UserIcon` and `UserIconGroup` components (replaced with `Avatar` and `AvatarGroup` respectively). Also removed `userIcon` prop from `Header` (now part of `actions` prop).
