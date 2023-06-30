@@ -169,6 +169,24 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
     };
   ```
 
+#### Tooltip
+
+- [#1331](https://github.com/iTwin/iTwinUI/pull/1311): Migrated from Tippy.js to [FloatingUI](https://floating-ui.com/).
+Removed props that were inherited from Tippy.js.
+New props available: `autoUpdateOptions`, `middleware` and `portal`.
+
+```
+<Tooltip content='tooltip text'>Hover here</Tooltip>
+```
+```
+const buttonRef = React.useRef();
+...
+<Button ref={buttonRef} />
+<Tooltip content='tooltip text' reference={buttonRef} />
+```
+
+_Note:_ Since floating-ui uses ResizeObserver, you might need to add a mock in your tests.
+
 #### Typography
 
 - [#1296](https://github.com/iTwin/iTwinUI/pull/1296): Removed previously-deprecated typography components (`Body`, `Headline`, `Leading`, `Small`, `Subheading`, `Title`) which have been replaced by `Text`.
