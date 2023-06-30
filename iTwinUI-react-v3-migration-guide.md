@@ -179,6 +179,9 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1296](https://github.com/iTwin/iTwinUI/pull/1296): Removed previously-deprecated typography components (`Body`, `Headline`, `Leading`, `Small`, `Subheading`, `Title`) which have been replaced by `Text`.
 
+#### Tabs
+
+
 #### UserIcon / UserIconGroup
 - [#1383](https://github.com/iTwin/iTwinUI/pull/1383): Removed previously-deprecated `UserIcon` and `UserIconGroup` components (replaced with `Avatar` and `AvatarGroup` respectively). Also removed `userIcon` prop from `Header` (now part of `actions` prop).
 
