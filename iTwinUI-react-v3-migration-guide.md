@@ -115,6 +115,28 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   + <Modal portal={{ to: myCustomRootElement }}>
   ```
 
+#### Expandable Block
+- [1354](https://github.com/iTwin/iTwinUI/pull/1354): Expandable Block has been refactored to be composition of customizable subcomponents. The following props have been removed: `title`, `caption`, `endIcon`.
+  ```diff
+  - <ExpandableBlock
+  -  title='Block title'
+  -  caption='Block caption'
+  -  endIcon={<SvgPlaceholder />} >
+  -    Block content
+  - </ExpandableBlock>
+  + <ExpandableBlock size='small' styleType='borderless' status='positive' isExpanded='false' disabled='false' onToggle={()=>{}}>
+  +   <ExpandableBlock.Header>
+  +     <ExpandableBlock.ExpandIcon/>
+  +     <ExpandableBlock.LabelArea>
+  +       <ExpandableBlock.Title/>
+  +       <ExpandableBlock.Caption/>
+  +     </ExpandableBlock.LabelArea>
+  +     <ExpandableBlock.EndIcon/>
+  +   </ExpandableBlock.Header>
+  +   <ExpandableBlock.Content/>
+  + </ExpandableBlock>
+  ```
+
 #### Tile
 
 - [#1255](https://github.com/iTwin/iTwinUI/pull/1255): Tile component has been refactored to be composition of customizable subcomponents. The following props have been removed from `Tile` component: `name`, `description`, `metadata`, `thumbnail`, `badge`, `leftIcon`, `rightIcon`, `button`, and `moreOptions`.
