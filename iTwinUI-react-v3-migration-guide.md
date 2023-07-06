@@ -124,7 +124,13 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   -  endIcon={<SvgPlaceholder />} >
   -    Block content
   - </ExpandableBlock>
-  + <ExpandableBlock size='small' styleType='borderless' status='positive' isExpanded='false' disabled='false' onToggle={()=>{}}>
+  + <ExpandableBlock
+  +   size='small'
+  +   styleType='borderless'
+  +   status='positive'
+  +   isExpanded='false'
+  +   disabled='false'
+  +   onToggle={()=>{}}>
   +   <ExpandableBlock.Header>
   +     <ExpandableBlock.ExpandIcon/>
   +     <ExpandableBlock.LabelArea>
