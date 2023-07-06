@@ -32,6 +32,38 @@ TODO
   + class="iui-button-icon"
   ```
 
+#### Breadcrumbs
+
+- [#1369](https://github.com/iTwin/iTwinUI/pull/1369): The `iui-breadcrumbs-item-overrides` class name has been removed. Breadcrumbs items now use the `iui-breadcrumbs-content` class name.
+
+```diff
+  <a
+-   class="iui-breadcrumbs-text"
+    href="#"
+  >
+    Anchor
+  </a>
+  <a
++   class="iui-breadcrumbs-content"
+    href="#"
+  >
+    Anchor
+  </a>
+```
+```diff
+- <span class="iui-breadcrumbs-text">Span</span>
++ <span class="iui-breadcrumbs-content">Span</span>
+```
+```diff
+- <button class="iui-breadcrumbs-button">
+-   <span class="iui-breadcrumbs-text">Button</span>
+- </button>
++ <button class="iui-breadcrumbs-content">
++   <span>Button</span>
++ </button>
+```
+
+
 #### ProgressRadial / ProgressLinear
 
 - [#1356](https://github.com/iTwin/iTwinUI/pull/1356): `iui-progress-radial` has been refactored to be a single `<div>` instead of using a nested svg. Size and status have been moved to data attributes. Also it is recommended to explicitly set `size` when using in other components.
