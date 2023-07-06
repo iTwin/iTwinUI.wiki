@@ -70,6 +70,35 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   + </Alert>
   ```
 
+#### Breadcrumbs
+
+- [#1369](https://github.com/iTwin/iTwinUI/pull/1369): Added a new `Breadcrumbs.Item` subcomponent to use for custom `a` and `button` elements within `Breadcrumbs`.
+
+```diff
+-  <Breadcrumbs>
+-    <Button onClick={() => {}}>
+-      Button
+-    </Button>
+-    <a href='/'>
+-      Anchor
+-    </a>
+-    <span>
+-      Span
+-    </span>      
+-  </Breadcrumbs>
++  <Breadcrumbs>
++    <Breadcrumbs.Item onClick={() => {}}>
++      Button
++    </Button>
++    <Breadcrumbs.Item href='/'>
++      Anchor
++    </Breadcrumbs.Item>
++    <Breadcrumbs.Item>
++      Span
++    </Breadcrumbs.Item>      
++  </Breadcrumbs>
+```
+
 
 #### Dialog / Modal
 
