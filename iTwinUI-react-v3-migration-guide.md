@@ -99,6 +99,17 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 +  </Breadcrumbs>
 ```
 
+#### Checkbox
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. Checkbox can be focused by using `ref`.
+
+#### ColorPicker
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. ColorPicker can be focused by using `ref`.
+
+#### ComboBox
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. ComboBox can be focused by using `ref`.
 
 #### Dialog / Modal
 
@@ -142,6 +153,38 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   +   <ExpandableBlock.Content/>
   + </ExpandableBlock>
   ```
+
+#### Input
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. Input can be focused by using `ref`.
+
+#### LabeledInput
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. LabeledInput can be focused by using `ref`.
+
+#### LabeledTextarea
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. LabeledTextarea can be focused by using `ref`.
+
+#### Radio
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. Radio can be focused by using `ref`.
+
+#### RadioTile
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. RadioTile can be focused by using `ref`.
+
+#### Select
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. Select can be focused by using `ref`.
+
+#### Slider
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. Slider can be focused by using `ref`.
+
+#### Textarea
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. Textarea can be focused by using `ref`.
 
 #### Tile
 
@@ -225,6 +268,10 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
       return <button onClick={() => toaster.positive('hello')}>show</button>
     };
   ```
+
+#### ToggleSwitch
+
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. ToggleSwitch can be focused by using `ref`.
 
 #### Tooltip
 
