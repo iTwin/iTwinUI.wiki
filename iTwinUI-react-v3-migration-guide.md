@@ -135,6 +135,10 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   + <Modal portal={{ to: myCustomRootElement }}>
   ```
 
+#### DropdownMenu
+
+- [#1403](https://github.com/iTwin/iTwinUI/pull/1403): Accept additional type of `JSX.Element[]` and `JSX.Element` for `menuItems` prop
+
 #### Expandable Block
 - [#1354](https://github.com/iTwin/iTwinUI/pull/1354): Expandable Block has been refactored to be composition of customizable subcomponents. The following props have been removed: `title`, `caption`, `endIcon`.
   ```diff
