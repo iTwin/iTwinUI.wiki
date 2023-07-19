@@ -105,8 +105,9 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 - [#1371](https://github.com/iTwin/iTwinUI/pull/1371): `className` and `style` will now always be applied on the checkbox input element. Added new `wrapperProps` and `labelProps` to allow for styling of wrapper and label elements.
 ```diff
   <CheckBox
-+   wrapperProps = {{className: {wrapperClassName}, style: {wrapperStyle}}};
-+   labelProps = {{className: {labelClassName}, style: {labelStyle}}};
+    label = 'Checkbox label'
++   wrapperProps = {{className: {wrapperClassName}, style: {wrapperStyle}}}
++   labelProps = {{className: {labelClassName}, style: {labelStyle}}}
   />
 
 ```
