@@ -166,6 +166,10 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. LabeledTextarea can be focused by using `ref`.
 
+#### Overlay
+
+- [#1328](https://github.com/iTwin/iTwinUI/pull/1328): Created new `Overlay` component with customizable subcomponents: `Overlay.Wrapper`, `Overlay.HiddenContent`, `Overlay.Overlay`
+
 #### Radio
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` property. Radio can be focused by using `ref`.
