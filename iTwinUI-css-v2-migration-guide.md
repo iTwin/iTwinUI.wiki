@@ -63,6 +63,29 @@ TODO
 + </button>
 ```
 
+#### ExpandableBlock
+
+- [#1354](https://github.com/iTwin/iTwinUI/pull/1354): The following class names have been updated:
+
+  ```diff
+  - class="iui-header"
+  + class="iui-expandable-header"
+  ```
+
+  ```diff
+  - class="iui-icon"
+  + class="iui-expandable-block-icon"
+  ```
+
+  ```diff
+  - class="iui-title"
+  + class="iui-expandable-block-title"
+  ```
+
+  ```diff
+  - class="iui-caption"
+  + class="iui-expandable-block-caption"
+  ```
 
 #### ProgressRadial / ProgressLinear
 
