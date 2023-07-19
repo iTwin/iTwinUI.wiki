@@ -87,6 +87,23 @@ TODO
   + class="iui-expandable-block-caption"
   ```
 
+`iui-expanded`, `iui-small` and `iui-borderless` have been removed and replaced with data attributes:
+
+  ```diff
+  - class="iui-expanded"
+  + data-iui-expanded={true}
+  ```
+
+  ```diff
+  - class="iui-small"
+  + data-iui-size="small" //or "default"
+  ```
+
+  ```diff
+  - class="iui-borderless"
+  + data-iui-variant="bordereless" //or "default"
+  ```
+
 #### ProgressRadial / ProgressLinear
 
 - [#1356](https://github.com/iTwin/iTwinUI/pull/1356): `iui-progress-radial` has been refactored to be a single `<div>` instead of using a nested svg. Size and status have been moved to data attributes. Also it is recommended to explicitly set `size` when using in other components.
