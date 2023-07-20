@@ -6,6 +6,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1298](https://github.com/iTwin/iTwinUI/pull/1298): Most components are now polymorphic (support `as` prop) and forward their rest props and ref.
 - [#1302](https://github.com/iTwin/iTwinUI/pull/1302): The dependencies on `@itwin/itwinui-css` and `@itwin/itwinui-variables` have been removed. This means `@itwin/itwinui-react` will bring its own stylesheet.
+- [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The dependency on `@itwin/itwinui-illustrations-react` has been removed. It will need to be manually installed if it is being used anywhere in your application. Also see: [`ErrorPage` section](#errorpage--nonidealstate).
 
 ### Breaking changes
 
@@ -138,6 +139,10 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 #### DropdownMenu
 
 - [#1403](https://github.com/iTwin/iTwinUI/pull/1403): Accept additional type of `JSX.Element[]` and `JSX.Element` for `menuItems` prop
+
+#### ErrorPage / NonIdealState
+
+- [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The deprecated `ErrorPage` component will now dynamically import illustrations (previously it was statically importing the entire illustrations package, bloating the bundle). Because this component is deprecated (replaced by `NonIdealState`), the direct dependency on `@itwin/itwinui-illustrations-react` has been made into an optional peer dependency which will need to be manually installed if using `ErrorPage`.
 
 #### Expandable Block
 - [#1354](https://github.com/iTwin/iTwinUI/pull/1354): Expandable Block has been refactored to be composition of customizable subcomponents. The following props have been removed: `title`, `caption`, `endIcon`.
