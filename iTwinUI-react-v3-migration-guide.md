@@ -103,12 +103,13 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 #### Checkbox
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Checkbox can be focused by using `ref`.
-- [#1371](https://github.com/iTwin/iTwinUI/pull/1371): `className` and `style` will now always be applied on the checkbox input element. Added new `wrapperProps` and `labelProps` to allow for styling of wrapper and label elements.
+- [#1371](https://github.com/iTwin/iTwinUI/pull/1371): `className` and `style` will now always be applied on the checkbox input element (instead of conditionally being applied on the wrapper in some cases). Added new `wrapperProps` and `labelProps` to allow for styling of wrapping label and label text.
 ```diff
   <CheckBox
     label = 'Checkbox label'
-+   wrapperProps = {{className: {wrapperClassName}, style: {wrapperStyle}}}
-+   labelProps = {{className: {labelClassName}, style: {labelStyle}}}
+-   className={wrapperClassname}
+-   style={wrapperStyle}
++   wrapperProps={{ className: wrapperClassName, style: wrapperStyle }}
   />
 
 ```
