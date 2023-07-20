@@ -10,7 +10,7 @@ TODO
 ### Breaking changes
 
 - [#1295](https://github.com/iTwin/iTwinUI/pull/1295): `iui-menu-item` and `iui-menu-description` classes were removed.
-- [#1269](https://github.com/iTwin/iTwinUI/pull/1269): All dialog variants have `flex` applied by default. This means the content should be wrapped with `Dialog.Content` or `ModalContent` for optimal layout.
+- [#1269](https://github.com/iTwin/iTwinUI/pull/1269): All dialog variants have `flex` applied by default. This means the content should be wrapped with `iui-dialog-content` for optimal layout.
 - [#1322](https://github.com/iTwin/iTwinUI/pull/1322): Removed input-container code from `utils.css` in favor of `input-container.css`.
 
 #### Alert
@@ -35,33 +35,32 @@ TODO
 #### Breadcrumbs
 
 - [#1369](https://github.com/iTwin/iTwinUI/pull/1369): The `iui-breadcrumbs-item-overrides` class name has been removed. Breadcrumbs items now use the `iui-breadcrumbs-content` class name.
-
-```diff
-  <a
--   class="iui-breadcrumbs-text"
-    href="#"
-  >
-    Anchor
-  </a>
-  <a
-+   class="iui-breadcrumbs-content"
-    href="#"
-  >
-    Anchor
-  </a>
-```
-```diff
-- <span class="iui-breadcrumbs-text">Span</span>
-+ <span class="iui-breadcrumbs-content">Span</span>
-```
-```diff
-- <button class="iui-breadcrumbs-button">
--   <span class="iui-breadcrumbs-text">Button</span>
-- </button>
-+ <button class="iui-breadcrumbs-content">
-+   <span>Button</span>
-+ </button>
-```
+  ```diff
+    <a
+  -   class="iui-breadcrumbs-text"
+      href="#"
+    >
+      Anchor
+    </a>
+    <a
+  +   class="iui-breadcrumbs-content"
+      href="#"
+    >
+      Anchor
+    </a>
+  ```
+  ```diff
+  - <span class="iui-breadcrumbs-text">Span</span>
+  + <span class="iui-breadcrumbs-content">Span</span>
+  ```
+  ```diff
+  - <button class="iui-breadcrumbs-button">
+  -   <span class="iui-breadcrumbs-text">Button</span>
+  - </button>
+  + <button class="iui-breadcrumbs-content">
+  +   <span>Button</span>
+  + </button>
+  ```
 
 #### ExpandableBlock
 
@@ -87,7 +86,7 @@ TODO
   + class="iui-expandable-block-caption"
   ```
 
-`iui-expanded`, `iui-small` and `iui-borderless` have been removed and replaced with data attributes:
+  `iui-expanded`, `iui-small` and `iui-borderless` have been removed and replaced with data attributes:
 
   ```diff
   - class="iui-expanded"
@@ -107,3 +106,9 @@ TODO
 #### ProgressRadial / ProgressLinear
 
 - [#1356](https://github.com/iTwin/iTwinUI/pull/1356): `iui-progress-radial` has been refactored to be a single `<div>` instead of using a nested svg. Size and status have been moved to data attributes. Also it is recommended to explicitly set `size` when using in other components.
+
+- [#1370](https://github.com/iTwin/iTwinUI/pull/1370): `iui-progress-indicator-linear` has been refactored to be a single `<div>`. Size, status, indeterminate variant, animation, etc are now specified using data attributes.
+
+#### Overlay
+
+- [#1328](https://github.com/iTwin/iTwinUI/pull/1328): `iui-progress-overlay` has been renamed to `iui-overlay` and moved to `overlay.scss`
