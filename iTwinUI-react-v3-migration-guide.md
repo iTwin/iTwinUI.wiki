@@ -186,10 +186,6 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. LabeledTextarea can be focused by using `ref`.
 
-#### Overlay
-
-- [#1328](https://github.com/iTwin/iTwinUI/pull/1328): Created new `Overlay` component with customizable subcomponents: `Overlay.Wrapper`, `Overlay.HiddenContent`, `Overlay.Overlay`
-
 #### Radio
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Radio can be focused by using `ref`.
@@ -325,7 +321,12 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1356](https://github.com/iTwin/iTwinUI/pull/1356): ProgressRadial has been refactored to be a single `<div>` instead of using a nested svg. Also it is recommended to explicitly set `size` when using in other components. For example, if you were previously relying on some iTwinUI component to automatically set the progress indicator to small size, you must now use `<ProgressRadial size='small'>`.
 
-### Deprecations
+### New components
+
+- [#1328](https://github.com/iTwin/iTwinUI/pull/1328): Created new `Overlay` component with customizable subcomponents: `Overlay.Wrapper`, `Overlay.HiddenContent`, `Overlay.Overlay`
+- [#1073](https://github.com/iTwin/iTwinUI/pull/1073): Added new `TransferList` component which is used to move one or more items between lists. 
+
+### New deprecations
 
 #### MenuItem
 - [#1295](https://github.com/iTwin/iTwinUI/pull/1295): Deprecated `icon` and `badge` props in favor of new `startIcon` and `endIcon` props. Also affects Select and ComboBox options.
