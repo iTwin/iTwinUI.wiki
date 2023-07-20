@@ -7,6 +7,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 - [#1298](https://github.com/iTwin/iTwinUI/pull/1298): Most components are now polymorphic (support `as` prop) and forward their rest props and ref.
 - [#1302](https://github.com/iTwin/iTwinUI/pull/1302): The dependencies on `@itwin/itwinui-css` and `@itwin/itwinui-variables` have been removed. This means `@itwin/itwinui-react` will bring its own stylesheet.
 - [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The dependency on `@itwin/itwinui-illustrations-react` has been removed. It will need to be manually installed if it is being used anywhere in your application. Also see: [`ErrorPage` section](#errorpage--nonidealstate).
+- [#1389](https://github.com/iTwin/iTwinUI/pull/1389): iTwinUI is now ESM-first correctly supports both ESM and CJS environments.
 
 ### Breaking changes
 
@@ -105,7 +106,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Checkbox can be focused by using `ref`.
 - [#1371](https://github.com/iTwin/iTwinUI/pull/1371): `className` and `style` will now always be applied on the checkbox input element (instead of conditionally being applied on the wrapper in some cases). Added new `wrapperProps` and `labelProps` to allow for styling of wrapping label and label text.
 ```diff
-  <CheckBox
+  <Checkbox
     label = 'Checkbox label'
 -   className={wrapperClassname}
 -   style={wrapperStyle}
