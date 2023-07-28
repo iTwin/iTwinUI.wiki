@@ -25,8 +25,10 @@ There are also migration guides available for the other two iTwinUI packages:
   - The high contrast themes (high contrast light and high contrast dark) meet [WCAG AAA contrast score](https://www.w3.org/WAI/WCAG2AAA-Conformance).
 
 ## Dependencies
-- iTwinUI-react v2 depends on `@itwin/itwinui-css`@`1.x`, `@itwin/itwinui-variables`@`2.x`, and `@itwin/itwinui-illustrations-react`@`2.x`.
-- The dependency for the icons package (`@itwin/itwinui-icons-react`) has been removed. iTwinUI components that internally need SVGs will inline them. If you need to use one of our icons in your app, please manually install the latest `@itwin/itwinui-icons-react` package.
+As of the latest 2.x version, iTwinUI-react no longer depends on: `@itwin/itwinui-icons-react`, `@itwin/itwinui-css`, `@itwin/itwinui-variables`.
+  - iTwinUI components that internally need SVGs will inline them. If you need to use one of our icons in your app, please manually install the latest `@itwin/itwinui-icons-react` package.
+  - Prior to v2.12.0, iTwinUI-react had direct dependencies on `@itwin/itwinui-css`@`1.x`, `@itwin/itwinui-variables`@`2.x`. In [v2.12.0](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0), these dependencies were removed, and the CSS produced by both of these packages is inlined into iTwinUI-react.
+  - `@itwin/itwinui-illustrations-react` is only used in the now-deprecated `ErrorPage` and will be removed in the next major version. If you need to use the illustrations standalone, please install the package manually. If you are using `ErrorPage`, please consider using [`NonIdealState`](https://itwin.github.io/iTwinUI/react/?path=/story/core-nonidealstate) instead.
 
 ## Theming
 - The theming method using `useTheme` has been deprecated. Please use `ThemeProvider` instead. Instructions can be found in the [README](https://github.com/iTwin/iTwinUI/blob/main/packages/itwinui-react/README.md#theming).
