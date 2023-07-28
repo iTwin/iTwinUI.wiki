@@ -40,6 +40,8 @@ TODO
 
 As of [`@itwin/itwinui-react@2.12.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0), all styles are wrapped in the `itwinui` layer (specifically the `itwinui.v2` nested layer). These styles are inlined in javascript and injected at runtime. The `@itwin/itwinui-variables` and `@itwin/itwinui-css` packages are only used as development dependencies by `@itwin/itwinui-react` to produce the inline stylesheet contents. These packages should *not* be installed directly as the styles included through them are not layered.
 
+iTwinUI v2 shares some classes from v1, so it could lead to some unexpected clashes. To get around this, iTwinUI v2 will revert any styles that it encounters from iTwinUI v1 inside the "v2 boundary". This is done through the use of `all: revert-layer`. For more details, please read ["iTwinUI v1 and v2 coexisting"](https://github.com/iTwin/iTwinUI/wiki/Version-conflicts#itwinui-1x-and-2x-coexisting-incremental-migration).
+
 ## v1
 
-As of `@itwin/itwinui-react@1.48.3`, all styles are wrapped in the `itwinui` layer (specifically the `itwinui.v1` nested layer). These styles come from `@itwin/itwinui-css@0.63.3` and are individually imported inside components. The `@itwin/itwinui-variables` package is not used.
+As of `@itwin/itwinui-react@1.48.3`, all styles are wrapped in the `itwinui` layer (specifically the `itwinui.v1` nested layer). These styles come from the `@itwin/itwinui-css@0.63.3` dependency, and are individually imported inside components. The `@itwin/itwinui-variables` package is not used.
