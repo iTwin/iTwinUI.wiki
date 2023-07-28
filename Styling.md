@@ -4,7 +4,7 @@ As of the August 2023, iTwinUI makes use of [cascade layers](https://css-tricks.
 
 If you're not using cascade layers elsewhere, then all your styles are considered "unlayered" and will win over any layered styles from iTwinUI. While we do _not_ recommend heavily overriding iTwinUI styles all over your application, we do recognize that there are legitimate reasons to do this. Using layers in iTwinUI gives you the final say and avoids specificity battles. Hacks like `!important` are no longer necessary.
 
-If you have a global style "reset" or "normalizer", then you might see some unexpected results, as your global styles would always win over any iTwinUI styles. We recommend placing such global styles in your own layer and placing this layer *before* the `itwinui` layer. For example, the very first your stylesheet might look like this:
+If you have a global style "reset" or "normalizer", then you might see some unexpected results, as your global styles would always win over any iTwinUI styles. We recommend placing such global styles in your own layer and placing this layer *before* the `itwinui` layer. For example, the first few lines in your stylesheet might look like this:
 ```scss
 /* defining layer order upfront */
 @layer my-reset, itwinui;
