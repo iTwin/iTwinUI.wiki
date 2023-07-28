@@ -30,9 +30,9 @@ You can see a [basic demo](https://stackblitz.com/edit/vitejs-vite-jxx5iu?file=s
 
 In a real app, you might need to use [(p)npm overrides](https://pnpm.io/package_json#pnpmoverrides) to make sure that there is no internal dependency that accidentally uses a very old version of iTwinUI v1. You can verify the versions in your lockfile. A compatible setup for overrides may include these versions:
 ```
-"@itwin/itwinui-css@0": "0.63.3",
-"@itwin/itwinui-react@1": "1.48.3",
-"@itwin/itwinui-react@2": "^2.12.0",
+"@itwin/itwinui-css@0": "^0.63.3",
+"@itwin/itwinui-react@1": "^1.48.3",
+"@itwin/itwinui-react@2": "^2.12.0"
 ```
 
 Wrapping a region in `ThemeProvider` creates a "v2 boundary" which means everything under it needs to be on v2. Make sure that there are no nodes that use v1 inside this boundary. Sometimes a package may be using v1 internally, which means you cannot create a v2 boundary around it until they update to v2.
