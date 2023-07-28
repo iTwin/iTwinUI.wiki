@@ -1,6 +1,6 @@
 This guide is designed to help you understand iTwinUI's styling approach and how you can make best use of it as a consumer of iTwinUI.
 
-As of the August 2023, iTwinUI makes use of [cascade layers](https://css-tricks.com/css-cascade-layers/) in all three major versions. Layers are a powerful, well-supported browser feature that help control the order in which CSS is applied (regardless of order of imports or [selector specificity](https://web.dev/learn/css/specificity/#visualizing-specificity)). In practice, here's what it means for you:
+As of July 2023, iTwinUI makes use of [cascade layers](https://css-tricks.com/css-cascade-layers/) in all three major versions. Layers are a powerful, well-supported browser feature that help control the order in which CSS is applied (regardless of order of imports or [selector specificity](https://web.dev/learn/css/specificity/#visualizing-specificity)). In practice, here's what it means for you:
 
 If you're not using cascade layers elsewhere, then all your styles are considered "unlayered" and will win over any layered styles from iTwinUI. While we do _not_ recommend heavily overriding iTwinUI styles all over your application, we do recognize that there are legitimate reasons to do this. Using layers in iTwinUI gives you the final say and avoids specificity battles. Hacks like `!important` are no longer necessary.
 
