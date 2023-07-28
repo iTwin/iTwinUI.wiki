@@ -2,7 +2,7 @@
 
 As more and more packages are built on top of iTwinUI, it is natural that applications may have multiple such dependencies as well as a direct dependency on iTwinUI. This can cause many headaches if proper care is not taken when designing and consuming such packages. Here are some guidelines and best practices to help you with this:
 
-- Applications should dedupe their packages so that in the end there is only one version of iTwinUI in the lockfile. To achieve this, you might need to use [npm overrides](https://docs.npmjs.com/cli/v9/configuring-npm/package-json#overrides)/[pnpm overrides](https://pnpm.io/package_json#pnpmoverrides)/[yarn resolutions](https://classic.yarnpkg.com/lang/en/docs/selective-version-resolutions/).
+- Applications should dedupe their packages so that in the end the lockfile should contain only one instance of iTwinUI per major version (for example: one instance of `@itwin/itwinui-react@2.12.0` and one instance of `@itwin/itwinui-react@1.48.3`) To achieve this, you might need to use [npm overrides](https://docs.npmjs.com/cli/v9/configuring-npm/package-json#overrides)/[pnpm overrides](https://pnpm.io/package_json#pnpmoverrides)/[yarn resolutions](https://classic.yarnpkg.com/lang/en/docs/selective-version-resolutions/).
 - Avoid using internal APIs and CSS class names, as these can often break between versions. `iui-` classes are considered an implementation detail and you should not target them; instead, use your own custom class names or data attributes.
 - In most cases, there is no need to explicitly install `@itwin/itwinui-css` or `@itwin/itwinui-variables`. Just `@itwin/itwinui-react` should be enough.
   - Starting with [v2.12.0](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0), `@itwin/itwinui-react` does not even depend on `@itwin/itwinui-css` or `@itwin/itwinui-variables`.
@@ -14,7 +14,7 @@ As more and more packages are built on top of iTwinUI, it is natural that applic
 
 It may not be feasible for your app to upgrade entirely to iTwinUI v2 all at once, because some of your dependencies might still be on v1. To alleviate this, we have added the ability to incrementally migrate to v2 for parts of your app, while still using v1 for the rest of the page.
 
-To use this feature, make sure all parts that use v1 are updated to `@itwin/itwinui-react@1.48.3`. Then install the latest v2 patch of `@itwin/itwinui-react`, and wrap your v2 parts in `ThemeProvider`. This functionality was first added in [`@itwin/itwinui-react@2.5.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.5.0) and later improved in [`@itwin/itwinui-react@2.12.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0).
+To use this feature, make sure all parts that use v1 are updated to `@itwin/itwinui-react@1.48.3`. Then install the latest v2 patch of `@itwin/itwinui-react`, and wrap your v2 parts in `ThemeProvider`. Support for incremental migration was first added in [`@itwin/itwinui-react@2.5.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.5.0) and later improved in [`@itwin/itwinui-react@2.12.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0).
 
 ```html
 <body>
