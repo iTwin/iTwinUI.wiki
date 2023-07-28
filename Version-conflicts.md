@@ -4,14 +4,17 @@ As more and more packages are built on top of iTwinUI, it is natural that applic
 
 - Applications should dedupe their packages so that in the end there is only one version of iTwinUI in the lockfile. To achieve this, you might need to use [npm overrides](https://docs.npmjs.com/cli/v9/configuring-npm/package-json#overrides)/[pnpm overrides](https://pnpm.io/package_json#pnpmoverrides)/[yarn resolutions](https://classic.yarnpkg.com/lang/en/docs/selective-version-resolutions/).
 - Avoid using internal APIs and CSS class names, as these can often break between versions. `iui-` classes are considered an implementation detail and you should not target them; instead, use your own custom class names or data attributes.
-- Packages should consider specifying `@itwin/itwinui-react` as a _peer_ dependency, to make it easier for applications to control the exact version. However, this should be done thoughtfully. Using peer deps means the application needs to manually install iTwinUI, which might cause problems if the application is not already on v2 (see the next section).
 - In most cases, there is no need to explicitly install `@itwin/itwinui-css` or `@itwin/itwinui-variables`. Just `@itwin/itwinui-react` should be enough.
+  - Starting with [v2.12.0](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0), `@itwin/itwinui-react` does not even depend on `@itwin/itwinui-css` or `@itwin/itwinui-variables`.
+  - Even in prior versions, these dependencies should have been automatically installed, so there is no reason for those two packages to be present in any of your `package.json` files unless you are directly using them elsewhere (uncommon).
+  - If you are referencing CSS variables from iTwinUI (for example `var(--iui-color-background)`) in your code, you still do _not_ need to install or import anything. All nodes under `<ThemeProvider>` should have automatic access to these CSS variables.
+- Packages should consider specifying `@itwin/itwinui-react` as a _peer_ dependency, to make it easier for applications to control the exact version. However, this should be done thoughtfully. Using peer deps means the application needs to manually install iTwinUI, which might cause problems if the application is not already on v2 (see the next section).
 
 ## iTwinUI 1.x and 2.x coexisting (incremental migration)
 
 It may not be feasible for your app to upgrade entirely to iTwinUI v2 all at once, because some of your dependencies might still be on v1. To alleviate this, we have added the ability to incrementally migrate to v2 for parts of your app, while still using v1 for the rest of the page.
 
-To use this feature, make sure all parts that use v1 are updated to `@itwin/itwinui-react@1.48.2`. Then install [`@itwin/itwinui-react@2.5.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.5.0) (or later), and wrap your v2 parts in `ThemeProvider`.
+To use this feature, make sure all parts that use v1 are updated to `@itwin/itwinui-react@1.48.3`. Then install the latest v2 patch of `@itwin/itwinui-react`, and wrap your v2 parts in `ThemeProvider`. This functionality was first added in [`@itwin/itwinui-react@2.5.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.5.0) and later improved in [`@itwin/itwinui-react@2.12.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0).
 
 ```html
 <body>
@@ -27,11 +30,9 @@ You can see a [basic demo](https://stackblitz.com/edit/vitejs-vite-jxx5iu?file=s
 
 In a real app, you might need to use [(p)npm overrides](https://pnpm.io/package_json#pnpmoverrides) to make sure that there is no internal dependency that accidentally uses a very old version of iTwinUI v1. You can verify the versions in your lockfile. A compatible setup for overrides may include these versions:
 ```
-"@itwin/itwinui-css@0": "0.63.2",
-"@itwin/itwinui-react@1": "1.48.2",
-"@itwin/itwinui-css@1": "^1.11.0",
-"@itwin/itwinui-react@2": "^2.11.0",
-"@itwin/itwinui-variables": "^2.0.0"
+"@itwin/itwinui-css@0": "0.63.3",
+"@itwin/itwinui-react@1": "1.48.3",
+"@itwin/itwinui-react@2": "^2.12.0",
 ```
 
 Wrapping a region in `ThemeProvider` creates a "v2 boundary" which means everything under it needs to be on v2. Make sure that there are no nodes that use v1 inside this boundary. Sometimes a package may be using v1 internally, which means you cannot create a v2 boundary around it until they update to v2.
