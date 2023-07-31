@@ -1,5 +1,7 @@
 This guide is designed to help you understand iTwinUI's styling approach and how you can make best use of it as a consumer of iTwinUI.
 
+## Cascade layers
+
 As of July 2023, iTwinUI makes use of [cascade layers](https://css-tricks.com/css-cascade-layers/) in all three major versions. Layers are a powerful, well-supported browser feature that help control the order in which CSS is applied (regardless of order of imports or [selector specificity](https://web.dev/learn/css/specificity/#visualizing-specificity)). In practice, here's what it means for you:
 
 If you're not using cascade layers elsewhere, then all your styles are considered "unlayered" and will win over any layered styles from iTwinUI. While we do _not_ recommend heavily overriding iTwinUI styles all over your application, we do recognize that there are legitimate reasons to do this. Using layers in iTwinUI gives you the final say and avoids specificity battles. Hacks like `!important` are no longer necessary.
@@ -30,18 +32,28 @@ The `itwinui` layer name is considered to be a "public" API and is ok to referen
 </head>
 ```
 
-For more details about the styling approach used in different major versions of iTwinUI, keep reading.
+## Version-specific details
 
-## v3
+Note: these version numbers refer to `@itwin/itwinui-react` unless otherwise stated.
 
-TODO
+### v3
 
-## v2
+Starting with `@itwin/itwinui-react@3`, styles are no longer included automatically. The `@itwin/itwinui-react/styles.css` file must be imported manually by applications (_not_ by packages, otherwise it could lead to duplicate stylesheets).
 
-As of [`@itwin/itwinui-react@2.12.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0), all styles are wrapped in the `itwinui` layer (specifically the `itwinui.v2` nested layer). These styles are inlined in javascript and injected at runtime. The `@itwin/itwinui-variables` and `@itwin/itwinui-css` packages are only used as development dependencies by `@itwin/itwinui-react` to produce the inline stylesheet contents. These packages should *not* be installed directly as the styles included through them are not layered.
+This stylesheet is a vendored version of the stylesheets from `@itwin/itwinui-variables` and `@itwin/itwinui-css`. All styles are wrapped in the `itwinui` layer (specifically the nested `itwinui.v3` layer). All classes are hashed via [CSS modules](https://github.com/css-modules/css-modules) and therefore considered a private implementation detail. These classes are different from previous major versions to avoid potential conflicts, and can also change at any time depending on the CSS contents. If you need to customize some DOM elements, we recommend passing your own custom `className` and targeting them in your CSS.
+
+Similar to v2, the `@itwin/itwinui-variables` and `@itwin/itwinui-css` packages are only used as development dependencies by `@itwin/itwinui-react` to produce the inline stylesheet contents. These packages should *not* be installed directly as their stylesheets are not layered by default. While class name changes from `@itwin/itwinui-css` are not directly relevant for `@itwin/itwinui` users, it is worth paying attention to the respective changelogs in case of any visual changes, dom structure changes, or CSS variable changes.
+
+### v2
+
+As of [`@itwin/itwinui-react@2.12.0`](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0), all styles are wrapped in the `itwinui` layer (specifically the `itwinui.v2` nested layer). These styles are inlined in javascript and injected at runtime as [constructed stylesheets](https://web.dev/constructable-stylesheets/). If you are trying to portal iTwinUI components into a new window/document, you will also need to copy the [`document.adoptedStyleSheets`](https://developer.mozilla.org/en-US/docs/Web/API/Document/adoptedStyleSheets) array along with any other `<style>`/`<link>` elements.
+
+Similar to v3, the `@itwin/itwinui-variables` and `@itwin/itwinui-css` packages are only used as development dependencies by `@itwin/itwinui-react` to produce the inline stylesheet contents. These packages should *not* be installed directly as their stylesheets are not layered by default. While class name changes from `@itwin/itwinui-css` are not directly relevant for `@itwin/itwinui` users, it is worth paying attention to the respective changelogs in case of any visual changes, dom structure changes, or CSS variable changes.
 
 iTwinUI v2 shares some classes from v1, so it could lead to some unexpected clashes. To get around this, iTwinUI v2 will revert any styles that it encounters from iTwinUI v1 inside the "v2 boundary". This is done through the use of `all: revert-layer`. For more details, please read ["iTwinUI v1 and v2 coexisting"](https://github.com/iTwin/iTwinUI/wiki/Version-conflicts#itwinui-1x-and-2x-coexisting-incremental-migration).
 
-## v1
+Note: The styling strategy was changed drastically in `2.12.0`. Prior to that, it was more similar to v1, and while it worked for many cases, we are not documenting the old strategy in detail because it was prone to many issues. Upgrading to `2.12.0` or later is recommended if possible.
+
+### v1
 
 As of `@itwin/itwinui-react@1.48.3`, all styles are wrapped in the `itwinui` layer (specifically the `itwinui.v1` nested layer). These styles come from the `@itwin/itwinui-css@0.63.3` dependency, and are individually imported inside components. The `@itwin/itwinui-variables` package is not used.
