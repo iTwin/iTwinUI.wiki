@@ -42,7 +42,7 @@ Starting with `@itwin/itwinui-react@3`, styles are no longer included automatica
 
 This stylesheet is a vendored version of the stylesheets from `@itwin/itwinui-variables` and `@itwin/itwinui-css`. All styles are wrapped in the `itwinui` layer (specifically the nested `itwinui.v3` layer). All classes are hashed via [CSS modules](https://github.com/css-modules/css-modules) and therefore considered a private implementation detail. These classes are different from previous major versions to avoid potential conflicts, and can also change at any time depending on the CSS contents. If you need to customize some DOM elements, we recommend passing your own custom `className` and targeting them in your CSS.
 
-Similar to v2, the `@itwin/itwinui-variables` and `@itwin/itwinui-css` packages are only used as development dependencies by `@itwin/itwinui-react` to produce the vendored stylesheet contents. These packages should *not* be installed directly as their stylesheets are not layered by default. While class name changes from `@itwin/itwinui-css` are not directly relevant for `@itwin/itwinui-react` users, it is worth paying attention to their respective changelogs in case of any visual changes, DOM structure changes, or CSS variable changes.
+Similar to v2 (see below), the `@itwin/itwinui-variables` and `@itwin/itwinui-css` packages are used as development-only dependencies by `@itwin/itwinui-react`, and should *not* be installed directly by applications/packages.
 
 ### v2
 
