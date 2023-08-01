@@ -110,6 +110,24 @@ TODO
 
 - [#1370](https://github.com/iTwin/iTwinUI/pull/1370): `iui-progress-indicator-linear` has been refactored to be a single `<div>`. Size, status, indeterminate variant, animation, etc are now specified using data attributes.
 
+#### RadioTile
+
+- [#1420](https://github.com/iTwin/iTwinUI/pull/1420): Removed `<div class="iui-radio-tile-content">`. Also, `data-iui-disabled` attribute must be set on the radio-tile for browsers that don't support `:has(:disabled)` (firefox).
+
+  ```diff
+   <label
+     class="iui-radio-tile"
+  +  data-iui-disabled="true"
+   >
+     <input class="iui-radio-tile-input" type="radio" disabled />
+  -  <div class="iui-radio-tile-content">
+       <svg class="iui-radio-tile-icon">...</svg>
+       <div class="iui-radio-tile-label">...</div>
+       <div class="iui-radio-tile-sublabel">...</div>
+  -  </div>
+   </label>
+  ```
+
 #### Overlay
 
 - [#1328](https://github.com/iTwin/iTwinUI/pull/1328): `iui-progress-overlay` has been renamed to `iui-overlay` and moved to `overlay.scss`
