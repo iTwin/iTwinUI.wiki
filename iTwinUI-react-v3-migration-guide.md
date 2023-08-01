@@ -191,7 +191,14 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Radio can be focused by using `ref`.
 - [#1409](https://github.com/iTwin/iTwinUI/pull/1409): `RadioTile`'s `className` and `style` props will now always be applied on the `<input>` element instead of conditionally being applied on the wrapper when label is passed. Added `wrapperProps`, `iconProps`, `labelProps`, `subLabelProps` to individually customize each part of the component.
-
+  ```diff
+    <Radio
+      label = 'Radio label'
+  -   className={wrapperClassname}
+  -   style={wrapperStyle}
+  +   wrapperProps={{ className: wrapperClassName, style: wrapperStyle }}
+    />
+  ```
 
 #### RadioTile
 
