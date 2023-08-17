@@ -8,12 +8,6 @@ TODO
 
 ## Components
 
-### Breaking changes
-
-- [#1295](https://github.com/iTwin/iTwinUI/pull/1295): `iui-menu-item` and `iui-menu-description` classes were removed.
-- [#1269](https://github.com/iTwin/iTwinUI/pull/1269): All dialog variants have `flex` applied by default. This means the content should be wrapped with `iui-dialog-content` for optimal layout.
-- [#1322](https://github.com/iTwin/iTwinUI/pull/1322): Removed input-container code from `utils.css` in favor of `input-container.css`.
-
 #### Alert
 
 - [#1247](https://github.com/iTwin/iTwinUI/pull/1247): Removed the use of `iui-alert-icon`, `iui-alert-button`, and `iui-alert-button-icon`
@@ -32,6 +26,10 @@ TODO
   - class="iui-alert-button-icon"
   + class="iui-button-icon"
   ```
+
+#### Avatar
+
+- [#1446](https://github.com/iTwin/iTwinUI/pull/1446): `iui-avatar` has been refactored to be a single `<span>`, and the status is now applied using the `data-iui-status` attribute. The colors have been updated to pass AAA contrast ratio.
 
 #### Breadcrumbs
 
@@ -62,6 +60,14 @@ TODO
   +   <span>Button</span>
   + </button>
   ```
+
+#### ColorPicker
+
+- [#1489](https://github.com/iTwin/iTwinUI/pull/1489): `--iui-color-dot-inset` has been split into `--iui-color-dot-inset-block` and `--iui-color-dot-inset-inline`.
+
+#### Dialog
+
+- [#1269](https://github.com/iTwin/iTwinUI/pull/1269): All dialog variants have `flex` applied by default. This means the content should be wrapped with `iui-dialog-content` for optimal layout.
 
 #### ExpandableBlock
 
@@ -104,6 +110,10 @@ TODO
   + data-iui-variant="bordereless" //or "default"
   ```
 
+#### Menu
+
+- [#1295](https://github.com/iTwin/iTwinUI/pull/1295): `iui-menu-item` and `iui-menu-description` classes were removed, in favor of `iui-list-item` and `iui-list-item-description`.
+
 #### ProgressRadial / ProgressLinear
 
 - [#1356](https://github.com/iTwin/iTwinUI/pull/1356): `iui-progress-radial` has been refactored to be a single `<div>` instead of using a nested svg. Size and status have been moved to data attributes. Also it is recommended to explicitly set `size` when using in other components.
@@ -131,3 +141,7 @@ TODO
 #### Overlay
 
 - [#1328](https://github.com/iTwin/iTwinUI/pull/1328): `iui-progress-overlay` has been renamed to `iui-overlay` and moved to `overlay.scss`
+
+#### Utils
+
+- [#1322](https://github.com/iTwin/iTwinUI/pull/1322): Removed input-container code from `utils.css` in favor of `input-container.css`.
