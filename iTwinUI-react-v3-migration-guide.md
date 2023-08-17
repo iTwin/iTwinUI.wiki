@@ -4,7 +4,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ## General
 
-- [#1298](https://github.com/iTwin/iTwinUI/pull/1298): Most components are now polymorphic (support `as` prop). spread their rest props, and forward their refs.
+- [#1298](https://github.com/iTwin/iTwinUI/pull/1298): Most components are now polymorphic (support `as` prop), spread their rest props, and forward their refs.
 - [#1302](https://github.com/iTwin/iTwinUI/pull/1302): The dependencies on `@itwin/itwinui-css` and `@itwin/itwinui-variables` have been removed. This means `@itwin/itwinui-react` will bring its own stylesheet.
 - [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The dependency on `@itwin/itwinui-illustrations-react` has been removed. It will need to be manually installed if it is being used anywhere in your application. Also see: [`ErrorPage` section](#errorpage--nonidealstate).
 - [#1389](https://github.com/iTwin/iTwinUI/pull/1389): iTwinUI is now ESM-first and correctly supports both ESM and CJS environments.
