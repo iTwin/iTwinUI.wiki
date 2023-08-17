@@ -44,6 +44,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   + type AvatarProps = React.ComponentPropsWithoutRef<typeof Avatar>;
   ```
 - [#1346](https://github.com/iTwin/iTwinUI/pull/1346): The build now targets `es2020` instead of `es2018`. As a result, you might need to update some of your build tools (e.g. babel).
+- [#1478](https://github.com/iTwin/iTwinUI/pull/1478): ThemeProvider now defaults the `theme` value to `"inherit"` (previously `"light"`), while still using `"light"` as fallback if there is no parent theme found. Also the inherit behavior has been made more resilient for cases where react context fails.
 
 ## Components
 
@@ -101,6 +102,11 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 +    </Breadcrumbs.Item>      
 +  </Breadcrumbs>
 ```
+
+#### Button
+
+- [#1461](https://github.com/iTwin/iTwinUI/pull/1461): The behavior of disabled buttons has been changed to make them focusable and use `aria-disabled` instead of `disabled` attribute. While this is technically a breaking change, it shouldn't affect most uses. If you run into any issues, you can restore the old behavior using the new `htmlDisabled` prop.
+- [#1435](https://github.com/iTwin/iTwinUI/pull/1435): ClassName now passed to the button instead of the component wrapper. Use `wrapperProps` if the old behavior is desired.
 
 #### Checkbox
 
@@ -207,6 +213,10 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 #### Select
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Select can be focused by using `ref`.
+
+#### SideNavigation
+
+- [#1458](https://github.com/iTwin/iTwinUI/pull/1458): Top-level props (className, style, etc) now passed to the main inner div instead of to the wrapper. Use `wrapperProps` to restore old behavior.
 
 #### Slider
 
@@ -333,6 +343,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### New features
 
+- [#1477](https://github.com/iTwin/iTwinUI/pull/1477): Added a new `portalContainer` prop to `ThemeProvider`. When specified, all floating elements (tooltips, toats, dialogs) under the ThemeProvider will read this prop from context and portal into it.
 - [#1328](https://github.com/iTwin/iTwinUI/pull/1328): Added new `Overlay` component with customizable subcomponents: `Overlay.Wrapper`, `Overlay.HiddenContent`, `Overlay.Overlay`
 - [#1073](https://github.com/iTwin/iTwinUI/pull/1073): Added new `TransferList` component which is used to move one or more items between lists. 
 -   [#1457](https://github.com/iTwin/iTwinUI/pull/1457): Added `htmlName` prop to the `HeaderButton` subcomponent which handles the native `name` attribute in `<button>`.
