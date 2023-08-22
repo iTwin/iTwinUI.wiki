@@ -8,11 +8,9 @@ _<sub>Don't see your problem listed here? You can create a [discussion](https://
 <summary><strong>What is the difference between iTwinUI-css, iTwinUI-variables and iTwinUI-react?</strong> Which one should I install?</summary>
 <br />
 
-The base [`@itwin/itwinui-css`](https://github.com/iTwin/iTwinUI) package is meant to offer framework-agnostic component styling and a few global styles. It uses CSS variables defined in [`@itwin/itwinui-variables`](https://github.com/iTwin/iTwinUI/blob/main/packages/itwinui-variables).
+The base [`@itwin/itwinui-css`](https://github.com/iTwin/iTwinUI/blob/main/packages/itwinui-css) package is meant to offer framework-agnostic component styling and a few global styles. It uses CSS variables defined in [`@itwin/itwinui-variables`](https://github.com/iTwin/iTwinUI/blob/main/packages/itwinui-variables). The [`@itwin/itwinui-react`](https://github.com/iTwin/iTwinUI/blob/main/packages/itwinui-react) package offers easy-to-use React components, based on the CSS and variables from `@itwin/itwinui-css` and `@itwin/itwinui-variables`.
 
-The `@itwin/itwinui-react` package builds upon the CSS from `@itwin/itwinui-css` to offer easy-to-use React components.
-
-In most cases, you will be able to just install `@itwin/itwinui-react` to use the components, and still be able to use the CSS variables from `@itwin/itwinui-variables`. You can also add `@itwin/itwinui-variables` as a dependency on your end but you need to make sure to dedupe it so your lockfile only has one version of it.
+In almost all cases, you probably want to install only `@itwin/itwinui-react`. Generally, there is no need to install `@itwin/itwinui-variables` or `@itwin/itwinui-css` unless you are using them standalone (without `@itwin/itwinui-react`). For more details about the relation between these packages, see the [Styling documentation](https://github.com/iTwin/iTwinUI/wiki/Styling).
 
 If your application has multiple dependencies which require different versions of iTwinUI-react, then you might need to do some extra work to make sure they are synced to the same version. This might involve force resolving versions if they are incompatible. See [the section on version conflicts](https://github.com/iTwin/iTwinUI-react/wiki/version-conflicts) for more details.
 </details>
