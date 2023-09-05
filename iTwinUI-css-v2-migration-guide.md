@@ -146,7 +146,7 @@ TODO
 
 - [#1328](https://github.com/iTwin/iTwinUI/pull/1328): `iui-progress-overlay` has been renamed to `iui-overlay` and moved to `overlay.scss`
 
-### TransferList
+#### TransferList
 
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): `iui-transfer-list-listbox-label` class was removed. Use `iui-input-label` instead.
 
