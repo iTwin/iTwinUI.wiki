@@ -354,6 +354,10 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 - [#1073](https://github.com/iTwin/iTwinUI/pull/1073): Added new `TransferList` component which is used to move one or more items between lists. 
 -   [#1457](https://github.com/iTwin/iTwinUI/pull/1457): Added `htmlName` prop to the `HeaderButton` subcomponent which handles the native `name` attribute in `<button>`.
 -   [#1419](https://github.com/iTwin/iTwinUI/pull/1419): Added `htmlSize` prop to the `Input` component which handles the native `size` attribute in `<input>`.
+- [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `InputGrid` and `InputWithDecorations` components.
+- [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `padded` prop to Icon to render icons with padding.
+- [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Exporting `StatusMessage` component.
+- [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `status` prop to Input, Textarea and Select.
 
 ### New deprecations
 
