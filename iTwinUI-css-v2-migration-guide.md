@@ -110,6 +110,10 @@ TODO
   + data-iui-variant="bordereless" //or "default"
   ```
 
+#### InputContainer
+
+- [#1355](https://github.com/iTwin/iTwinUI/pull/1355): `iui-input-container` class was removed, in favor of `iui-input-grid`.
+
 #### Menu
 
 - [#1295](https://github.com/iTwin/iTwinUI/pull/1295): `iui-menu-item` and `iui-menu-description` classes were removed, in favor of `iui-list-item` and `iui-list-item-description`.
@@ -141,6 +145,10 @@ TODO
 #### Overlay
 
 - [#1328](https://github.com/iTwin/iTwinUI/pull/1328): `iui-progress-overlay` has been renamed to `iui-overlay` and moved to `overlay.scss`
+
+### TransferList
+
+- [#1355](https://github.com/iTwin/iTwinUI/pull/1355): `iui-transfer-list-listbox-label` class was removed. Use `iui-input-label` instead.
 
 #### Utils
 
