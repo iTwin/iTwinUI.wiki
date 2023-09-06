@@ -50,57 +50,31 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### Breaking changes
 
-#### Alert
-
-- [#1247](https://github.com/iTwin/iTwinUI/pull/1247): Alert composition has been updated such that it is now made up of customizable subcomponents, thus removing the `onClose`, `clickableText`, and `clickableTextProps` props from `Alert`.
-  ```diff
-  - <Alert
-  -   type='informational'
-  -   clickableText='More Info.'
-  -   onClose={() => {}}
-  -   clickableTextProps={{ onClick: () => {} }}
-  - >
-  -   This is an alert
-  - </Alert>
-  + <Alert type='informational'>
-  +   <Alert.Icon />
-  +   <Alert.Message>
-  +     This is an alert.
-  +     <Alert.Action onClick={() => {}}>
-  +       More Info.
-  +     </Alert.Action>
-  +   </Alert.Message>
-  +   <Alert.CloseButton onClick={() => {}} />
-  + </Alert>
-  ```
-
 #### Breadcrumbs
 
 - [#1369](https://github.com/iTwin/iTwinUI/pull/1369): Added a new `Breadcrumbs.Item` subcomponent to use for custom `a` and `button` elements within `Breadcrumbs`.
 
 ```diff
--  <Breadcrumbs>
+
+   <Breadcrumbs>
 -    <Button onClick={() => {}}>
--      Button
--    </Button>
--    <a href='/'>
--      Anchor
--    </a>
--    <span>
--      Span
--    </span>      
--  </Breadcrumbs>
-+  <Breadcrumbs>
 +    <Breadcrumbs.Item onClick={() => {}}>
-+      Button
-+    </Button>
-+    <Breadcrumbs.Item href='/'>
-+      Anchor
+       Button
+-    </Button>
 +    </Breadcrumbs.Item>
+ 
+-    <a href='/'>
++    <Breadcrumbs.Item href='/'>
+       Anchor
++    </Breadcrumbs.Item>
+-    </a>
+ 
+-    <span>
 +    <Breadcrumbs.Item>
-+      Span
-+    </Breadcrumbs.Item>      
-+  </Breadcrumbs>
+       Span
++    </Breadcrumbs.Item>    
+-    </span>  
+   </Breadcrumbs>
 ```
 
 #### Button
@@ -152,34 +126,6 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 #### ErrorPage / NonIdealState
 
 - [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The deprecated `ErrorPage` component will now dynamically import illustrations (previously it was statically importing the entire illustrations package, bloating the bundle). Because this component is deprecated (replaced by `NonIdealState`), the direct dependency on `@itwin/itwinui-illustrations-react` has been made into an optional peer dependency which will need to be manually installed if using `ErrorPage`.
-
-#### Expandable Block
-- [#1354](https://github.com/iTwin/iTwinUI/pull/1354): Expandable Block has been refactored to be composition of customizable subcomponents. The following props have been removed: `title`, `caption`, `endIcon`.
-  ```diff
-  - <ExpandableBlock
-  -  title='Block title'
-  -  caption='Block caption'
-  -  endIcon={<SvgPlaceholder />} >
-  -    Block content
-  - </ExpandableBlock>
-  + <ExpandableBlock
-  +   size='small'
-  +   styleType='borderless'
-  +   status='positive'
-  +   isExpanded='false'
-  +   disabled='false'
-  +   onToggle={()=>{}}>
-  +   <ExpandableBlock.Header>
-  +     <ExpandableBlock.ExpandIcon/>
-  +     <ExpandableBlock.LabelArea>
-  +       <ExpandableBlock.Title/>
-  +       <ExpandableBlock.Caption/>
-  +     </ExpandableBlock.LabelArea>
-  +     <ExpandableBlock.EndIcon/>
-  +   </ExpandableBlock.Header>
-  +   <ExpandableBlock.Content/>
-  + </ExpandableBlock>
-  ```
 
 #### Input
 
@@ -234,72 +180,16 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 #### Tile
 
-- [#1255](https://github.com/iTwin/iTwinUI/pull/1255): Tile component has been refactored to be composition of customizable subcomponents. The following props have been removed from `Tile` component: `name`, `description`, `metadata`, `thumbnail`, `badge`, `leftIcon`, `rightIcon`, `button`, and `moreOptions`.
+- [#1527](https://github.com/iTwin/iTwinUI/pull/1527): Tile's `leftIcon` and `rightIcon` props no longer set `size` for the buttons so it must be done manually.
   ```diff
-  - <Tile
-  -  name='Tile name'
-  -  description='Tile description that takes upto 3 lines'
-  -  metadata={<TagContainer><Tag variant='basic'>Tag 1</Tag></TagContainer>}
-  -  thumbnail='/url/to/image.jpg'
-  -  badge={<Badge backgroundColor='blue'>Badge label</Badge>}
-  -  buttons={[<Button>Button 1</Button>, <Button>Button 2</Button>]}
-  -  moreOptions={[<MenuItem>Item 1</MenuItem>, <MenuItem>Item 2</MenuItem>]}
-  -  leftIcon={<IconButton><SvgInfo /></IconButton>}
-  -  rightIcon={<IconButton><SvgStar /></IconButton>}
-  -  isSelected={true}
-  -  isNew={false}
-  - />
-  + <Tile variant='default' isSelected={true} isNew={false} isLoading={false} isDisabled={false}>
-  +    <Tile.ThumbnailArea>
-  +      <Tile.BadgeContainer>
-  +        <Badge backgroundColor='skyblue'>Badge</Badge>
-  +      </Tile.BadgeContainer>
-  +      <Tile.ThumbnailPicture url='https://itwinplatformcdn.azureedge.net/iTwinUI/stadium.png' />
-  +      <Tile.TypeIndicator>
-  +        <Tile.IconButton>
-  +          <SvgStar />
-  +        </Tile.IconButton>
-  +      </Tile.TypeIndicator>
-  +      <Tile.QuickAction>
-  +        <Tile.IconButton>
-  +          <SvgInfo />
-  +        </Tile.IconButton>
-  +      </Tile.QuickAction>
-  +    </Tile.ThumbnailArea>
-  +    <Tile.Name>
-  +     <Tile.NameIcon />
-  +     <Tile.NameLabel>Tile Name</Tile.NameLabel>
-  +    <Tile.Name/>
-  +    <Tile.ContentArea>
-  +      <Tile.Description>
-  +        Tile description
-  +      </Tile.Description>
-  +      <Tile.MoreOptions>
-  +        <MenuItem key={1} onClick={()=>{}}>
-  +          Item 1
-  +        </MenuItem>
-  +        <MenuItem key={2} onClick={()=>{}}>
-  +          Item 2
-  +        </MenuItem>
-  +      </Tile.MoreOptions>
-  +      <Tile.Metadata>
-  +        <SvgTag />
-  +        <TagContainer>
-  +          <Tag variant='basic'>tag 1</Tag>
-  +          <Tag variant='basic'>tag 2</Tag>
-  +        </TagContainer>
-  +      </Tile.Metadata>
-  +    </Tile.ContentArea>
-  +    <Tile.Buttons>
-  +      <Button key={1} onClick={()=>{}}>
-  +        Button 1
-  +      </Button>
-  +      <Button key={2} onClick={()=>{}}>
-  +        Button 2
-  +      </Button>
-  +    </Tile.Buttons>
-  + </Tile>
-   ```
+    <Tile
+     // ...
+  -  leftIcon={<IconButton styleType='borderless'>...</IconButton>}
+  +  leftIcon={<IconButton styleType='borderless' size='small'>...</IconButton>}
+  -  rightIcon={<IconButton styleType='borderless'>...</IconButton>}
+  +  rightIcon={<IconButton styleType='borderless' size='small'>...</IconButton>}
+    />
+  ```
 
 #### Toaster
 
@@ -352,8 +242,11 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 - [#1477](https://github.com/iTwin/iTwinUI/pull/1477): Added a new `portalContainer` prop to `ThemeProvider`. When specified, all floating elements (tooltips, toats, dialogs) under the ThemeProvider will read this prop from context and portal into it.
 - [#1328](https://github.com/iTwin/iTwinUI/pull/1328): Added new `Overlay` component with customizable subcomponents: `Overlay.Wrapper`, `Overlay.HiddenContent`, `Overlay.Overlay`
 - [#1073](https://github.com/iTwin/iTwinUI/pull/1073): Added new `TransferList` component which is used to move one or more items between lists. 
--   [#1457](https://github.com/iTwin/iTwinUI/pull/1457): Added `htmlName` prop to the `HeaderButton` subcomponent which handles the native `name` attribute in `<button>`.
--   [#1419](https://github.com/iTwin/iTwinUI/pull/1419): Added `htmlSize` prop to the `Input` component which handles the native `size` attribute in `<input>`.
+- [#1457](https://github.com/iTwin/iTwinUI/pull/1457): Added `htmlName` prop to the `HeaderButton` subcomponent which handles the native `name` attribute in `<button>`.
+- [#1419](https://github.com/iTwin/iTwinUI/pull/1419): Added `htmlSize` prop to the `Input` component which handles the native `size` attribute in `<input>`.
+- [#1247](https://github.com/iTwin/iTwinUI/pull/1247): Added alternative subcomponent API to `Alert`.
+- [#1354](https://github.com/iTwin/iTwinUI/pull/1354): Added alternative subcomponent API to `ExpandableBlock`.
+- [#1255](https://github.com/iTwin/iTwinUI/pull/1255): Added alternative subcomponent API to `Tile`.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `InputGrid` and `InputWithDecorations` components.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `padded` prop to Icon to render icons with padding.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Exporting `StatusMessage` component.
