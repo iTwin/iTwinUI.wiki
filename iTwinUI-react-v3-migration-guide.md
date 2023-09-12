@@ -50,33 +50,6 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### Breaking changes
 
-#### Breadcrumbs
-
-- [#1369](https://github.com/iTwin/iTwinUI/pull/1369): Added a new `Breadcrumbs.Item` subcomponent to use for custom `a` and `button` elements within `Breadcrumbs`.
-
-```diff
-
-   <Breadcrumbs>
--    <Button onClick={() => {}}>
-+    <Breadcrumbs.Item onClick={() => {}}>
-       Button
--    </Button>
-+    </Breadcrumbs.Item>
- 
--    <a href='/'>
-+    <Breadcrumbs.Item href='/'>
-       Anchor
-+    </Breadcrumbs.Item>
--    </a>
- 
--    <span>
-+    <Breadcrumbs.Item>
-       Span
-+    </Breadcrumbs.Item>    
--    </span>  
-   </Breadcrumbs>
-```
-
 #### Button
 
 - [#1461](https://github.com/iTwin/iTwinUI/pull/1461): The behavior of disabled buttons has been changed to make them focusable and use `aria-disabled` instead of `disabled` attribute. While this is technically a breaking change, it shouldn't affect most uses. If you run into any issues, you can restore the old behavior using the new `htmlDisabled` prop.
@@ -254,14 +227,18 @@ import { Table } from '@itwin/itwinui-react';
 - [#1457](https://github.com/iTwin/iTwinUI/pull/1457): Added `htmlName` prop to the `HeaderButton` subcomponent which handles the native `name` attribute in `<button>`.
 - [#1419](https://github.com/iTwin/iTwinUI/pull/1419): Added `htmlSize` prop to the `Input` component which handles the native `size` attribute in `<input>`.
 - [#1247](https://github.com/iTwin/iTwinUI/pull/1247): Added alternative subcomponent API to `Alert`.
+- [#1369](https://github.com/iTwin/iTwinUI/pull/1369): Added alternative subcomponent API to `Breadcrumbs`.
 - [#1354](https://github.com/iTwin/iTwinUI/pull/1354): Added alternative subcomponent API to `ExpandableBlock`.
 - [#1255](https://github.com/iTwin/iTwinUI/pull/1255): Added alternative subcomponent API to `Tile`.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `InputGrid` and `InputWithDecorations` components.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `padded` prop to Icon to render icons with padding.
-- [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Exporting `StatusMessage` component.
+- [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `StatusMessage` component (previously used under LabeledInput, LabeledSelect, etc(.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `status` prop to Input, Textarea and Select.
 
 ### New deprecations
+
+#### Breadcrumbs
+- [#1557](https://github.com/iTwin/iTwinUI/pull/1557): Directly passing `<a>`/`<Button>`/`<span>` as children is deprecated. Should be replaced with `Breadcrumbs.Item` subcomponent.
 
 #### MenuItem
 - [#1295](https://github.com/iTwin/iTwinUI/pull/1295): Deprecated `icon` and `badge` props in favor of new `startIcon` and `endIcon` props. Also affects Select and ComboBox options.
