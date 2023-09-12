@@ -219,6 +219,15 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1296](https://github.com/iTwin/iTwinUI/pull/1296): Removed previously-deprecated typography components (`Body`, `Headline`, `Leading`, `Small`, `Subheading`, `Title`) which have been replaced by `Text`.
 
+#### Table
+
+- [#1514](https://github.com/iTwin/iTwinUI/issues/1514): Removed dependency on `@types/react-table` and instead exposed a package endpoint `/react-table` for all `react-table` types. Our types are specifically tailored to the users of our Table and thus offer better type support.
+ ```diff
+import { Table } from '@itwin/itwinui-react';
+- import { Column, TableState } from 'react-table';
++ import { Column, TableState } from '@itwin/itwinui-react/react-table';
+```
+
 #### Tabs
 
 - [#1388](https://github.com/iTwin/iTwinUI/pull/1388): Removed previously-deprecated `HorizontalTabs` and `VerticalTabs`. Instead use `Tabs` with `orientation` prop.
