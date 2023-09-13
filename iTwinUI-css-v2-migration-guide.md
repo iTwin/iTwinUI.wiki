@@ -60,6 +60,27 @@ TODO
     </button>
   ```
 
+#### Button group
+
+- [#1556](https://github.com/iTwin/iTwinUI/pull/1556): Items inside button-group no longer need a wrapping `<div>`.
+  ```diff
+    <div class="iui-button-group">
+  -   <div>
+        <button>...</button>
+  -   </div>
+  -   <div>
+        <button>...</button>
+  -   </div>
+    </div>
+  ```
+- [#1559](https://github.com/iTwin/iTwinUI/pull/1559): Changed `iui-button-group-vertical` class to `iui-button-group` with attribute `data-iui-orientation="vertical"`.
+  ```diff
+  -  <div class="iui-button-group-vertical">
+  +  <div class="iui-button-group" data-iui-orientation="vertical">
+      ...
+    </div>
+  ```
+
 #### ColorPicker
 
 - [#1489](https://github.com/iTwin/iTwinUI/pull/1489): `--iui-color-dot-inset` has been split into `--iui-color-dot-inset-block` and `--iui-color-dot-inset-inline`.
