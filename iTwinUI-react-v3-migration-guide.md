@@ -203,7 +203,6 @@ import { Table } from '@itwin/itwinui-react';
 - [#1570](https://github.com/iTwin/iTwinUI/pull/1570): We made changes to help raise type errors that might have been previously hidden. Thus, you might have to use `satisfies` when passing props to `<Table>` to make sure all your types are correct.
 ```diff
 - const data = [...]
-+ type MyRowDataType = {col1: string, col2: number};
 + const data = [...] satisfies MyRowDataType[]
 ```
 
