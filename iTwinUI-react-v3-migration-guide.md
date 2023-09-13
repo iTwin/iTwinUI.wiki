@@ -194,11 +194,17 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 #### Table
 
-- [#1514](https://github.com/iTwin/iTwinUI/issues/1514): Removed dependency on `@types/react-table` and instead exposed a package endpoint `/react-table` for all `react-table` types. Our types are specifically tailored to the users of our Table and thus offer better type support.
+- [#1514](https://github.com/iTwin/iTwinUI/pull/1514): Removed dependency on `@types/react-table` and instead exposed a package endpoint `/react-table` for all `react-table` types. Our types are specifically tailored to the users of our Table and thus offer better type support.
  ```diff
 import { Table } from '@itwin/itwinui-react';
 - import { Column, TableState } from 'react-table';
 + import { Column, TableState } from '@itwin/itwinui-react/react-table';
+```
+- [#1570](https://github.com/iTwin/iTwinUI/pull/1570): We made changes to help raise type errors that might have been previously hidden. Thus, you might have to use `satisfies` when passing props to `<Table>` to make sure all your types are correct.
+```diff
+- const data = [...]
++ type MyRowDataType = {col1: string, col2: number};
++ const data = [...] satisfies MyRowDataType[]
 ```
 
 #### Tabs
