@@ -37,11 +37,6 @@ TODO
   ```diff
     <a
   -   class="iui-breadcrumbs-text"
-      href="#"
-    >
-      Anchor
-    </a>
-    <a
   +   class="iui-breadcrumbs-content"
       href="#"
     >
@@ -53,12 +48,16 @@ TODO
   + <span class="iui-breadcrumbs-content">Span</span>
   ```
   ```diff
-  - <button class="iui-breadcrumbs-button">
-  -   <span class="iui-breadcrumbs-text">Button</span>
-  - </button>
-  + <button class="iui-breadcrumbs-content">
-  +   <span>Button</span>
-  + </button>
+    <button
+      type="button"
+  -   class="iui-breadcrumbs-button"
+  +   class="iui-breadcrumbs-content"
+    >
+  -   <span class="iui-breadcrumbs-text">
+  +   <span>
+        Button
+      </span>
+    </button>
   ```
 
 #### ColorPicker
