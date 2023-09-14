@@ -137,6 +137,7 @@ TODO
 #### Menu
 
 - [#1295](https://github.com/iTwin/iTwinUI/pull/1295): `iui-menu-item` and `iui-menu-description` classes were removed, in favor of `iui-list-item` and `iui-list-item-description`.
+- [#1577](https://github.com/iTwin/iTwinUI/pull/1577): `iui-scroll` class was removed; menus are scrollable by default.
 
 #### ProgressRadial / ProgressLinear
 
