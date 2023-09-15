@@ -106,11 +106,14 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 #### LabeledInput
 
+- [#1355](https://github.com/iTwin/iTwinUI/pull/1355): `iconDisplayStyle` has been removed. `svgIcon` is now always displayed inline and doesn't support buttons.
+   - For icons below input, use `<StatusMessage>`. For inline buttons, use `<InputWithDecorations>`.
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. LabeledInput can be focused by using `ref`.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Removed `inputStyle` and `inputClassName` props; style and className props are being passed down to input. Added `wrapperProps`, `labelProps`, `messageProps`, `messageIconProps`, `inputWrapperProps` to pass props to sub elements.
 
 #### LabeledTextarea
 
+- [#1355](https://github.com/iTwin/iTwinUI/pull/1355): `iconDisplayStyle` has been removed. `svgIcon` is now always displayed inline and doesn't support buttons.
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. LabeledTextarea can be focused by using `ref`.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Removed `textareaStyle` and `textareaClassName` props; style and className props are being passed down to textarea. Added `wrapperProps`, `labelProps`, `messageProps`, `messageIconProps` to pass props to sub elements.
 
