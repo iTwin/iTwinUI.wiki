@@ -46,6 +46,8 @@ Practically speaking, leaf nodes (and packages near leaf nodes) will be the firs
 
 For more details, see [isolating styles](https://github.com/iTwin/iTwinUI/issues/1033#issuecomment-1446729617). 
 
+One issue you might run into is with [portaled](https://react.dev/reference/react-dom/createPortal) elements (e.g. modals, toasts) not working correctly inside the v2 boundary. The general workaround is to make sure these elements get portaled into v2 root (rather than the v1 root or `<body>`). For more details, see [this issue](https://github.com/iTwin/iTwinUI/issues/1582).
+
 <details>
 
 <summary><h2>Guidelines for pre-2.0</h2></summary>
