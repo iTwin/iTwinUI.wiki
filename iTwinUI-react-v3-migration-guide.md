@@ -59,15 +59,15 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Checkbox can be focused by using `ref`.
 - [#1371](https://github.com/iTwin/iTwinUI/pull/1371): `className` and `style` will now always be applied on the checkbox input element (instead of conditionally being applied on the wrapper in some cases). If checkbox is used without `label`, then no changes should be needed. If `label` is used, then pass `className` and `style` to `wrapperProps`.
-```diff
-  <Checkbox
-    label='Checkbox label'
--   className={wrapperClassname}
--   style={wrapperStyle}
-+   wrapperProps={{ className: wrapperClassName, style: wrapperStyle }}
-  />
+   ```diff
+     <Checkbox
+       label='Checkbox label'
+   -   className={wrapperClassname}
+   -   style={wrapperStyle}
+   +   wrapperProps={{ className: wrapperClassName, style: wrapperStyle }}
+     />
 
-```
+   ```
 
 #### ColorPicker
 
@@ -198,16 +198,16 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 #### Table
 
 - [#1514](https://github.com/iTwin/iTwinUI/pull/1514): Removed dependency on `@types/react-table` and instead exposed a package endpoint `/react-table` for all `react-table` types. Our types are specifically tailored to the users of our Table and thus offer better type support.
- ```diff
-import { Table } from '@itwin/itwinui-react';
-- import { Column, TableState } from 'react-table';
-+ import { Column, TableState } from '@itwin/itwinui-react/react-table';
-```
+   ```diff
+   import { Table } from '@itwin/itwinui-react';
+   - import { Column, TableState } from 'react-table';
+   + import { Column, TableState } from '@itwin/itwinui-react/react-table';
+   ```
 - [#1570](https://github.com/iTwin/iTwinUI/pull/1570): We made changes to help raise type errors that might have been previously hidden. Thus, you might have to use `satisfies` when passing props to `<Table>` to make sure all your types are correct.
-```diff
-- const data = [...]
-+ const data = [...] satisfies MyRowDataType[]
-```
+   ```diff
+   - const data = [...]
+   + const data = [...] satisfies MyRowDataType[]
+   ```
 
 #### Tabs
 
