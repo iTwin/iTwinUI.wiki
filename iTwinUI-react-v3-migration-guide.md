@@ -53,7 +53,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 #### Button
 
 - [#1461](https://github.com/iTwin/iTwinUI/pull/1461): The behavior of disabled buttons has been changed to make them focusable and use `aria-disabled` instead of `disabled` attribute. While this is technically a breaking change, it shouldn't affect most uses. If you run into any issues, you can restore the old behavior using the new `htmlDisabled` prop.
-- [#1435](https://github.com/iTwin/iTwinUI/pull/1435): ClassName now passed to the button instead of the component wrapper. Use `wrapperProps` if the old behavior is desired.
+- [#1435](https://github.com/iTwin/iTwinUI/pull/1435): SplitButton: `className` is now passed to the button instead of the component wrapper. Use `wrapperProps` if the old behavior is desired.
 
 #### Checkbox
 
