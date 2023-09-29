@@ -4,11 +4,17 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ## General
 
-- [#1298](https://github.com/iTwin/iTwinUI/pull/1298): Most components are now polymorphic (support `as` prop), spread their rest props, and forward their refs.
-- [#1302](https://github.com/iTwin/iTwinUI/pull/1302): The dependencies on `@itwin/itwinui-css` and `@itwin/itwinui-variables` have been removed. This means `@itwin/itwinui-react` will bring its own stylesheet.
-- [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The dependency on `@itwin/itwinui-illustrations-react` has been removed. It will need to be manually installed if it is being used anywhere in your application. Also see: [`ErrorPage` section](#errorpage--nonidealstate).
 - [#1389](https://github.com/iTwin/iTwinUI/pull/1389): iTwinUI is now ESM-first and correctly supports both ESM and CJS environments.
 - [#1412](https://github.com/iTwin/iTwinUI/pull/1412): All styles have been wrapped inside a cascade layer named `itwinui`. See the [styling documentation](https://github.com/iTwin/iTwinUI/wiki/Styling) for more.
+= [#1583](https://github.com/iTwin/iTwinUI/pull/1583): Bumped minimum required react version to 17. If you're still on react 16, please update to react 17 (which has no breaking changes).
+- [#1298](https://github.com/iTwin/iTwinUI/pull/1298): Most components are now polymorphic (support `as` prop), spread their rest props, and forward their refs.
+
+### Dependencies
+
+- [#1302](https://github.com/iTwin/iTwinUI/pull/1302): The dependencies on `@itwin/itwinui-css` and `@itwin/itwinui-variables` have been removed. This means `@itwin/itwinui-react` will bring its own stylesheet.
+- [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The dependency on `@itwin/itwinui-illustrations-react` has been removed. It will need to be manually installed if it is being used anywhere in your application. Also see: [`ErrorPage` section](#errorpage--nonidealstate).
+- [#1331](https://github.com/iTwin/iTwinUI/pull/1311), [#1506](https://github.com/iTwin/iTwinUI/pull/1506): The dependency on [tippy.js](https://atomiks.github.io/tippyjs/) has been removed in favor of [floating ui](https://floating-ui.com/). While the basic usage is unchanged, all advanced props from tippy are no longer available. Components affected: Tooltip, Select, ComboBox, DropdownMenu, DropdownButton, SplitButton.
+- [#1514](https://github.com/iTwin/iTwinUI/pull/1514): The dependency on `@types/react-table` has been removed. See: [`Table` section](#table).
 
 ### Breaking changes
 
@@ -45,6 +51,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   ```
 - [#1346](https://github.com/iTwin/iTwinUI/pull/1346): The build now targets `es2020` instead of `es2018`. As a result, you might need to update some of your build tools (e.g. babel).
 - [#1478](https://github.com/iTwin/iTwinUI/pull/1478): ThemeProvider now defaults the `theme` value to `"inherit"` (previously `"light"`), while still using `"light"` as fallback if there is no parent theme found. Also the inherit behavior has been made more resilient for cases where react context fails.
+- [#1433](https://github.com/iTwin/iTwinUI/pull/1433): Updated package `exports` to prevent importing internal utilities.
 
 ## Components
 
@@ -94,7 +101,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 #### DropdownMenu
 
-- [#1403](https://github.com/iTwin/iTwinUI/pull/1403): Accept additional type of `JSX.Element[]` and `JSX.Element` for `menuItems` prop
+- [#1565](https://github.com/iTwin/iTwinUI/pull/1565): Removed `Menu` component in favor of `DropdownMenu`.
 
 #### ErrorPage / NonIdealState
 
@@ -230,6 +237,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 ### New features
 
 - [#1477](https://github.com/iTwin/iTwinUI/pull/1477): Added a new `portalContainer` prop to `ThemeProvider`. When specified, all floating elements (tooltips, toats, dialogs) under the ThemeProvider will read this prop from context and portal into it.
+- [#1506](https://github.com/iTwin/iTwinUI/pull/1506): Added new `Popover` component for public use.
 - [#1328](https://github.com/iTwin/iTwinUI/pull/1328): Added new `Overlay` component with customizable subcomponents: `Overlay.Wrapper`, `Overlay.HiddenContent`, `Overlay.Overlay`
 - [#1073](https://github.com/iTwin/iTwinUI/pull/1073): Added new `TransferList` component which is used to move one or more items between lists. 
 - [#1457](https://github.com/iTwin/iTwinUI/pull/1457): Added `htmlName` prop to the `HeaderButton` subcomponent which handles the native `name` attribute in `<button>`.
@@ -242,6 +250,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `padded` prop to Icon to render icons with padding.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `StatusMessage` component (previously used under LabeledInput, LabeledSelect, etc(.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `status` prop to Input, Textarea and Select.
+- [#1403](https://github.com/iTwin/iTwinUI/pull/1403): Accept additional type of `JSX.Element[]` and `JSX.Element` for `menuItems` prop in `DropdownMenu`.
 
 ### New deprecations
 
