@@ -6,7 +6,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1389](https://github.com/iTwin/iTwinUI/pull/1389): iTwinUI is now ESM-first and correctly supports both ESM and CJS environments.
 - [#1412](https://github.com/iTwin/iTwinUI/pull/1412): All styles have been wrapped inside a cascade layer named `itwinui`. See the [styling documentation](https://github.com/iTwin/iTwinUI/wiki/Styling) for more.
-= [#1583](https://github.com/iTwin/iTwinUI/pull/1583): Bumped minimum required react version to 17. If you're still on react 16, please update to react 17 (which has no breaking changes).
+- [#1583](https://github.com/iTwin/iTwinUI/pull/1583): Bumped minimum required react version to 17. If you're still on react 16, please update to react 17 (which has no breaking changes).
 - [#1298](https://github.com/iTwin/iTwinUI/pull/1298): Most components are now polymorphic (support `as` prop), spread their rest props, and forward their refs.
 
 ### Dependencies
