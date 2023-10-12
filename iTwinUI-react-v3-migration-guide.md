@@ -219,6 +219,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 #### Tabs
 
 - [#1388](https://github.com/iTwin/iTwinUI/pull/1388): Removed previously-deprecated `HorizontalTabs` and `VerticalTabs`. Instead use `Tabs` with `orientation` prop.
+- [#1548](https://github.com/iTwin/iTwinUI/pull/1548): Tabs are now always scrollable. The `overflowOptions` prop is now a no-op.
 
 #### UserIcon / UserIconGroup
 - [#1383](https://github.com/iTwin/iTwinUI/pull/1383): Removed previously-deprecated `UserIcon` and `UserIconGroup` components (replaced with `Avatar` and `AvatarGroup` respectively). Also removed `userIcon` prop from `Header` (now part of `actions` prop).
@@ -246,6 +247,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 - [#1369](https://github.com/iTwin/iTwinUI/pull/1369): Added alternative subcomponent API to `Breadcrumbs`.
 - [#1354](https://github.com/iTwin/iTwinUI/pull/1354): Added alternative subcomponent API to `ExpandableBlock`.
 - [#1255](https://github.com/iTwin/iTwinUI/pull/1255): Added alternative subcomponent API to `Tile`.
+- [#1548](https://github.com/iTwin/iTwinUI/pull/1548): Added alternative subcomponent API to `Tabs`.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `InputGrid` and `InputWithDecorations` components.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `padded` prop to Icon to render icons with padding.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `StatusMessage` component (previously used under LabeledInput, LabeledSelect, etc(.
