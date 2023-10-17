@@ -1,3 +1,13 @@
+> ### Semi-Automated Migration Tool 🤖
+>
+> To help with the migration _(for [breaking changes](#breaking-changes))_, we also provide a migration tool that scans your project repo for old code and runs automated codemods.
+>
+> Download options:
+>
+> * Clone [iTwinUI-migration-tool](https://github.com/iTwin/iTwinUI-migration-tool) GitHub repo **(recommended)**
+> * [Download zip file](#) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
+---
+
 This page documents all breaking changes in `@itwin/itwinui-react@3.0.0`.
 
 Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-css-v2-migration-guide).
