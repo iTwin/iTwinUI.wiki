@@ -15,6 +15,15 @@ In almost all cases, you probably want to install only `@itwin/itwinui-react`. G
 If your application has multiple dependencies which require different versions of iTwinUI-react, then you might need to do some extra work to make sure they are synced to the same version. This might involve force resolving versions if they are incompatible. See [the section on version conflicts](https://github.com/iTwin/iTwinUI-react/wiki/version-conflicts) for more details.
 </details>
 
+<details>
+<summary><strong>I'm using an old version of iTwinUI. How do I migrate to the latest version?</summary>
+
+Check out the following guides for detailed instructions. We also provide a semi-automated migration tool to make the process easier.
+ - [v2 to v3 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v3-migration-guide)
+ - [v1 to v2 migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v2-migration-guide)
+
+</details>
+
 ### Fonts
 
 <details>
@@ -86,6 +95,8 @@ const [theme, setTheme] = React.useState('dark'); // or store this in global sta
 </details>
 
 ### Popover (tooltips, dropdowns, etc)
+
+⚠️ Note: This section was written before the v3 release, so it may no longer be applicable.
 
 _<sup>Our popover components wrap an external library called [tippy.js](https://atomiks.github.io/tippyjs/). We recommend going through their documentation if you have trouble using them.</sup>_
 
