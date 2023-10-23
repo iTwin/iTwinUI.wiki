@@ -1,4 +1,6 @@
-TODO
+This wiki page documents all breaking changes in `@itwin/itwinui-css@2.0.0`.
+
+Also see: [`@itwin/itwinui-react@3.0.0` migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v3-migration-guide).
 
 ## General
 
