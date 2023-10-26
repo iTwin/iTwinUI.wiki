@@ -5,7 +5,7 @@
 > Download options:
 >
 > * Clone [iTwinUI-migration-tool](https://github.com/iTwin/iTwinUI-migration-tool) GitHub repo **(recommended)**
-> * [Download zip file](https://github.com/iTwin/iTwinUI/files/13166414/iTwinUI-migration-tool.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
+> * [Download zip file (version: 26 Oct 2023)](https://github.com/iTwin/iTwinUI/files/13178808/iTwinUI-migration-tool.26.Oct.2023.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
 ---
 
 This page documents all breaking changes in `@itwin/itwinui-react@3.0.0`.
