@@ -146,6 +146,10 @@ Also see: [`@itwin/itwinui-react@3.0.0` migration guide](https://github.com/iTwi
 
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): `iui-input-container` class was removed, in favor of `iui-input-grid`.
 
+#### LocationMarker
+
+- [#1529](https://github.com/iTwin/iTwinUI/pull/1529): Location marker styles are no longer offered.
+
 #### Menu
 
 - [#1295](https://github.com/iTwin/iTwinUI/pull/1295): `iui-menu-item` and `iui-menu-description` classes were removed, in favor of `iui-list-item` and `iui-list-item-description`.
