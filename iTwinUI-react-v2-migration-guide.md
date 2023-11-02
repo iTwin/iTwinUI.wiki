@@ -5,7 +5,7 @@
 > Download options:
 >
 > * Clone [iTwinUI-migration-tool](https://github.com/iTwin/iTwinUI-migration-tool) GitHub repo **(recommended)**
-> * [Download zip file (version: 26 Oct 2023)](https://github.com/iTwin/iTwinUI/files/13178808/iTwinUI-migration-tool.26.Oct.2023.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
+> * [Download zip file (version: 26 Oct 2023)](https://github.com/iTwin/iTwinUI/files/13242056/iTwinUI-migration-tool.2.Nov.2023.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
 ---
 
 This wiki page is to document all of the changes occurring to iTwinUI-react v2. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation.
