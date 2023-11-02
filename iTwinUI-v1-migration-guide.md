@@ -5,7 +5,7 @@
 > Download options:
 >
 > * Clone [iTwinUI-migration-tool](https://github.com/iTwin/iTwinUI-migration-tool) GitHub repo **(recommended)**
-> * [Download zip file (version: 26 Oct 2023)](https://github.com/iTwin/iTwinUI/files/13242056/iTwinUI-migration-tool.2.Nov.2023.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
+> * [Download zip file (version: 2 Nov 2023)](https://github.com/iTwin/iTwinUI/files/13242056/iTwinUI-migration-tool.2.Nov.2023.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
 ---
 
 This wiki page documents all of the changes to `@itwin/itwinui-css` with version 1.0. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation.
