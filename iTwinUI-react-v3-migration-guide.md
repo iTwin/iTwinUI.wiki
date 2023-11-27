@@ -53,11 +53,13 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
    >
   ```
   If you find a component where it is not possible to add a custom class, then please [open an issue](https://github.com/iTwin/iTwinUI/issues/new/choose).
-- [#1298](https://github.com/iTwin/iTwinUI/pull/1298): `Props` types will no longer be exported for any component. Use `React.ComponentProps` or `React.ComponentPropsWithoutRef` instead.
+- [#1298](https://github.com/iTwin/iTwinUI/pull/1298): `Props` types will no longer be exported for any component. Use `React.ComponentProps` or `React.ComponentPropsWithoutRef` instead. In most cases, it is also useful to manually omit the `as` prop because it relies on generics.
   ```diff
-  - import { Avatar, type AvatarProps } from '@itwin/itwinui-react';
-  + import { Avatar } from '@itwin/itwinui-react';
-  + type AvatarProps = React.ComponentPropsWithoutRef<typeof Avatar>;
+    import {
+      Avatar,
+  -   type AvatarProps,
+    } from '@itwin/itwinui-react';
+  + type AvatarProps = Omit<React.ComponentPropsWithoutRef<typeof Avatar>, 'as'>;
   ```
 - [#1346](https://github.com/iTwin/iTwinUI/pull/1346): The build now targets `es2020` instead of `es2018`. As a result, you might need to update some of your build tools (e.g. babel).
 - [#1478](https://github.com/iTwin/iTwinUI/pull/1478): ThemeProvider now defaults the `theme` value to `"inherit"` (previously `"light"`), while still using `"light"` as fallback if there is no parent theme found. Also the inherit behavior has been made more resilient for cases where react context fails.
