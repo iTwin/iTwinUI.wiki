@@ -39,6 +39,18 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   + import '@itwin/itwinui-react/styles.css';
   ```
   This should only be done for applications. When building a package, the consumer of your package should be responsible for importing iTwinUI styles.
+   <details>
+    <summary>Application using an older version?</summary>
+
+     Importing styles is straightforward if the application migrates to v3 first. However if the application is using an older version of iTwinUI, then you might need to use npm aliases to install `npm:@itwin/itwinui-react@3` under a different name and import `styles.css` from the aliased package.
+     ```sh
+     npm install itwinui-react-v3@npm:@itwin/itwinui-react@3
+     ```
+     ```js
+     import 'itwinui-react-v3/styles.css';
+     ```
+   </details>
+
 - [#1302](https://github.com/iTwin/iTwinUI/pull/1302): All elements have had their class names changed to prevent conflict with older versions. These classes are considered a private implementation detail, so if you were relying on them in your code, it is strongly recommended to instead use your own classes or data attributes. Most iTwinUI components support passing a custom `className` prop.
   ```diff
   - .iui-button {
