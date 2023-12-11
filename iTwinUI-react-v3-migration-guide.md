@@ -1,4 +1,4 @@
-> ### Semi-Automated Migration Tool 🤖
+> ## Semi-Automated Migration Tool 🤖
 >
 > To help with the migration _(for [breaking changes](#breaking-changes))_, we also provide a migration tool that scans your project repo for old code and runs automated codemods.
 >
@@ -27,9 +27,9 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 - [#1331](https://github.com/iTwin/iTwinUI/pull/1311), [#1506](https://github.com/iTwin/iTwinUI/pull/1506): The dependency on [tippy.js](https://atomiks.github.io/tippyjs/) has been removed in favor of [floating ui](https://floating-ui.com/). While the basic usage is unchanged, all advanced props from tippy are no longer available. Components affected: Tooltip, Select, ComboBox, DropdownMenu, DropdownButton, SplitButton.
 - [#1514](https://github.com/iTwin/iTwinUI/pull/1514): The dependency on `@types/react-table` has been removed. See: [`Table` section](#table).
 
-### Breaking changes
+## Breaking changes
 
-#### ThemeProvider
+### ThemeProvider
 
 - [#1265](https://github.com/iTwin/iTwinUI/pull/1265): Removed the deprecated `useTheme` hook. `<ThemeProvider>` is now always required to be wrapped around every tree within which iTwinUI components are used.
   ```diff
@@ -40,7 +40,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1478](https://github.com/iTwin/iTwinUI/pull/1478): ThemeProvider now defaults the `theme` value to `"inherit"` (previously `"light"`), while still using `"light"` as fallback if there is no parent theme found. Also the inherit behavior has been made more resilient for cases where react context fails.
 
-#### Styles
+### Styles
 
 - [#1322](https://github.com/iTwin/iTwinUI/pull/1322): All css imports within components have been removed. `@itwin/itwinui-react/styles.css` must now be manually imported at the entrypoint.
   ```diff
@@ -74,7 +74,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   ```
   If you find a component where it is not possible to add a custom class, then please [open an issue](https://github.com/iTwin/iTwinUI/issues/new/choose).
 
-#### Exports
+### Exports
 
 - [#1298](https://github.com/iTwin/iTwinUI/pull/1298): `Props` types will no longer be exported for any component. Use `React.ComponentProps` or `React.ComponentPropsWithoutRef` instead. In most cases, it is also useful to manually omit the `as` prop because it relies on generics.
   ```diff
@@ -87,12 +87,12 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1433](https://github.com/iTwin/iTwinUI/pull/1433): Updated package `exports` to prevent importing internal utilities.
 
-#### Button
+### Button
 
 - [#1461](https://github.com/iTwin/iTwinUI/pull/1461): The behavior of disabled buttons has been changed to make them focusable and use `aria-disabled` instead of `disabled` attribute. While this is technically a breaking change, it shouldn't affect most uses. If you run into any issues, you can restore the old behavior using the new `htmlDisabled` prop.
 - [#1435](https://github.com/iTwin/iTwinUI/pull/1435): SplitButton: `className` is now passed to the button instead of the component wrapper. Use `wrapperProps` if the old behavior is desired.
 
-#### Checkbox
+### Checkbox
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Checkbox can be focused by using `ref`.
 - [#1371](https://github.com/iTwin/iTwinUI/pull/1371): `className` and `style` will now always be applied on the checkbox input element (instead of conditionally being applied on the wrapper in some cases). If checkbox is used without `label`, then no changes should be needed. If `label` is used, then pass `className` and `style` to `wrapperProps`.
@@ -106,15 +106,15 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
    ```
 
-#### ColorPicker
+### ColorPicker
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. ColorPicker can be focused by using `ref`.
 
-#### ComboBox
+### ComboBox
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. ComboBox can be focused by using `ref`.
 
-#### Dialog / Modal
+### Dialog / Modal
 
 - [#1269](https://github.com/iTwin/iTwinUI/pull/1269): All dialog variants have `flex` applied by default. This means the content should be wrapped with `Dialog.Content` or `ModalContent` for optimal layout.
   ```diff
@@ -129,36 +129,36 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
   + <Modal portal={{ to: myCustomRootElement }}>
   ```
 
-#### DropdownMenu
+### DropdownMenu
 
 - [#1565](https://github.com/iTwin/iTwinUI/pull/1565): Removed `Menu` component in favor of `DropdownMenu`.
 
-#### ErrorPage / NonIdealState
+### ErrorPage / NonIdealState
 
 - [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The deprecated `ErrorPage` component will now dynamically import illustrations (previously it was statically importing the entire illustrations package, bloating the bundle). Because this component is deprecated (replaced by `NonIdealState`), the direct dependency on `@itwin/itwinui-illustrations-react` has been made into an optional peer dependency which will need to be manually installed if using `ErrorPage`.
 
-#### Input
+### Input
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Input can be focused by using `ref`.
 
-#### LabeledInput
+### LabeledInput
 
 - [#1544](https://github.com/iTwin/iTwinUI/pull/1355): `iconDisplayStyle` has been removed. `svgIcon` is now always displayed inline and doesn't support buttons.
    - For icons below input, use `<StatusMessage>`. For inline buttons, use `<InputWithDecorations>`.
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. LabeledInput can be focused by using `ref`.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Removed `inputStyle` and `inputClassName` props; style and className props are being passed down to input. Added `wrapperProps`, `labelProps`, `messageProps`, `messageIconProps`, `inputWrapperProps` to pass props to sub elements.
 
-#### LabeledTextarea
+### LabeledTextarea
 
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): `iconDisplayStyle` has been removed. `svgIcon` is now always displayed inline and doesn't support buttons.
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. LabeledTextarea can be focused by using `ref`.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Removed `textareaStyle` and `textareaClassName` props; style and className props are being passed down to textarea. Added `wrapperProps`, `labelProps`, `messageProps`, `messageIconProps` to pass props to sub elements.
 
-#### LabeledSelect
+### LabeledSelect
 
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Removed `selectStyle` and `selectClassName` props; style and className props are being passed down to textarea. Added `wrapperProps`, `labelProps`, `messageProps`, `messageIconProps` to pass props to sub elements.
 
-#### Radio
+### Radio
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Radio can be focused by using `ref`.
 - [#1409](https://github.com/iTwin/iTwinUI/pull/1409): `RadioTile`'s `className` and `style` props will now always be applied on the `<input>` element instead of conditionally being applied on the wrapper when label is passed. Added `wrapperProps`, `iconProps`, `labelProps`, `subLabelProps` to individually customize each part of the component.
@@ -171,27 +171,27 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
     />
   ```
 
-#### RadioTile
+### RadioTile
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. RadioTile can be focused by using `ref`.
 
-#### Select
+### Select
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Select can be focused by using `ref`.
 
-#### SideNavigation
+### SideNavigation
 
 - [#1458](https://github.com/iTwin/iTwinUI/pull/1458): Top-level props (className, style, etc) now passed to the main inner div instead of to the wrapper. Use `wrapperProps` to restore old behavior.
 
-#### Slider
+### Slider
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Slider can be focused by using `ref`.
 
-#### Textarea
+### Textarea
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Textarea can be focused by using `ref`.
 
-#### Tile
+### Tile
 
 - [#1527](https://github.com/iTwin/iTwinUI/pull/1527): Tile's `leftIcon` and `rightIcon` props no longer set `size` for the buttons so it must be done manually.
   ```diff
@@ -204,7 +204,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
     />
   ```
 
-#### Toaster
+### Toaster
 
 - [#1351](https://github.com/iTwin/iTwinUI/pull/1351): `toaster` import has been removed and replaced with `useToaster` which returns a toaster object with the same public methods as before.
   ```diff
@@ -218,21 +218,21 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
     };
   ```
 
-#### ToggleSwitch
+### ToggleSwitch
 
 - [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. ToggleSwitch can be focused by using `ref`.
 
-#### Tooltip
+### Tooltip
 
 - [#1331](https://github.com/iTwin/iTwinUI/pull/1311): Migrated Tooltip from tippy.js to [floating-ui](https://floating-ui.com/). While the basic component usage is unchanged, all advanced props that were inherited from tippy.js have been removed. New props available: `autoUpdateOptions`, `middleware` and `portal`.
 
     _Note:_ Since floating-ui uses `ResizeObserver`, you might need to add a mock in your tests.
 
-#### Typography
+### Typography
 
 - [#1296](https://github.com/iTwin/iTwinUI/pull/1296): Removed previously-deprecated typography components (`Body`, `Headline`, `Leading`, `Small`, `Subheading`, `Title`) which have been replaced by `Text`.
 
-#### Table
+### Table
 
 - [#1514](https://github.com/iTwin/iTwinUI/pull/1514): Removed dependency on `@types/react-table` and instead exposed a package endpoint `/react-table` for all `react-table` types. Our types are specifically tailored to the users of our Table and thus offer better type support.
    ```diff
@@ -246,26 +246,26 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
    + const data = [...] satisfies MyRowDataType[]
    ```
 
-#### Tabs
+### Tabs
 
 - [#1388](https://github.com/iTwin/iTwinUI/pull/1388): Removed previously-deprecated `HorizontalTabs` and `VerticalTabs`. Instead use `Tabs` with `orientation` prop.
 - [#1548](https://github.com/iTwin/iTwinUI/pull/1548): Tabs are now always scrollable. The `overflowOptions` prop is now a no-op.
 
-#### UserIcon / UserIconGroup
+### UserIcon / UserIconGroup
 - [#1383](https://github.com/iTwin/iTwinUI/pull/1383): Removed previously-deprecated `UserIcon` and `UserIconGroup` components (replaced with `Avatar` and `AvatarGroup` respectively). Also removed `userIcon` prop from `Header` (now part of `actions` prop).
 
-#### Wizard
+### Wizard
 - [#1384](https://github.com/iTwin/iTwinUI/pull/1384): Removed previously-deprecated `Wizard` component. Use `Stepper` for interactive wizards, or use `WorkflowDiagram` for displaying non-interactive flowcharts.
 
-#### ButtonGroup
+### ButtonGroup
 
 - [#1278](https://github.com/iTwin/iTwinUI/pull/1278): Adjusted calculations in ButtonGroup's `overflowButton` callback, so that it respects `overflowPlacement` and considers the presence of the overflowButton itself.
 
-#### ProgressRadial / ProgressLinear
+### ProgressRadial / ProgressLinear
 
 - [#1356](https://github.com/iTwin/iTwinUI/pull/1356): ProgressRadial has been refactored to be a single `<div>` instead of using a nested svg. Also it is recommended to explicitly set `size` when using in other components. For example, if you were previously relying on some iTwinUI component to automatically set the progress indicator to small size, you must now use `<ProgressRadial size='small'>`.
 
-### New features
+## New features
 
 - [#1477](https://github.com/iTwin/iTwinUI/pull/1477): Added a new `portalContainer` prop to `ThemeProvider`. When specified, all floating elements (tooltips, toats, dialogs) under the ThemeProvider will read this prop from context and portal into it.
 - [#1506](https://github.com/iTwin/iTwinUI/pull/1506): Added new `Popover` component for public use.
@@ -284,16 +284,16 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Added `status` prop to Input, Textarea and Select.
 - [#1403](https://github.com/iTwin/iTwinUI/pull/1403): Accept additional type of `JSX.Element[]` and `JSX.Element` for `menuItems` prop in `DropdownMenu`.
 
-### New deprecations
+## New deprecations
 
-#### Breadcrumbs
+### Breadcrumbs
 - [#1557](https://github.com/iTwin/iTwinUI/pull/1557): Directly passing `<a>`/`<Button>`/`<span>` as children is deprecated. Should be replaced with `Breadcrumbs.Item` subcomponent.
 
-#### MenuItem
+### MenuItem
 - [#1295](https://github.com/iTwin/iTwinUI/pull/1295): Deprecated `icon` and `badge` props in favor of new `startIcon` and `endIcon` props. Also affects Select and ComboBox options.
 
-#### FileUploadTemplate
+### FileUploadTemplate
 - [#1330](https://github.com/iTwin/iTwinUI/pull/1330): Deprecated `FileUploadTemplate`. Should be replaced with `FileUploadCard`. 
 
-#### Tabs
+### Tabs
 - [#1548](https://github.com/iTwin/iTwinUI/pull/1548): Deprecated `overflowOptions` prop in `Tabs`. It is now a no-op, as tabs will overflow by default.
