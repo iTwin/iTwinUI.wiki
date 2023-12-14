@@ -94,7 +94,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### Checkbox
 
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Checkbox can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Checkbox can be focused by using `autoFocus` or `ref`.
 - [#1371](https://github.com/iTwin/iTwinUI/pull/1371): `className` and `style` will now always be applied on the checkbox input element (instead of conditionally being applied on the wrapper in some cases). If checkbox is used without `label`, then no changes should be needed. If `label` is used, then pass `className` and `style` to `wrapperProps`.
    ```diff
      <Checkbox
@@ -108,11 +108,11 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### ColorPicker
 
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. ColorPicker can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. ColorPicker can be automatically focused by using it within `Popover`.
 
 ### ComboBox
 
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. ComboBox can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. ComboBox can be focused by using `inputProps.autoFocus` or `inputProps.ref`.
 
 ### Dialog / Modal
 
@@ -139,19 +139,19 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### Input
 
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Input can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Input can be focused by using `autoFocus` or `ref`.
 
 ### LabeledInput
 
 - [#1544](https://github.com/iTwin/iTwinUI/pull/1355): `iconDisplayStyle` has been removed. `svgIcon` is now always displayed inline and doesn't support buttons.
    - For icons below input, use `<StatusMessage>`. For inline buttons, use `<InputWithDecorations>`.
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. LabeledInput can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. LabeledInput can be focused by using `autoFocus` or `ref`.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Removed `inputStyle` and `inputClassName` props; style and className props are being passed down to input. Added `wrapperProps`, `labelProps`, `messageProps`, `messageIconProps`, `inputWrapperProps` to pass props to sub elements.
 
 ### LabeledTextarea
 
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): `iconDisplayStyle` has been removed. `svgIcon` is now always displayed inline and doesn't support buttons.
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. LabeledTextarea can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. LabeledTextarea can be focused by using `autoFocus` or `ref`.
 - [#1355](https://github.com/iTwin/iTwinUI/pull/1355): Removed `textareaStyle` and `textareaClassName` props; style and className props are being passed down to textarea. Added `wrapperProps`, `labelProps`, `messageProps`, `messageIconProps` to pass props to sub elements.
 
 ### LabeledSelect
@@ -160,7 +160,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### Radio
 
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Radio can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Radio can be focused by using `autoFocus` or `ref`.
 - [#1409](https://github.com/iTwin/iTwinUI/pull/1409): `RadioTile`'s `className` and `style` props will now always be applied on the `<input>` element instead of conditionally being applied on the wrapper when label is passed. Added `wrapperProps`, `iconProps`, `labelProps`, `subLabelProps` to individually customize each part of the component.
   ```diff
     <Radio
@@ -173,11 +173,11 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### RadioTile
 
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. RadioTile can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. RadioTile can be focused by using `autoFocus` or `ref`.
 
 ### Select
 
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Select can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Select can be focused by using `triggerProps.ref`.
 
 ### SideNavigation
 
@@ -185,11 +185,11 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### Slider
 
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Slider can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Slider can be focused by using `thumbProps.ref`.
 
 ### Textarea
 
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Textarea can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. Textarea can be focused by using `autoFocus` or `ref`.
 
 ### Tile
 
@@ -220,7 +220,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### ToggleSwitch
 
-- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. ToggleSwitch can be focused by using `ref`.
+- [#1406](https://github.com/iTwin/iTwinUI/pull/1406): Removed `setFocus` prop. ToggleSwitch can be focused by using `autoFocus` or `ref`.
 
 ### Tooltip
 
