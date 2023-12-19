@@ -5,7 +5,8 @@
 > Download options:
 >
 > * Clone [iTwinUI-migration-tool](https://github.com/iTwin/iTwinUI-migration-tool) GitHub repo **(recommended)**
-> * [Download zip file (version: 12 Dec 2023)](https://github.com/iTwin/iTwinUI/files/13652635/iTwinUI-migration-tool.12.Dec.2023.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
+> * [Download zip file (version: 19 Dec 2023)](https://github.com/iTwin/iTwinUI/files/13716778/iTwinUI-migration-tool.19.Dec.2023.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
+
 ---
 
 This guide will help you migrate from the old Sass variables (previously in `@itwin/itwinui-css` v0) to the new CSS variables (`@itwin/itwinui-variables` v1 or v2).
