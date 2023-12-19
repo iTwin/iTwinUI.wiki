@@ -23,7 +23,6 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 ### Dependencies
 
 - [#1302](https://github.com/iTwin/iTwinUI/pull/1302): The dependencies on `@itwin/itwinui-css` and `@itwin/itwinui-variables` have been removed. This means `@itwin/itwinui-react` will bring its own stylesheet.
-- [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The dependency on `@itwin/itwinui-illustrations-react` has been removed. It will need to be manually installed if it is being used anywhere in your application. Also see: [`ErrorPage` section](#errorpage--nonidealstate).
 - [#1331](https://github.com/iTwin/iTwinUI/pull/1311), [#1506](https://github.com/iTwin/iTwinUI/pull/1506): The dependency on [tippy.js](https://atomiks.github.io/tippyjs/) has been removed in favor of [floating ui](https://floating-ui.com/). While the basic usage is unchanged, all advanced props from tippy are no longer available. Components affected: Tooltip, Select, ComboBox, DropdownMenu, DropdownButton, SplitButton.
 - [#1514](https://github.com/iTwin/iTwinUI/pull/1514): The dependency on `@types/react-table` has been removed. See: [`Table` section](#table).
 
@@ -57,6 +56,8 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
      ```js
      import 'itwinui-react-v3/styles.css';
      ```
+     
+     Using aliases like this is admittedly a hack, so starting with [3.2.0](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%403.2.0), iTwinUI will attempt to automatically load styles using a dynamic `import()` if the application does not already do so. However, for best experience and more robustness, we recommend that applications migrate to v3 and continue to manually import `styles.css`.
    </details>
 
 - [#1302](https://github.com/iTwin/iTwinUI/pull/1302): All elements have had their class names changed to prevent conflict with older versions. These classes are considered a private implementation detail, so if you were relying on them in your code, it is strongly recommended to instead use your own classes or data attributes. Most iTwinUI components support passing a custom `className` prop.
@@ -135,7 +136,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### ErrorPage / NonIdealState
 
-- [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The deprecated `ErrorPage` component will now dynamically import illustrations (previously it was statically importing the entire illustrations package, bloating the bundle). Because this component is deprecated (replaced by `NonIdealState`), the direct dependency on `@itwin/itwinui-illustrations-react` has been made into an optional peer dependency which will need to be manually installed if using `ErrorPage`.
+- [#1400](https://github.com/iTwin/iTwinUI/pull/1400): The deprecated `ErrorPage` component will now dynamically import illustrations (previously it was statically importing the entire illustrations package, bloating the bundle). No required API changes.
 
 ### Input
 
