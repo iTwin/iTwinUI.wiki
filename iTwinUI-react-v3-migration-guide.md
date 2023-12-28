@@ -294,7 +294,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 - [#1295](https://github.com/iTwin/iTwinUI/pull/1295): Deprecated `icon` and `badge` props in favor of new `startIcon` and `endIcon` props. Also affects Select and ComboBox options.
 
 ### FileUploadTemplate
-- [#1330](https://github.com/iTwin/iTwinUI/pull/1330): Deprecated `FileUploadTemplate`. Should be replaced with `FileUploadCard`. 
+- [#1330](https://github.com/iTwin/iTwinUI/pull/1330): Deprecated `FileUploadTemplate`. Should be replaced with `FileUploadCard`.
 
 ### Tabs
 - [#1548](https://github.com/iTwin/iTwinUI/pull/1548): Deprecated `overflowOptions` prop in `Tabs`. It is now a no-op, as tabs will overflow by default.
