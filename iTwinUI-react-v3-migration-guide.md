@@ -264,7 +264,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### ProgressRadial / ProgressLinear
 
-- [#1356](https://github.com/iTwin/iTwinUI/pull/1356): ProgressRadial has been refactored to be a single `<div>` instead of using a nested svg. Also it is recommended to explicitly set `size` when using in other components. For example, if you were previously relying on some iTwinUI component to automatically set the progress indicator to small size, you must now use `<ProgressRadial size='small'>`.
+- [#1356](https://github.com/iTwin/iTwinUI/pull/1356): ProgressRadial has been refactored to be a single `<div>` instead of using a nested svg. Also it is recommended to explicitly set `size` when using in other components. For instance, `<ProgressRadial />` in `Table`'s `DefaultCell.endIcon` prop ([example diff](https://github.com/iTwin/iTwinUI/pull/1356/files#diff-e7c53a19264919e28be49179d220abd3fc93a40c2cc8deb131ec0e45a582b125L4044-R4044)), or if you were previously relying on some iTwinUI component to automatically set the progress indicator to small size, you must now use `<ProgressRadial size='small'>`.
 
 ## New features
 
