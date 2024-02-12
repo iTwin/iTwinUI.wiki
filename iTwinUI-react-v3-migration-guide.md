@@ -266,6 +266,10 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 - [#1356](https://github.com/iTwin/iTwinUI/pull/1356): ProgressRadial has been refactored to be a single `<div>` instead of using a nested svg. Also it is recommended to explicitly set `size` when using in other components. For instance, `<ProgressRadial />` in `Table`'s `DefaultCell.endIcon` prop ([example diff](https://github.com/iTwin/iTwinUI/pull/1356/files#diff-e7c53a19264919e28be49179d220abd3fc93a40c2cc8deb131ec0e45a582b125L4044-R4044)), or if you were previously relying on some iTwinUI component to automatically set the progress indicator to small size, you must now use `<ProgressRadial size='small'>`.
 
+### ExpandableBlock
+
+- [#1354](https://github.com/iTwin/iTwinUI/pull/1354): The value of the `isExpanded` prop will now be used as the source of truth for all renders (i.e. "controlled" mode), rather than only for the initial render. If you were previously relying on this prop to specify the initial state, you must now maintain your own state (alongside the `onToggle` prop).
+
 ## New features
 
 - [#1477](https://github.com/iTwin/iTwinUI/pull/1477): Added a new `portalContainer` prop to `ThemeProvider`. When specified, all floating elements (tooltips, toats, dialogs) under the ThemeProvider will read this prop from context and portal into it.
