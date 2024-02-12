@@ -8,7 +8,7 @@
 > * [Download zip file (version: 06 Feb 2024)](https://github.com/iTwin/iTwinUI/files/14187022/iTwinUI-migration-tool.06.Feb.2024.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
 ---
 
-This page documents all breaking changes in `@itwin/itwinui-react@3.0.0`.
+This page documents all breaking changes in `@itwin/itwinui-react@^3.0.0`. Make sure to install the latest 3.x version and resolve any [version conflicts](https://github.com/iTwin/iTwinUI/wiki/Version-conflicts).
 
 Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-css-v2-migration-guide).
 
