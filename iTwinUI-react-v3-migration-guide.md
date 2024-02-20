@@ -41,24 +41,13 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### Styles
 
-- [#1322](https://github.com/iTwin/iTwinUI/pull/1322): All css imports within components have been removed. `@itwin/itwinui-react/styles.css` must now be manually imported at the entrypoint.
-  ```diff
-  + import '@itwin/itwinui-react/styles.css';
-  ```
-  This should only be done for applications. When building a package, the consumer of your package should be responsible for importing iTwinUI styles.
-   <details>
-    <summary>Application using an older version?</summary>
-
-     Importing styles is straightforward if the application migrates to v3 first. However if the application is using an older version of iTwinUI, then you might need to use npm aliases to install `npm:@itwin/itwinui-react@3` under a different name and import `styles.css` from the aliased package.
-     ```sh
-     npm install itwinui-react-v3@npm:@itwin/itwinui-react@3
-     ```
-     ```js
-     import 'itwinui-react-v3/styles.css';
-     ```
-     
-     Using aliases like this is admittedly a hack, so starting with [3.2.0](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%403.2.0), iTwinUI will attempt to automatically load styles using a dynamic `import()` if the application does not already do so. However, for best experience and more robustness, we recommend that applications migrate to v3 and continue to manually import `styles.css`.
-   </details>
+- [#1322](https://github.com/iTwin/iTwinUI/pull/1322): All CSS imports within components have been removed.
+  - **For packages**: No change required! Styles will be handled manually by applications or automatically by fallback logic within iTwinUI.
+  - **For applications**: `@itwin/itwinui-react/styles.css` should now be manually imported at the entrypoint. 
+    ```diff
+    + import '@itwin/itwinui-react/styles.css';
+    ```
+    If your application is still using v2, it may not be possible without npm aliases. In such a case, iTwinUI will fall back to using a dynamic import to automatically import missing CSS. However, for best experience and more robustness, we recommend that applications migrate to v3 and continue to manually import `styles.css`.
 
 - [#1302](https://github.com/iTwin/iTwinUI/pull/1302): All elements have had their class names changed to prevent conflict with older versions. These classes are considered a private implementation detail, so if you were relying on them in your code, it is strongly recommended to instead use your own classes or data attributes. Most iTwinUI components support passing a custom `className` prop.
   ```diff
