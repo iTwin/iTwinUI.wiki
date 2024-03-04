@@ -36,8 +36,9 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
      <App />
   + </ThemeProvider>
   ```
+  **Note**: This doesn't mean that you need to wrap every single component. The important thing is that there is always a `ThemeProvider` available at some point when you traverse up the tree from an iTwinUI component. If not found, an error will be thrown. The easiest way to do this is by adding a `ThemeProvider` in your top-level entrypoint.
 
-- [#1478](https://github.com/iTwin/iTwinUI/pull/1478): ThemeProvider now defaults the `theme` value to `"inherit"` (previously `"light"`), while still using `"light"` as fallback if there is no parent theme found. Also the inherit behavior has been made more resilient for cases where react context fails.
+- [#1478](https://github.com/iTwin/iTwinUI/pull/1478): `ThemeProvider` now defaults the `theme` value to `"inherit"` (previously `"light"`), while still using `"light"` as fallback if there is no parent theme found. Also the inherit behavior has been made more resilient for cases where react context fails.
 
 ### Styles
 
