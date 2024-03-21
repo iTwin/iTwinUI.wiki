@@ -215,9 +215,10 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 
 ### Tooltip
 
-- [#1331](https://github.com/iTwin/iTwinUI/pull/1311): Migrated Tooltip from tippy.js to [floating-ui](https://floating-ui.com/). While the basic component usage is unchanged, all advanced props that were inherited from tippy.js have been removed. New props available: `autoUpdateOptions`, `middleware` and `portal`.
-
-    _Note:_ Since floating-ui uses `ResizeObserver`, you might need to add a mock in your tests.
+- [#1331](https://github.com/iTwin/iTwinUI/pull/1311): Migrated Tooltip from tippy.js to [floating-ui](https://floating-ui.com/). While the basic component usage is unchanged, all advanced props that were inherited from tippy.js have been removed. New props available: `autoUpdateOptions`, `middleware` and `portal`. See [new docs](https://itwinui.bentley.com/docs/tooltip).
+   - The `portal` prop replaces the old `appendTo` prop. You can pass an `HTMLElement` to `portal.to`.
+   - The `reference` prop now accepts a stateful `HTMLElement` value, instead of a ref object.
+   - _Note:_ Since floating-ui uses `ResizeObserver`, you might need to add a mock in your tests.
 
 ### Typography
 
