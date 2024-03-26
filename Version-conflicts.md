@@ -8,7 +8,13 @@ As more and more packages are built on top of iTwinUI, it is natural that applic
   - Starting with [v2.12.0](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0), `@itwin/itwinui-react` does not even depend on `@itwin/itwinui-css` or `@itwin/itwinui-variables`.
   - Even in prior versions of `@itwin/itwinui-react`, these dependencies should have been automatically installed, so there is no reason for them to be present in any of your `package.json` files unless you are directly using them elsewhere (uncommon).
   - If you are referencing CSS variables from iTwinUI (for example `var(--iui-color-background)`) in your code, you still do _not_ need to install or import anything. All nodes under `<ThemeProvider>` should have automatic access to these CSS variables.
-- Packages should consider specifying `@itwin/itwinui-react` as a _peer_ dependency, to make it easier for applications to control the exact version. However, this should be done thoughtfully. Using peer deps means the application needs to manually install iTwinUI, which might cause problems if the application is not already on v2 (see the next section).
+- Packages should consider specifying `@itwin/itwinui-react` as a _peer_ dependency, to make it easier for applications to control the exact version. However, this should be done thoughtfully. Using peer deps means the application needs to manually install iTwinUI, which might cause problems if the application and packages do not rely on the same iTwinUI version (see the next section for an example).
+- We recommend all applications to [migrate to v3](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v3-migration-guide) and [explicitly import iTwinUI styles](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v3-migration-guide#styles) in the application entrypoint. This, in addition to using (p)npm overrides to dedupe dependencies, should prevent most of the issues that you might run into.
+  - An application using iTwinUI v3 can still have dependencies that use iTwinUI v2. This scenario should work without any issues, as long as you make sure to force override to the latest v2 patch, using code similar to below:
+    ```
+    "@itwin/itwinui-react@^2": "^2.12.26",
+    "@itwin/itwinui-react@^3": "^3.7.3"
+    ```
 
 ## iTwinUI 1.x and 2.x coexisting (incremental migration)
 
