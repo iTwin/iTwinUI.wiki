@@ -1,3 +1,6 @@
+> [!NOTE]  
+> As of April 8th, 2024, this support policy is in draft form.
+
 iTwinUI employs support policies to facilitate the following objectives:
 
 - Provide a broad set of stable, well-supported UI components.
