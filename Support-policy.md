@@ -54,7 +54,7 @@ Each major release of an iTwinUI package undergoes a support lifecycle consistin
   <dd>Immediately after a new major release, the "current" version becomes a "maintenance" version. It receives updates containing bug fixes and security patches.</dd>
 
   <dt>💀 End-of-life</dt>
-  <dd>After six months an "maintenance" version transitions to "end of life", after which it receives no further updates.</dd>
+  <dd>After six months a "maintenance" version transitions to "end of life", after which it receives no further updates.</dd>
 </dl>
 
 ## Version support status
