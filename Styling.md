@@ -27,10 +27,14 @@ The `itwinui` layer name is considered to be a "public" API and is ok to referen
 ```html
 <head>
   ...
-  <style>@layer reset, theme, itwinui, page, overrides;</style>
+  <style>@layer reset, itwinui, page, overrides;</style>
   ...
 </head>
 ```
+
+**Note**: The code snippet above is only an example to showcase that you can put the `itwinui` layer anywhere in your overall layer order. The other layer names are not provided by iTwinUI.
+
+As a best practice, you should start with the few layers that are actually needed, rather than creating lots of layers that might become hard to manage. Layer names are by global by default, and it's best to limit global side effects, especially when other teams may be working on the same codebase. Instead of adding too many top-level layers, consider creating [nested layers](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_layers#issues_nested_cascade_layers_can_solve) that do not impact the overall layer order.
 
 ## Version-specific details
 
