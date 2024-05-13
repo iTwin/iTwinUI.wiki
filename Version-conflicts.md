@@ -9,7 +9,7 @@ As more and more packages are built on top of iTwinUI, it is natural that applic
     "pnpm": {
       "overrides": {
         "@itwin/itwinui-react@^2": "^2.12.26",
-        "@itwin/itwinui-react@^3": "^3.7.3"
+        "@itwin/itwinui-react@^3": "^3.10.1"
       }
     }
     ```
@@ -42,7 +42,7 @@ In a real app, you might need to use [(p)npm overrides](https://pnpm.io/package_
 ```
 "@itwin/itwinui-css@0": "^0.63.3",
 "@itwin/itwinui-react@1": "^1.48.3",
-"@itwin/itwinui-react@2": "^2.12.0"
+"@itwin/itwinui-react@2": "^2.12.26"
 ```
 
 Wrapping a region in `ThemeProvider` creates a "v2 boundary" which means everything under it needs to be on v2. Make sure that there are no nodes that use v1 inside this boundary. Sometimes a package may be using v1 internally, which means you cannot create a v2 boundary around it until they update to v2.
@@ -62,7 +62,7 @@ One issue you might run into is with [portaled](https://react.dev/reference/reac
 
 <summary><h2>Guidelines for pre-2.0</h2></summary>
 
-⚠️ _Note: This guide was written for iTwinUI-css 0.X and iTwinUI-react 1.X. We have since released iTwinUI-css 1.X and iTwinUI-react 2.X, which we recommend using instead. If that is not feasible, we recommend updating to the very last minor versions of each (i.e. `@itwin/itwinui-css@0.63.2` and `@itwin/itwinui-react@1.48.2`), as there will be no more changes made to them._
+⚠️ _Note: This guide was written for iTwinUI-css 0.X and iTwinUI-react 1.X. We have since released iTwinUI-css 1.X and iTwinUI-react 2.X, which we recommend using instead. If that is not feasible, we recommend updating to the very last minor versions of each (i.e. `@itwin/itwinui-css@0.63.3` and `@itwin/itwinui-react@1.48.3`), as there will be no more changes made to them._
 
 ### Semver and iTwinUI
 
