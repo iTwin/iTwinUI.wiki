@@ -1,6 +1,3 @@
-> [!NOTE]  
-> As of April 8th, 2024, this support policy is in draft form.
-
 iTwinUI employs support policies to facilitate the following objectives:
 
 - Provide a broad set of stable, well-supported UI components.
@@ -79,5 +76,5 @@ Each major release of an iTwinUI package undergoes a support lifecycle consistin
 | Major version | Status             | Release    | Maintenance | End-of-life |
 | ------------- | ------------------ | ---------- | ----------- | ----------- |
 | 1.x           | 💀 **End of life** | 2021-04-15 | 2022-11-15  | 2023-05-15  |
-| 2.x           | 🔧 **Maintenance** | 2022-11-15 | 2023-10-23  | 2024-04-23  |
+| 2.x           | 🔧 **End of life** | 2022-11-15 | 2023-10-23  | 2024-04-23  |
 | 3.x           | ✅ **Current**     | 2023-10-23 | TBD         | TBD         |
