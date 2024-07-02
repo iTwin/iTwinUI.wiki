@@ -14,6 +14,7 @@ As more and more packages are built on top of iTwinUI, it is natural that applic
     }
     ```
 - Packages should consider specifying `@itwin/itwinui-react` as a _peer_ dependency, to make it easier for applications to control the exact version. However, this should be done thoughtfully. Using peer deps means the application needs to manually install iTwinUI, which might cause problems if the application and packages do not rely on the same iTwinUI version (see the next section for an example).
+  - As a general rule, do *not* use peer deps if your package depends on an older version of `@itwin/itwinui-react`, because doing this will block applications from using the newest version of iTwinUI.
 - Avoid using internal APIs and CSS class names, as these can often break between versions. `iui-` and `_iui` prefixed classes are considered an implementation detail and you should not target them; instead, use your own custom class names or data attributes.
 - In most cases, there is no need to explicitly install `@itwin/itwinui-css` or `@itwin/itwinui-variables`. Just `@itwin/itwinui-react` should be enough.
   - Starting with [v2.12.0](https://github.com/iTwin/iTwinUI/releases/tag/%40itwin%2Fitwinui-react%402.12.0), `@itwin/itwinui-react` does not even depend on `@itwin/itwinui-css` or `@itwin/itwinui-variables`.
