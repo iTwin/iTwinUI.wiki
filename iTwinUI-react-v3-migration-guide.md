@@ -260,6 +260,7 @@ Also see [`@itwin/itwinui-css@2.0.0` migration guide](https://github.com/iTwin/i
 ### ExpandableBlock
 
 - [#1354](https://github.com/iTwin/iTwinUI/pull/1354): The value of the `isExpanded` prop will now be used as the source of truth for all renders (i.e. "controlled" mode), rather than only for the initial render. If you were previously relying on this prop to specify the initial state, you must now maintain your own state (alongside the `onToggle` prop).
+- [#1354](https://github.com/iTwin/iTwinUI/pull/1354): The content of `ExpandableBlock` now stays in the DOM (but gets hidden) during the collapsed state. This might require adjusting your code to account for the presence of the hidden DOM element.
 
 ## New features
 
