@@ -50,6 +50,19 @@ const App = () => (
 );
 ```
 
+You can control the theme using the `colorDensity` prop:
+
+```diff
++ const [colorScheme, setColorScheme] = useState<'light' | 'dark' | 'undefined'>('light');
+
+<Root
++ colorScheme={colorScheme}
+  density='dense'
+>
+  {/* … */}
+</Root>
+```
+
 ### Existing iTwinUI v3 app
 
 Make sure to wrap v3's `<ThemeProvider>` with v5's `<Root>` component, and not the other way around.
@@ -80,4 +93,24 @@ To actually activate the bridge theme to make v3 components look like v5 compone
 >
   {/* … */}
 </ThemeProvider>
+```
+
+To control the theme, you will need to pass the `colorScheme` prop to the `<Root>` and the `theme` prop to the `<ThemeProvider>`.
+
+```diff
++ const [theme, setTheme] = useState<'light' | 'dark' | 'undefined'>('light');
+
+<Root
++ colorScheme={theme}
+  density='dense'
+>
+  <ThemeProvider
++   theme={theme}
+    themeOptions={{
+      bridgeToFutureVersions: true
+    }}
+  >
+    {/* … */}
+  </ThemeProvider>
+</Root>
 ```
