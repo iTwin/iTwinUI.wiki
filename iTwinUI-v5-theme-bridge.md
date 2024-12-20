@@ -22,7 +22,7 @@ Since both of these are published under the same package name, you will need to 
 
 ## Usage
 
-To make use of the theme bridge, you need to set up the v3 `<ThemeProvider>` and v5 `<Root>` components. Make sure to wrap v3's `<ThemeProvider>` with v5's `<Root>` component, and not the other way around.
+To make use of the theme bridge, you need to set up the v3 `<ThemeProvider>` and the v5 `<Root>` component in your application entrypoint. Make sure to wrap v3's `<ThemeProvider>` with v5's `<Root>` component, and not the other way around.
 
 ```tsx
 import { ThemeProvider } from '@itwin/itwinui-react';
