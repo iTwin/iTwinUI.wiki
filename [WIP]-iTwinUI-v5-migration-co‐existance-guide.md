@@ -1,71 +1,31 @@
 > [!WARNING]  
 > This WIKI is still work in progress.
 
-We released and will continue to release `alpha` versions for iTwinUI v5. That way, users can take advantage of those new components and APIs in existing iTwinUI v3 apps themselves even before iTwinUI v5 is fully released.
+This document describes how you can make use of the new theme from iTwinUI v5 within an existing application that's built using iTwinUI v3.
 
-Since iTwinUI v5 has a different visual language than iTwinUI v3, we will be releasing a theme bridge to make existing iTwinUI v3 components looks similar to iTwinUI v5 component with minimal effort. That way, existing iTwinUI v3 apps can add iTwinUI v5 components without any visual disharmony because iTwinUI v3 components quite closely match the iTwinUI v5 visual language.
+Since iTwinUI v5 has a different visual language than iTwinUI v3, we will be releasing a **theme bridge** to make existing iTwinUI v3 components looks similar to iTwinUI v5 components with minimal effort. This way, existing iTwinUI v3 apps can add iTwinUI v5 components without any visual disharmony because iTwinUI v3 components quite closely match the iTwinUI v5 visual language.
 
-This theme bridge is available in our latest dev release (TODO: Add link) and will soon be released in our next minor.
-
-iTwinUI v5 can be used in an existing app that uses iTwinUI v3 or even in an app that has not used iTwinUI until now. Below are instructions for both such cases.
+> [!NOTE]
+> Before getting started, make sure your application is using iTwinUI v3. If any of your components (or your dependencies) are still using iTwinUI v2, they will need to be [migrated to iTwinUI v3](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v3-migration-guide) first.
 
 ## Installation
 
-### No existing iTwinUI usage
+To try out the theme bridge, you will need to install the following package versions:
+- [`@itwin/itwinui-react@3.17.0-dev.0`](https://www.npmjs.com/package/@itwin/itwinui-react/v/3.17.0-dev.0)
+- [`@itwin/itwinui-react@5.0.0-alpha.1`](https://www.npmjs.com/package/@itwin/itwinui-react/v/5.0.0-alpha.1)
 
-You can create directly install and use iTwinUI v5:
-
-```json
-"dependencies": {
-  "@itwin/itwinui-react": "^5.0.0-alpha.1",
-}
-```
-
-### Existing iTwinUI v3 app
-
-You can install iTwinUI v5's alpha versions using aliases:
+Since both of these are published under the same package name, you will need to use [npm aliases](https://docs.npmjs.com/cli/v11/commands/npm-install#:~:text=npm%20install%20%3Calias%3E%40npm%3A%3Cname%3E%3A) to be able to install them in the same application. e.g.:
 
 ```json
 "dependencies": {
-  "@itwin/itwinui-react": "^3",
+  "@itwin/itwinui-react": "3.17.0-dev.0",
   "@itwin/itwinui-react-v5": "npm:@itwin/itwinui-react@^5.0.0-alpha.1",
 }
 ```
 
 ## Usage
 
-To load the design tokens for v3 and v5, you would need the `<ThemeProvider>` and `<Root>` wrappers respectively.
-
-Thus, you could wrap portions of your app, or your entire app, within these wrappers depending on which versions you are using.
-
-### No existing iTwinUI usage
-
-```tsx
-import { Root } from '@itwin/itwinui-react';
-
-const App = () => (
-  <Root>
-    {/* Your app */}
-  </Root>
-);
-```
-
-You can control the theme using the `colorDensity` prop:
-
-```diff
-+ const [colorScheme, setColorScheme] = useState<'light' | 'dark' | 'undefined'>('light');
-
-<Root
-+ colorScheme={colorScheme}
-  density='dense'
->
-  {/* … */}
-</Root>
-```
-
-### Existing iTwinUI v3 app
-
-Make sure to wrap v3's `<ThemeProvider>` with v5's `<Root>` component, and not the other way around.
+To make use of the theme bridge, you need to set up the v3 `<ThemeProvider>` and v5 `<Root>` components. Make sure to wrap v3's `<ThemeProvider>` with v5's `<Root>` component, and not the other way around.
 
 ```tsx
 import { ThemeProvider } from '@itwin/itwinui-react';
@@ -83,34 +43,30 @@ const App = () => (
 );
 ```
 
-To actually activate the bridge theme to make v3 components look like v5 components, you would need to pass `true` to `themeOptions.bridgeToFutureVersions` in the `<ThemeProvider>` component.
+To activate the theme bridge, you need to use the `themeOptions.bridgeToFutureVersions` option in the v3 `<ThemeProvider>` component.
 
 ```diff
-<ThemeProvider
-  themeOptions={{
-+     bridgeToFutureVersions: true
-  }}
->
-  {/* … */}
-</ThemeProvider>
-```
-
-To control the theme, you will need to pass the `colorScheme` prop to the `<Root>` and the `theme` prop to the `<ThemeProvider>`.
-
-```diff
-+ const [theme, setTheme] = useState<'light' | 'dark' | 'undefined'>('light');
-
-<Root
-+ colorScheme={theme}
-  density='dense'
->
   <ThemeProvider
-+   theme={theme}
-    themeOptions={{
-      bridgeToFutureVersions: true
-    }}
++   themeOptions={{ bridgeToFutureVersions: true }}
   >
     {/* … */}
   </ThemeProvider>
-</Root>
+```
+
+To control the theme, you need to pass the `colorScheme` prop to the v5 `<Root>` and the `theme` prop to the v3 `<ThemeProvider>`.
+
+```diff
++ const [theme, setTheme] = useState<'light' | 'dark'>('light');
+
+  <Root
++   colorScheme={theme}
+    density='dense'
+  >
+    <ThemeProvider
++     theme={theme}
+      themeOptions={{ bridgeToFutureVersions: true }}
+    >
+      {/* … */}
+    </ThemeProvider>
+  </Root>
 ```
