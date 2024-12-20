@@ -1,11 +1,17 @@
 > [!WARNING]  
 > This WIKI is still work in progress.
 
-We released and will continue to release `alpha` versions for iTwinUI v5. That way, users can take advantage of those new components and APIs in existing iTwinUI v3 apps themselves. Since iTwinUI v5 has a different visual language than iTwinUI v3, we will be releasing a bridge theme to make existing iTwinUI v3 components looks similar to iTwinUI v5 component with minimal effort.
+We released and will continue to release `alpha` versions for iTwinUI v5. That way, users can take advantage of those new components and APIs in existing iTwinUI v3 apps themselves even before iTwinUI v5 is fully released.
+
+Since iTwinUI v5 has a different visual language than iTwinUI v3, we will be releasing a theme bridge to make existing iTwinUI v3 components looks similar to iTwinUI v5 component with minimal effort. That way, existing iTwinUI v3 apps can add iTwinUI v5 components without any visual disharmony because iTwinUI v3 components quite closely match the iTwinUI v5 visual language.
+
+This theme bridge is available in our latest dev release (TODO: Add link) and will soon be released in our next minor.
+
+iTwinUI v5 can be used in an existing app that uses iTwinUI v3 or even in an app that has not used iTwinUI until now.
 
 ## Installation
 
-### Not existing iTwinUI v3 app
+### No existing iTwinUI usage
 
 You can create directly install and use iTwinUI v5:
 
@@ -32,7 +38,7 @@ To load the design tokens for v3 and v5, you would need the `<ThemeProvider>` an
 
 Thus, you could wrap portions of your app, or your entire app, within these wrappers depending on which versions you are using.
 
-### Not existing iTwinUI v3 app
+### No existing iTwinUI usage
 
 ```tsx
 import { Root } from '@itwin/itwinui-react';
