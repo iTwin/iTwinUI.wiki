@@ -1,6 +1,3 @@
-> [!WARNING]  
-> This WIKI is still work in progress.
-
 This document describes how you can make use of the new theme from iTwinUI v5 within an existing application that's built using iTwinUI v3.
 
 Since iTwinUI v5 has a different visual language than iTwinUI v3, we will be releasing a **theme bridge** to make existing iTwinUI v3 components looks similar to iTwinUI v5 components with minimal effort. This way, existing iTwinUI v3 apps can add iTwinUI v5 components without any visual disharmony because iTwinUI v3 components quite closely match the iTwinUI v5 visual language.
@@ -19,7 +16,7 @@ Since both of these are published under the same package name, you will need to 
 ```json
 "dependencies": {
   "@itwin/itwinui-react": "3.17.0-dev.0",
-  "@itwin/itwinui-react-v5": "npm:@itwin/itwinui-react@^5.0.0-alpha.1",
+  "@itwin/itwinui-react-v5": "npm:@itwin/itwinui-react@5.0.0-alpha.1",
 }
 ```
 
