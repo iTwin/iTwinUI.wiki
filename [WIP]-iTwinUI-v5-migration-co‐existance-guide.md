@@ -7,7 +7,7 @@ Since iTwinUI v5 has a different visual language than iTwinUI v3, we will be rel
 
 This theme bridge is available in our latest dev release (TODO: Add link) and will soon be released in our next minor.
 
-iTwinUI v5 can be used in an existing app that uses iTwinUI v3 or even in an app that has not used iTwinUI until now.
+iTwinUI v5 can be used in an existing app that uses iTwinUI v3 or even in an app that has not used iTwinUI until now. Below are instructions for both such cases.
 
 ## Installation
 
