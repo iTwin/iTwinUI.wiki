@@ -1,6 +1,6 @@
 This document describes how you can make use of the new theme from iTwinUI v5 within an existing application that's built using iTwinUI v3.
 
-Since iTwinUI v5 has a different visual language than iTwinUI v3, we will be releasing a **theme bridge** to make existing iTwinUI v3 components looks similar to iTwinUI v5 components with minimal effort. This way, existing iTwinUI v3 apps can add iTwinUI v5 components without any visual disharmony because iTwinUI v3 components quite closely match the iTwinUI v5 visual language.
+Since iTwinUI v5 has a different visual language than iTwinUI v3, we have created a **theme bridge** to make existing iTwinUI v3 components look similar to iTwinUI v5 components with minimal effort. This way, existing iTwinUI v3 applications can add iTwinUI v5 components without any visual disharmony; the theme bridge ensures that iTwinUI v3 components closely match the iTwinUI v5 visual language.
 
 > [!NOTE]
 > Before getting started, make sure your application is using iTwinUI v3. If any of your components (or your dependencies) are still using iTwinUI v2, they will need to be [migrated to iTwinUI v3](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v3-migration-guide) first.
