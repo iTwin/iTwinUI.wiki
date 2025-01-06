@@ -22,7 +22,7 @@ Since both of these are published under the same package name, you will need to 
 
 ## Usage
 
-To make use of the theme bridge, you need to set up the v3 `<ThemeProvider>` and the v5 `<Root>` component in your application entrypoint. Make sure to wrap v3's `<ThemeProvider>` with v5's `<Root>` component, and not the other way around.
+To make use of the theme bridge, you need to set up the v3 `<ThemeProvider>` and the v5 `<Root>` component in your application entrypoint. Make sure to wrap v3's `<ThemeProvider>` with v5's `<Root>` component and not the other way around.
 
 ```tsx
 import { ThemeProvider } from '@itwin/itwinui-react';
@@ -40,11 +40,11 @@ const App = () => (
 );
 ```
 
-To activate the theme bridge, you need to use the `themeOptions.bridgeToFutureVersions` option in the v3 `<ThemeProvider>` component.
+To activate the theme bridge, you need to use the `future.themeBridge` option in the v3 `<ThemeProvider>` component.
 
 ```diff
   <ThemeProvider
-+   themeOptions={{ bridgeToFutureVersions: true }}
++   future={{ themeBridge: true }}
   >
     {/* … */}
   </ThemeProvider>
@@ -53,9 +53,9 @@ To activate the theme bridge, you need to use the `themeOptions.bridgeToFutureVe
 To control the theme, you need to pass the `colorScheme` prop to the v5 `<Root>` and the `theme` prop to the v3 `<ThemeProvider>`.
 
 ```diff
-import { ThemeProvider, type ThemeType } from '@itwin/itwinui-react';
+import { ThemeProvider } from '@itwin/itwinui-react';
 
-+ const [theme, setTheme] = useState<ThemeType>('light');
++ const [theme, setTheme] = useState<'light' | 'dark'>('light');
 
   <Root
 +   colorScheme={theme}
@@ -63,7 +63,7 @@ import { ThemeProvider, type ThemeType } from '@itwin/itwinui-react';
   >
     <ThemeProvider
 +     theme={theme}
-      themeOptions={{ bridgeToFutureVersions: true }}
+      future={{ themeBridge: true }}
     >
       {/* … */}
     </ThemeProvider>
