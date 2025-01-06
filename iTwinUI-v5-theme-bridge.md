@@ -27,7 +27,7 @@ To make use of the theme bridge, you need to set up the v3 `<ThemeProvider>` and
 ```tsx
 import { ThemeProvider } from '@itwin/itwinui-react';
 import "@itwin/itwinui-react/styles.css";
-import { Root } from '@itwin/itwinui-react-v5';
+import { Root } from '@itwin/itwinui-react-v5/bricks';
 
 const App = () => (
   <Root>
