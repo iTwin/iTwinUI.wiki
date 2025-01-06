@@ -53,8 +53,6 @@ To activate the theme bridge, you need to use the `future.themeBridge` option in
 To control the theme, you need to pass the `colorScheme` prop to the v5 `<Root>` and the `theme` prop to the v3 `<ThemeProvider>`.
 
 ```diff
-import { ThemeProvider } from '@itwin/itwinui-react';
-
 + const [theme, setTheme] = useState<'light' | 'dark'>('light');
 
   <Root
