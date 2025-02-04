@@ -50,13 +50,14 @@ To activate the theme bridge, you need to use the `future.themeBridge` option in
   </ThemeProvider>
 ```
 
-To control the theme, you need to pass the `colorScheme` prop to the v5 `<Root>` and the `theme` prop to the v3 `<ThemeProvider>`.
+To control the theme, you need to pass the `colorScheme` prop to the v5 `<Root>` and the `theme` prop to the v3 `<ThemeProvider>`. It is also recommended to enable `synchronizeColorScheme` to properly theme the popovers and other elements that are not DOM descendants of the v5 root.
 
 ```diff
 + const [theme, setTheme] = useState<'light' | 'dark'>('light');
 
   <Root
 +   colorScheme={theme}
++   synchronizeColorScheme
     density='dense'
   >
     <ThemeProvider
