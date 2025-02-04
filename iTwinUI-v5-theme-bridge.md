@@ -8,8 +8,8 @@ Since iTwinUI v5 has a different visual language than iTwinUI v3, we have create
 ## Installation
 
 To try out the theme bridge, you will need to install the following package versions:
-- [`@itwin/itwinui-react@3.17.0-dev.1`](https://www.npmjs.com/package/@itwin/itwinui-react/v/3.17.0-dev.1)
-- [`@itwin/itwinui-react@5.0.0-alpha.1`](https://www.npmjs.com/package/@itwin/itwinui-react/v/5.0.0-alpha.1)
+- [`@itwin/itwinui-react@3.17.0-dev.2`](https://www.npmjs.com/package/@itwin/itwinui-react/v/3.17.0-dev.2)
+- [`@itwin/itwinui-react@5.0.0-alpha.4`](https://www.npmjs.com/package/@itwin/itwinui-react/v/5.0.0-alpha.4)
 
 Since both of these are published under the same package name, you will need to use [npm aliases](https://docs.npmjs.com/cli/v11/commands/npm-install#:~:text=npm%20install%20%3Calias%3E%40npm%3A%3Cname%3E%3A) to be able to install them in the same application. e.g.:
 
