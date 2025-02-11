@@ -9,34 +9,32 @@ Since iTwinUI v5 has a different visual language than iTwinUI v3, we have create
 
 To try out the theme bridge, you will need to install the following package versions:
 - [`@itwin/itwinui-react@3.17.0-dev.2`](https://www.npmjs.com/package/@itwin/itwinui-react/v/3.17.0-dev.2)
-- [`@itwin/itwinui-react@5.0.0-alpha.4`](https://www.npmjs.com/package/@itwin/itwinui-react/v/5.0.0-alpha.4)
+- [`@itwin/itwinui-react@5.0.0-alpha.5`](https://www.npmjs.com/package/@itwin/itwinui-react/v/5.0.0-alpha.5)
 
 Since both of these are published under the same package name, you will need to use [npm aliases](https://docs.npmjs.com/cli/v11/commands/npm-install#:~:text=npm%20install%20%3Calias%3E%40npm%3A%3Cname%3E%3A) to be able to install them in the same application. e.g.:
 
 ```json
 "dependencies": {
-  "@itwin/itwinui-react": "3.17.0-dev.1",
-  "@itwin/itwinui-react-v5": "npm:@itwin/itwinui-react@5.0.0-alpha.1",
+  "@itwin/itwinui-react": "3.17.0-dev.2",
+  "@itwin/itwinui-react-v5": "npm:@itwin/itwinui-react@5.0.0-alpha.5",
 }
 ```
 
 ## Usage
 
-To make use of the theme bridge, you need to set up the v3 `<ThemeProvider>` and the v5 `<Root>` component in your application entrypoint. Make sure to wrap v3's `<ThemeProvider>` with v5's `<Root>` component and not the other way around.
+To make use of the theme bridge, you need to set up the v3 `<ThemeProvider>` and the v5 `<Root>` component in your application entrypoint. Make sure to pass v5's root in the `as` prop of v3's `<ThemeProvider>`.
 
-```tsx
+```diff
 import { ThemeProvider } from '@itwin/itwinui-react';
 import "@itwin/itwinui-react/styles.css";
-import { Root } from '@itwin/itwinui-react-v5/bricks';
++ import { Root } from '@itwin/itwinui-react-v5/bricks';
 
-const App = () => (
-  <Root>
-    {/* Any iTwinUI v5 components */}
-    
-    <ThemeProvider>
-      {/* Any iTwinUI v3 or v5 components */}
-    </ThemeProvider>
-  </Root>
+const App = () => (    
+  <ThemeProvider
++   as={Root}
+  >
+    {/* Any iTwinUI v3 or v5 components */}
+  </ThemeProvider>
 );
 ```
 
@@ -44,6 +42,7 @@ To activate the theme bridge, you need to use the `future.themeBridge` option in
 
 ```diff
   <ThemeProvider
+    as={Root}
 +   future={{ themeBridge: true }}
   >
     {/* … */}
@@ -55,16 +54,14 @@ To control the theme, you need to pass the `colorScheme` prop to the v5 `<Root>`
 ```diff
 + const [theme, setTheme] = useState<'light' | 'dark'>('light');
 
-  <Root
+  <ThemeProvider
+    as={Root}
+    future={{ themeBridge: true }}
++   theme={theme}
 +   colorScheme={theme}
 +   synchronizeColorScheme
-    density='dense'
++   density='dense'
   >
-    <ThemeProvider
-+     theme={theme}
-      future={{ themeBridge: true }}
-    >
-      {/* … */}
-    </ThemeProvider>
-  </Root>
+    {/* … */}
+  </ThemeProvider>
 ```
