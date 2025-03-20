@@ -1,6 +1,6 @@
 This document describes how you can make use of the new theme from iTwinUI v5 within an existing application that's built using iTwinUI v3.
 
-Since iTwinUI v5 has a new visual language, iTwinUI v3 offers a **theme bridge** to make existing iTwinUI v3 components look similar to iTwinUI v5 components with minimal effort. This way, existing iTwinUI v3 applications can add iTwinUI v5 components without any visual disharmony; the theme bridge ensures that iTwinUI v3 components closely match the iTwinUI v5 visual language.
+Since iTwinUI v5 comes with a new visual language, iTwinUI v3 offers a **theme bridge** to make iTwinUI v3 components look similar to iTwinUI v5 components with minimal effort (no code changes required at individual component level). This way, existing iTwinUI v3 applications can incrementally adopt iTwinUI v5 (or packages built using iTwinUI v5) without any visual disharmony.
 
 The initial release of the theme bridge is focused on adjusting base colors and font. Over time, other visual aspects such as spacing may also be adjusted to match v5.
 
@@ -21,6 +21,8 @@ Since both of these are published under the same package name, you will need to 
   "@itwin/itwinui-react-v5": "npm:@itwin/itwinui-react@5.0.0-alpha.11",
 }
 ```
+
+**NOTE**: npm aliases should only be set by the host application. Packages should use `@itwin/itwinui-react` directly. This might require coordination between the package and the application to ensure that versions are resolved correctly.
 
 ## Usage
 
@@ -43,28 +45,17 @@ To get started, set up both the v3 `<ThemeProvider>` and the v5 `<Root>` compone
   );
 ```
 
-To activate the theme bridge, use the `future.themeBridge` option from the v3 `<ThemeProvider>` component.
+The v5 `<Root>` requires two props:
+- `colorScheme`: This should generally have the same value as the existing `theme` prop from the v3 `<ThemeProvider>`.
+- `density`: This currently only accepts a single value `"dense"`.
 
-```diff
-  <ThemeProvider
-    // …
-+   future={{ themeBridge: true }}
-    as={Root}
-  >
-    {/* … */}
-  </ThemeProvider>
-```
-
-To control the theme, use the `colorScheme` prop from the v5 `<Root>`. This should generally have the same value as the existing `theme` prop from the v3 `<ThemeProvider>`.
-
-It is also recommended to enable v5's `synchronizeColorScheme` prop to properly theme the popovers and other elements that are not DOM descendants of the root. Additionally, the v5 `<Root>` requires a `density` prop.
+It is also recommended to enable v5's `synchronizeColorScheme` prop. This will help properly theme the popovers and other floating elements that are not DOM descendants of the root element.
 
 ```diff
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
 
   <ThemeProvider
     theme={theme}
-    future={{ themeBridge: true }}
     as={Root}
 +   colorScheme={theme}
 +   synchronizeColorScheme
@@ -74,4 +65,19 @@ It is also recommended to enable v5's `synchronizeColorScheme` prop to properly 
   </ThemeProvider>
 ```
 
-That's it! If all goes well, your application will now have a fresh look-and-feel without any component-level changes. The most noticeable change is the green accent color (instead of blue).
+Finally, activate the theme bridge using the `future.themeBridge` option from the v3 `<ThemeProvider>` component.
+
+```diff
+  <ThemeProvider
+    theme={theme}
++   future={{ themeBridge: true }}
+    as={Root}
+    colorScheme={theme}
+    synchronizeColorScheme
+    density='dense'
+  >
+    {/* … */}
+  </ThemeProvider>
+```
+
+That's it! If all goes well, your application will now have a fresh look-and-feel without any component-level changes. The most noticeable visual change is the green accent color (instead of blue).
