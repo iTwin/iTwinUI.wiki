@@ -9,16 +9,16 @@ The initial release of the theme bridge is focused on adjusting base colors and 
 
 ## Installation
 
-To use the theme bridge, you will need to install the following package versions:
-- [`@itwin/itwinui-react@3.17.2`](https://www.npmjs.com/package/@itwin/itwinui-react/v/3.17.2) (latest stable version)
-- [`@itwin/itwinui-react@5.0.0-alpha.6`](https://www.npmjs.com/package/@itwin/itwinui-react/v/5.0.0-alpha.6) (latest alpha version)
+To use the theme bridge, you will need to install the following (or newer) package versions:
+- [`@itwin/itwinui-react@3.17.3`](https://www.npmjs.com/package/@itwin/itwinui-react/v/3.17.3?activeTab=versions) (latest stable version)
+- [`@itwin/itwinui-react@5.0.0-alpha.11`](https://www.npmjs.com/package/@itwin/itwinui-react/v/5.0.0-alpha.11?activeTab=versions) (latest alpha version)
 
 Since both of these are published under the same package name, you will need to use [npm aliases](https://docs.npmjs.com/cli/v11/commands/npm-install#:~:text=npm%20install%20%3Calias%3E%40npm%3A%3Cname%3E%3A) to be able to install them in the same application. e.g.:
 
 ```json
 "dependencies": {
-  "@itwin/itwinui-react": "^3.17.2",
-  "@itwin/itwinui-react-v5": "npm:@itwin/itwinui-react@5.0.0-alpha.6",
+  "@itwin/itwinui-react": "^3.17.3",
+  "@itwin/itwinui-react-v5": "npm:@itwin/itwinui-react@5.0.0-alpha.11",
 }
 ```
 
