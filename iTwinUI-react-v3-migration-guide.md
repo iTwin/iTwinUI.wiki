@@ -1,4 +1,4 @@
-> ## Semi-Automated Migration Tool 🤖
+> ### Semi-Automated Migration Tool 🤖
 >
 > To help with the migration _(for [breaking changes](#breaking-changes))_, we also provide a migration tool that scans your project repo for old code and runs automated codemods.
 >
