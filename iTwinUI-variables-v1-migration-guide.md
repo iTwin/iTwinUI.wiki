@@ -5,7 +5,7 @@
 > Download options:
 >
 > * Clone [iTwinUI-migration-tool](https://github.com/iTwin/iTwinUI-migration-tool) GitHub repo **(recommended)**
-> * [Download zip file (version: 25 Mar 2025)](https://github.com/user-attachments/files/19456743/iTwinUI-migration-tool.25.Mar.2025.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
+> * [Download zip file (version: 03 Apr 2025)](https://github.com/user-attachments/files/19589450/iTwinUI-migration-tool.03.Apr.2025.zip) with the tool (for users outside the [iTwin GitHub org](https://github.com/iTwin))
 
 ---
 
