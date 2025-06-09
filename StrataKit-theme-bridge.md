@@ -2,7 +2,7 @@ This document describes how you can make use of the new theme from StrataKit wit
 
 Since StrataKit comes with a new visual language, iTwinUI v3 offers a **theme bridge** to make iTwinUI v3 components look similar to StrataKit components with minimal effort (no code changes required at individual component level). This way, existing iTwinUI-based applications can incrementally adopt StrataKit (or packages built using StrataKit) without any visual disharmony.
 
-The initial release of the theme bridge is focused on adjusting base colors and font. Over time, other visual aspects such as spacing may also be adjusted to match v5.
+The initial release of the theme bridge is focused on adjusting base colors and font. Over time, other visual aspects such as spacing may also be adjusted to match StrataKit.
 
 > [!IMPORTANT]
 > Before getting started, make sure your application is using iTwinUI v3. If any of your components (or your dependencies) are still using iTwinUI v2, they will need to be [migrated to iTwinUI v3](https://github.com/iTwin/iTwinUI/wiki/iTwinUI-react-v3-migration-guide) first.
@@ -32,7 +32,7 @@ To get started, set up both the iTwinUI v3 `<ThemeProvider>` and the StrataKit `
       // …
 +     as={Root}
     >
-      {/* Any iTwinUI v3 or v5 components */}
+      {/* Any iTwinUI or StrataKit components */}
     </ThemeProvider>
   );
 ```
