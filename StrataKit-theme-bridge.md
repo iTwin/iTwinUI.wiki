@@ -57,12 +57,12 @@ It is also recommended to enable StrataKit's `synchronizeColorScheme` prop. This
   </ThemeProvider>
 ```
 
-Finally, activate the theme bridge using the `future.themeBridge` option from the v3 `<ThemeProvider>` component.
+Finally, activate the theme bridge in the v3 `<ThemeProvider>`.
 
 ```diff
   <ThemeProvider
     theme={theme}
-+   future={{ themeBridge: true }}
++   future={{ themeBridge: true }} // or future={true}
     as={Root}
     colorScheme={theme}
     synchronizeColorScheme
