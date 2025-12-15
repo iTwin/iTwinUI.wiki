@@ -1,3 +1,10 @@
+> [!CAUTION]
+> The theme bridge is not yet ready to be used to be used with `@stratakit/mui`. We are actively working on it and will share a migration guide soon — rest assured that it will be a small (and painless!) change.
+
+
+***
+
+
 This document describes how you can make use of the new theme from StrataKit within an existing application that's built using iTwinUI v3.
 
 Since StrataKit comes with a new visual language, iTwinUI v3 offers a **theme bridge** to make iTwinUI v3 components look similar to StrataKit components with minimal effort (no code changes required at individual component level). This way, existing iTwinUI-based applications can incrementally adopt StrataKit (or packages built using StrataKit) without any visual disharmony.
