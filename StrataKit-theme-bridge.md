@@ -61,8 +61,6 @@ Finally, activate the `themeBridge` future flag in the iTwinUI `<ThemeProvider>`
 +   future={{ themeBridge: true }} // or future={true}
     as={Root}
     colorScheme={theme}
-    synchronizeColorScheme
-    density='dense'
   >
     {/* … */}
   </ThemeProvider>
