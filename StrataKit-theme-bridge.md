@@ -1,4 +1,4 @@
-This document describes how you can make use of the new theme from StrataKit within an existing application that's built using iTwinUI v3.
+This document describes how you can make use of the new theme from [StrataKit](https://stratakit.bentley.com/docs/) within an existing application that's built using iTwinUI v3.
 
 Since StrataKit comes with a new visual language, iTwinUI v3 offers a **theme bridge** to make iTwinUI v3 components look similar to StrataKit components with minimal effort (no code changes required at individual component level). This way, existing iTwinUI-based applications can incrementally adopt StrataKit (or packages built using StrataKit) without any visual disharmony.
 
