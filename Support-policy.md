@@ -69,7 +69,7 @@ Each major release of an iTwinUI package undergoes a support lifecycle consistin
 | Major version | Status             | Release    | Maintenance | End-of-life |
 | ------------- | ------------------ | ---------- | ----------- | ----------- |
 | 1.x           | 💀 **End of life** | 2022-11-14 | 2023-10-23  | 2024-04-23  |
-| 2.x           | 🔧 **Maintenance** | 2023-10-23 | 2026-09-04  | 2027-03-04  |
+| 2.x           | 🔧 **End of life** | 2023-10-23 | 2024-06-28  | 2025-01-01  |
 
 ### <code>@itwin/itwinui-react</code>
 
