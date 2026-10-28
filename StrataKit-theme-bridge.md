@@ -10,7 +10,7 @@ The initial release of the theme bridge is focused on adjusting base colors and 
 ## Installation
 
 To use the theme bridge, you will need to install the latest versions of the following packages:
-- [`@itwin/itwinui-react`](https://www.npmjs.com/package/@itwin/itwinui-react/?activeTab=versions) (3.21 or later)
+- [`@itwin/itwinui-react`](https://www.npmjs.com/package/@itwin/itwinui-react/?activeTab=versions) (3.22 or later)
 - [`@stratakit/mui`](https://www.npmjs.com/package/@stratakit/mui)
 
 Previously, the theme bridge required [`@stratakit/foundations`](https://www.npmjs.com/package/@stratakit/foundations). This package can now be swapped out with `@stratakit/mui`, which additionally enables support for `@mui/material` components.
